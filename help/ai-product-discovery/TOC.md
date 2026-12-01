@@ -3,8 +3,7 @@ user-guide-title: Handbuch zur KI-Produkterkennung
 user-guide-description: Erfahren Sie, wie die Kataloganreicherung und die PDP-Anreicherung die KI-gestützte Produkterkennung durch kundenorientierte Kopien und strukturierte Produktdaten verbessern.
 breadcrumb-title: KI-Produkterkennung
 role: Admin, User, Leader
-hide: true
-source-git-commit: cca999f7d8ca57f1c391f4abc7b332cf27418292
+source-git-commit: d7f76f5d76e234a94fa356b7d3488e29040bd12f
 workflow-type: tm+mt
 source-wordcount: '57'
 ht-degree: 5%
