@@ -3,6 +3,7 @@ title: Konfiguration der Katalogansicht verwalten
 description: Erfahren Sie, wie Sie die für freigegebene B2B-Kataloge erstellten Adobe Commerce Optimizer-Katalogansichten überprüfen und die eingeschränkten Zugriffsschlüssel zuweisen, die sie schützen.
 feature: B2B, Companies, Catalog Management
 last-update: 2026-11-11
+badgePaas: label="Nur PaaS" type="Informative" url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Gilt nur für Adobe Commerce in Cloud-Projekten (von Adobe verwaltete PaaS-Infrastruktur) und lokale Projekte."
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
@@ -33,18 +34,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: eb34ebcf7dbe70738bad8105abfc4c48d9c9a143
+source-git-commit: 27ba9a011998695727d341a7a85faba8218c49b6
 workflow-type: tm+mt
-source-wordcount: '412'
+source-wordcount: '443'
 ht-degree: 0%
 ---
 # Konfiguration der Katalogansicht verwalten
 
 >[!NOTE]
 >
->In diesem Thema wird die Implementierung der Katalogansicht für Commerce-Bereitstellungen mit dem Adobe Commerce Optimizer Connector für B2B beschrieben. Wenn Sie Adobe Commerce as a Cloud Service mit Merchandising Services und das Composable Catalog Data Model (CCDM) verwenden, finden Sie weitere Informationen unter Einrichten [Katalogansichten](../optimizer/setup/catalog-view.md) im Handbuch _Merchandising Services mit CCDM_.
+>In diesem Thema wird die Implementierung der Katalogansicht für Commerce-Bereitstellungen mit dem Adobe Commerce Optimizer Connector für B2B beschrieben. Wenn Sie Adobe Commerce as a Cloud Service mit Merchandising Services und das Composable Catalog Data Model (CCDM) verwenden, finden Sie weitere Informationen unter [Katalogansichten für B2B-Shared-Catalogs verwalten](../optimizer/setup/catalog-view.md#b2b-catalog-views) im Handbuch _Merchandising Services mit CCDM_.
 
-Wenn die [!DNL Adobe Commerce Optimizer Connector for B2B]-Erweiterung installiert ist, werden auf der Seite Katalogansichten die [!DNL Adobe Commerce Optimizer] ([) aufgelistet](https://experienceleague-review.adobe.com/en/docs/commerce/aco-optimizer-connector/b2b-shared-catalog-projection){target="_blank"} die für benutzerdefinierten freigegebenen Katalog erstellt wurden.  Eine _Projektion_ ist die Katalogansicht, die erstellt wird, wenn der Connector freigegebene Katalogdaten mit [!DNL Adobe Commerce Optimizer] synchronisiert. Der Connector erstellt für jede Shop-Ansicht im freigegebenen Katalog eine separate Projektion, sodass ein freigegebener Katalog mehrere Katalogansichten haben kann. In Storefront-Erlebnissen sind diese Katalogansichten nur für Unternehmen zugänglich, die dem zugehörigen freigegebenen Katalog zugewiesen sind.
+Wenn die Erweiterung [!DNL Adobe Commerce Optimizer Connector for B2B] installiert ist, listet die Seite Katalogansichten die [!DNL Adobe Commerce Optimizer] [Katalogansichtsprojektionen](https://experienceleague-review.adobe.com/en/docs/commerce/aco-optimizer-connector/b2b-shared-catalog-projection){target="_blank"} auf, die für benutzerdefinierten freigegebenen Katalog erstellt wurden.  Eine _Projektion_ ist die Katalogansicht, die erstellt wird, wenn der Connector freigegebene Katalogdaten mit [!DNL Adobe Commerce Optimizer] synchronisiert. Der Connector erstellt für jede Shop-Ansicht im freigegebenen Katalog eine separate Projektion, sodass ein freigegebener Katalog mehrere Katalogansichten haben kann. In Storefront-Erlebnissen sind diese Katalogansichten nur für Unternehmen zugänglich, die dem zugehörigen freigegebenen Katalog zugewiesen sind.
 
 Angenommen, Acme Industrial wird einem gemeinsamen Katalog, EU Business, zugewiesen, der zur EU-Website gehört. Diese Website hat zwei Store-Ansichten:
 
@@ -66,11 +67,11 @@ Beide Katalogansichten können dasselbe Preisbuch verwenden, wenn sie dieselbe W
 
 Der Connector schützt Katalogansichten mit eingeschränkten Zugriffsschlüsseln. Adobe Commerce verwendet den privaten Schlüssel zum Signieren eines Zugriffstokens für einen autorisierten Käufer. Bevor geschützte Katalogdaten zurückgegeben werden, validiert [!DNL Adobe Commerce Optimizer] das Token anhand des entsprechenden öffentlichen Schlüssels, der mit der angeforderten Katalogansicht verknüpft ist.
 
-Informationen zum Konfigurieren der Token-Lebensdauer oder Deaktivieren der Token-Ausgabe finden Sie unter [Services > ACO-Katalogansicht](/help/configuration-reference/services/aco-catalog-view.md).
+Informationen zum Konfigurieren der Token-Lebensdauer oder zum Deaktivieren der Token-Ausgabe finden Sie unter [Services > ACO-Katalogansicht](/help/configuration-reference/services/aco-catalog-view.md).
 
-Sie können diese Katalogansichten überprüfen und ihre zugewiesenen Schlüssel entweder über die Registerkarte _[!UICONTROL Catalog Views]_&#x200B;des freigegebenen Katalogs oder den Abschnitt&#x200B;_[!UICONTROL Catalog Views]_ des zugehörigen Unternehmens verwalten. Beide listen dieselben Katalogansichten und aktuelle Schlüsselzuweisungen auf. Unter [Bearbeiten von eingeschränkten Zugriffsschlüsseln](#edit-restricted-access-keys) finden Sie den genauen Navigationspfad zu den einzelnen Speicherorten.
+Sie können diese Katalogansichten überprüfen und ihre zugewiesenen Schlüssel entweder über die Registerkarte _[!UICONTROL Catalog Views]_des freigegebenen Katalogs oder den Abschnitt_[!UICONTROL Catalog Views]_ des zugehörigen Unternehmens verwalten. Beide listen dieselben Katalogansichten und aktuelle Schlüsselzuweisungen auf. Unter [Bearbeiten von eingeschränkten Zugriffsschlüsseln](#edit-restricted-access-keys) finden Sie den genauen Navigationspfad zu jedem Speicherort.
 
-Informationen zum Überwachen der Synchronisierung freigegebener Katalogdaten mit [!DNL Adobe Commerce Optimizer] finden Sie [Überwachung des Synchronisierungsstatus der Katalogansicht](/help/systems/catalog-view-sync-status.md).
+Informationen zum Überwachen der Synchronisierung freigegebener Katalogdaten mit [!DNL Adobe Commerce Optimizer] finden Sie unter [Überwachung des Synchronisierungsstatus der Katalogansicht](/help/systems/catalog-view-sync-status.md).
 
 ## Referenz zu Katalogansichten
 
@@ -85,9 +86,9 @@ Weitere Informationen finden Sie unter [Verwalten von eingeschränkten Zugriffss
 >[!MORELIKETHIS]
 >
 > - [Projektion des freigegebenen B2B-Katalogs](https://experienceleague-review.adobe.com/en/docs/commerce/aco-optimizer-connector/b2b-shared-catalog-projection){target="_blank"}
-> - [Services > ACO-Katalogansicht](/help/configuration-reference/services/aco-catalog-view.md)
-> - [Überwachung des Synchronisationsstatus der Katalogansicht](/help/systems/catalog-view-sync-status.md)
+> - [Dienste > ACO-Katalogansicht](/help/configuration-reference/services/aco-catalog-view.md)
+> - [Überwachung des Synchronisierungsstatus der Katalogansicht](/help/systems/catalog-view-sync-status.md)
 > - [Freigegebene Kataloge verwalten](catalog-shared-manage.md)
-> - [Verwalten von Unternehmenskonten](account-company-manage.md)
+> - [Unternehmenskonten verwalten](account-company-manage.md)
 
 <!-- Last updated from includes: 2026-10-01 08:33:41 -->
