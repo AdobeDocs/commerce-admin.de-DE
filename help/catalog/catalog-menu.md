@@ -1,6 +1,6 @@
 ---
 title: Menü [!UICONTROL Catalog]
-description: Verwenden Sie das Menü [!UICONTROL Catalog] , um auf Tools für die Produkterstellung, Kategorie- und Bestandsverwaltung zuzugreifen.
+description: Verwenden Sie das Menü [!UICONTROL Catalog], um auf Tools für die Produkterstellung, Kategorie- und Bestandsverwaltung zuzugreifen.
 exl-id: cfb163d6-eccc-4ab9-bd19-37c611abbc78
 TQID: https://experienceleague.adobe.com/2-kkm9tD4ENz5MV9c5IoXpNKNcmAOSxezqd-W9bMYys
 product_v2:
@@ -24,9 +24,9 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4bf2ad3e392f1a53859b647f64419736acc8d997
+source-git-commit: f93a1277fb568674c4df853bf30758896d0100c8
 workflow-type: tm+mt
-source-wordcount: '222'
+source-wordcount: '167'
 ht-degree: 0%
 ---
 # Menü [!UICONTROL Catalog]
@@ -37,42 +37,36 @@ Das Menü [!UICONTROL Catalog] bietet einfachen Zugriff auf Tools zur Produkters
 
 >[!TAB Adobe Commerce]
 
-[!BADGE Nur PaaS]{type=Informative url="https://experienceleague.adobe.com/de/docs/commerce/user-guides/product-solutions" tooltip="Gilt nur für Adobe Commerce in Cloud-Projekten (von Adobe verwaltete PaaS-Infrastruktur) und lokale Projekte."}
+[!BADGE Nur PaaS]{type=Informative url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Gilt nur für Adobe Commerce in Cloud-Projekten (von Adobe verwaltete PaaS-Infrastruktur) und lokale Projekte."}
 
-![Menü Katalog](./assets/admin-menu-catalog.png){width="300" zoomable="yes"}
+![Katalogmenü](./assets/admin-menu-catalog.png){width="300" zoomable="yes"}
 
 >[!TAB Adobe Commerce as a Cloud Service]
 
-[!BADGE nur SaaS]{type=Positive url="https://experienceleague.adobe.com/de/docs/commerce/user-guides/product-solutions" tooltip="Gilt nur für Adobe Commerce as a Cloud Service- und Adobe Commerce Optimizer-Projekte (von Adobe verwaltete SaaS-Infrastruktur)."}
+[!BADGE Nur SaaS]{type=Positive url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Gilt nur für Adobe Commerce as a Cloud Service- und Adobe Commerce Optimizer-Projekte (von Adobe verwaltete SaaS-Infrastruktur)."}
 
-![Menü Katalog](./assets/admin-menu-catalog-accs.png){width="300" zoomable="yes"}
+![Katalogmenü](./assets/admin-menu-catalog-accs.png){width="300" zoomable="yes"}
 
 >[!ENDTABS]
 
 {{ccdm-merchandising-note}}
 
-Klicken Sie in der _Admin_-Seitenleiste auf **[!UICONTROL Catalog]**.
+Klicken Sie in der Seitenleiste _Admin_ auf **[!UICONTROL Catalog]**.
 
 ## [!UICONTROL Products]
 
-Erstellen [Produkte](products-list.md) aller Art und verwalten Sie Ihr Inventar.
+[Produkte](products-list.md) aller Typen erstellen und Ihr Inventar verwalten.
 
 ![Produktraster](./assets/products-grid.png){width="700" zoomable="yes"}
 
 ## [!UICONTROL Categories]
 
-Erstellen Sie die [Kategorie](categories.md)-Struktur, die die Grundlage für die Navigation Ihres Stores bildet.
+Erstellen Sie die Struktur [Kategorie](categories.md), die die Grundlage für die Navigation Ihres Stores bildet.
 
 ![Kategoriearbeitsbereich](./assets/category-workspace.png){width="700" zoomable="yes"}
 
 ## [!UICONTROL Shared Catalogs]
 
-Bei Shops mit installiertem und aktiviertem Adobe Commerce B2B [&#x200B; Sie mit &#x200B;](/help/b2b/catalog-shared.md)freigegebenen Katalogen“ benutzerdefinierte Preise für verschiedene Unternehmen festlegen können.
+Für Stores mit installiertem und aktiviertem Adobe Commerce B2B bieten [freigegebene Kataloge](/help/b2b/catalog-shared.md) die Möglichkeit, benutzerdefinierte Preise für verschiedene Unternehmen verfügbar zu machen.
 
 ![Freigegebene Katalogprodukte](./assets/shared-catalog-setup.png){width="700" zoomable="yes"}
-
-## [!UICONTROL Catalog enrichment]
-
-[!BADGE Nur PaaS]{type=Informative url="https://experienceleague.adobe.com/de/docs/commerce/user-guides/product-solutions" tooltip="Gilt nur für Adobe Commerce in Cloud-Projekten (von Adobe verwaltete PaaS-Infrastruktur) und lokale Projekte."}
-
-Verwenden Sie [Kataloganreicherung](catalog-enrichment.md), um die von KI vorgeschlagenen Verbesserungen der Produktnamen und langen Beschreibungen zu überprüfen und anzuwenden, damit Ihr Katalog in LLM und KI-unterstützten Discovery korrekt dargestellt wird.
