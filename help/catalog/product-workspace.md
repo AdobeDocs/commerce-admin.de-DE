@@ -41,7 +41,7 @@ ht-degree: 0%
 ---
 # Produktarbeitsbereich
 
-Der Arbeitsbereich Produkt ist für alle Produkttypen grundsätzlich identisch, obwohl sich die Auswahl der Felder je nach verwendetem Attributsatz ändert. Die Produktattribute befinden sich am Anfang des Formulars, gefolgt von erweiterbaren Abschnitten mit Produktinformationen. Wenn ein neues Produkt zum ersten Mal gespeichert wird, wird die Auswahl _[!UICONTROL Store View]_oben links im Formular angezeigt.
+Der Arbeitsbereich Produkt ist für alle Produkttypen grundsätzlich identisch, obwohl sich die Auswahl der Felder je nach verwendetem Attributsatz ändert. Die Produktattribute befinden sich am Anfang des Formulars, gefolgt von erweiterbaren Abschnitten mit Produktinformationen. Wenn ein neues Produkt zum ersten Mal gespeichert wird, wird die Auswahl _[!UICONTROL Store View]_&#x200B;oben links im Formular angezeigt.
 
 ![Produktarbeitsbereich](./assets/product-workspace-ee.png){width="700" zoomable="yes"}
 
@@ -68,7 +68,7 @@ Um einen Abschnitt zu erweitern oder zu reduzieren, klicken Sie entweder auf das
 
 ## Menü [!UICONTROL Save]
 
-Das Menü _[!UICONTROL Save]_enthält mehrere Optionen, mit denen Sie speichern und fortfahren, ein Produkt speichern und erstellen, das Produkt speichern und duplizieren oder speichern und schließen können.
+Das Menü _[!UICONTROL Save]_&#x200B;enthält mehrere Optionen, mit denen Sie speichern und fortfahren, ein Produkt speichern und erstellen, das Produkt speichern und duplizieren oder speichern und schließen können.
 
 ![Menü speichern](./assets/product-save-menu.png){width="600" zoomable="yes"}
 
@@ -77,7 +77,7 @@ Das Menü _[!UICONTROL Save]_enthält mehrere Optionen, mit denen Sie speichern 
 | [!UICONTROL Save] | Speichern Sie das aktuelle Produkt und arbeiten Sie weiter. |
 | [!UICONTROL Save & New] | Speichern und schließen Sie das aktuelle Produkt, und beginnen Sie ein neues Produkt basierend auf demselben Produkttyp und derselben Vorlage. |
 | [!UICONTROL Save & Duplicate] | Speichern und schließen Sie das aktuelle Produkt, und öffnen Sie eine neue Duplikatkopie. |
-| [!UICONTROL Save & Close] | Aktuelles Produkt speichern und zum Arbeitsbereich _[!UICONTROL Products]_zurückkehren. |
+| [!UICONTROL Save & Close] | Aktuelles Produkt speichern und zum Arbeitsbereich _[!UICONTROL Products]_&#x200B;zurückkehren. |
 
 {style="table-layout:auto"}
 
