@@ -4,9 +4,9 @@ user-guide-description: Umfassende Informationen zu Katalogverwaltungsfunktionen
 breadcrumb-title: Katalogverwaltung
 role: Admin, Leader, User
 feature: Catalog Management
-source-git-commit: 58face244f8963cdd5eb8da355f60c34e223b591
+source-git-commit: 0e60b2175ace55a37507a68444b5afca807cb631
 workflow-type: tm+mt
-source-wordcount: '252'
+source-wordcount: '250'
 ht-degree: 1%
 ---
 
@@ -87,7 +87,6 @@ ht-degree: 1%
     + [Design](settings-advanced-design.md)
     + [AutoSettings](product-autosettings.md)
     + [Geschenkoptionen](product-gift-options.md)
-    + [Kataloganreicherung](catalog-enrichment.md)
 + Produktattribute {#product-attributes}
   + [Attributübersicht](product-attributes.md)
   + [Attributeingabetyp](attributes-input-types.md)

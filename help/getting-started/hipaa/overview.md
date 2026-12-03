@@ -42,9 +42,9 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: ae2baff593e99593826d93101aba6a7f7e5d36bb
+source-git-commit: f93a1277fb568674c4df853bf30758896d0100c8
 workflow-type: tm+mt
-source-wordcount: '2658'
+source-wordcount: '2660'
 ht-degree: 1%
 ---
 # HIPAA-Bereitschaft auf Adobe Commerce
@@ -53,14 +53,14 @@ ht-degree: 1%
 
 >[!IMPORTANT]
 >
->**Haftungsausschluss**<br/>
+>**Rechtlicher Haftungsausschluss**<br/>
 >Diese Informationen sollen Adobe-Kunden bei der Beantwortung ihrer Fragen zu Adobe HIPAA-fähigen Services helfen. Sie stellt keine Rechtsberatung dar. Händler sollten sich mit ihrem eigenen Rechtsbeistand beraten, um sich über ihre Verpflichtungen aus dem HIPAA und die angemessene Verwendung und Konfiguration der Produkte von Adobe zu informieren.
 
 >[!BEGINSHADEBOX]
 
 **Health Insurance Portability and Accountability Act (HIPAA)**
 
-Der Health Insurance Portability and Accountability Act (HIPAA) ist das wichtigste US-amerikanische Gesetz zum Schutz der Privatsphäre im Gesundheitswesen und wird vom US-amerikanischen Gesundheitsministerium (US Department of Health and Human Services, HHS) durchgesetzt. HIPAA gilt für _abgedeckte Rechtssubjekte_ (wie Gesundheitsdienstleister, Versicherer und Clearinghäuser) und _Geschäftspartner_ (wie solche Rechtssubjekte, die Dienstleistungen für abgedeckte Rechtssubjekte erbringen). HIPAA-Anforderungen sind in drei separaten Regeln festgelegt: Datenschutzregel, Sicherheitsregel und Regel für Verletzungsbenachrichtigungen. Adobe fungiert als Business Associate für bestimmte Produkte, die Adobe als „HIPAA-fähige Services“ einstuft. Daten, die unter HIPAA geregelt sind, werden als _Protected Health Information_ oder PHI bezeichnet. PHI ist eine Untergruppe von Gesundheitsinformationen, die (1) von einem Gesundheitsdienstleister, einem Gesundheitsplan oder einer Clearingstelle für Gesundheitsdienstleistungen erstellt oder empfangen werden, (2) sich auf die vergangene, gegenwärtige oder zukünftige physische oder psychische Gesundheit oder den Zustand einer Person, die Gesundheitsversorgung einer Person oder die vergangene, gegenwärtige oder zukünftige Zahlung für die Gesundheitsversorgung einer Person beziehen und (3) die Person oder in Bezug auf die eine vernünftige Grundlage für die Annahme besteht, dass die Informationen zur Identifizierung der Person verwendet werden können. Die HIPAA-Datenschutz- und Sicherheitsregeln verlangen, dass eine abgedeckte Organisation schriftliche Zusicherungen von einem Geschäftspartner in Form einer Business Associate Agreement (BAA) erhält, die den Geschäftspartner verpflichten, die Privatsphäre und Sicherheit der PHI der abgedeckten Organisation zu schützen. Weitere Informationen finden Sie unter [HIPAA und Adobe-Produkte und -Services](https://www.adobe.com/de/trust/compliance/hipaa-hds/hipaa-ready.html) im Adobe Trust Center.
+Der Health Insurance Portability and Accountability Act (HIPAA) ist das wichtigste US-amerikanische Gesetz zum Schutz der Privatsphäre im Gesundheitswesen und wird vom US-amerikanischen Gesundheitsministerium (US Department of Health and Human Services, HHS) durchgesetzt. HIPAA gilt für _abgedeckte Entitäten_ (z. B. Gesundheitsdienstleister, Versicherer und Clearinghäuser) und _Geschäftspartner_ (z. B. die Entitäten, die Dienstleistungen für abgedeckte Entitäten erbringen). HIPAA-Anforderungen sind in drei separaten Regeln festgelegt: Datenschutzregel, Sicherheitsregel und Regel für Verletzungsbenachrichtigungen. Adobe fungiert als Business Associate für bestimmte Produkte, die Adobe als „HIPAA-fähige Services“ einstuft. Daten, die unter HIPAA geregelt sind, werden als _geschützte Gesundheitsinformationen_ oder PHI bezeichnet. PHI ist eine Untergruppe von Gesundheitsinformationen, die (1) von einem Gesundheitsdienstleister, einem Gesundheitsplan oder einer Clearingstelle für Gesundheitsdienstleistungen erstellt oder empfangen werden, (2) sich auf die vergangene, gegenwärtige oder zukünftige physische oder psychische Gesundheit oder den Zustand einer Person, die Gesundheitsversorgung einer Person oder die vergangene, gegenwärtige oder zukünftige Zahlung für die Gesundheitsversorgung einer Person beziehen und (3) die Person oder in Bezug auf die eine vernünftige Grundlage für die Annahme besteht, dass die Informationen zur Identifizierung der Person verwendet werden können. Die HIPAA-Datenschutz- und Sicherheitsregeln verlangen, dass eine abgedeckte Organisation schriftliche Zusicherungen von einem Geschäftspartner in Form einer Business Associate Agreement (BAA) erhält, die den Geschäftspartner verpflichten, die Privatsphäre und Sicherheit der PHI der abgedeckten Organisation zu schützen. Weitere Informationen finden Sie unter [HIPAA und Adobe-Produkte und -Services](https://www.adobe.com/de/trust/compliance/hipaa-hds/hipaa-ready.html) im Adobe Trust Center.
 
 >[!ENDSHADEBOX]
 
@@ -68,13 +68,13 @@ Der Health Insurance Portability and Accountability Act (HIPAA) ist das wichtigs
 
 Die Adobe Commerce HIPAA-fähige Erweiterung fügt Adobe Commerce-Installationen zusätzliche Funktionen und Merkmale hinzu, die es Händlern ermöglichen, ihre jeweiligen HIPAA-Verpflichtungen zu erfüllen.
 
-Die Erweiterung &quot;Adobe Commerce HIPAA-Ready“, `magento/hipaa-ee` für Adobe Commerce in Cloud-Infrastrukturen oder Adobe Managed Services-Projekten verfügbar ist. Der HIPAA-fähige Installationsprozess von Adobe Commerce deaktiviert einige native Services und Funktionen, um HIPAA-Anforderungen zu erfüllen. Siehe [Deaktivierte Services und Funktionen](#disabled-services-and-features).
+Die Adobe Commerce HIPAA-fähige Erweiterung `magento/hipaa-ee` ist für Adobe Commerce in Cloud-Infrastrukturen oder Adobe Managed Services-Projekten verfügbar. Der HIPAA-fähige Installationsprozess von Adobe Commerce deaktiviert einige native Services und Funktionen, um HIPAA-Anforderungen zu erfüllen. Siehe [Deaktivierte Services und Funktionen](#disabled-services-and-features).
 
 >[!NOTE]
 >
 >Der Zugriff auf HIPAA-fähige Funktionen ist nur für Händler verfügbar, die das Add-on für das Gesundheitswesen für Adobe Commerce erworben haben.
 
-*Diese Materialien dienen nur zu Informationszwecken. Die Bereitstellung dieser Informationen berechtigt den Empfänger nicht zu vertraglichen oder sonstigen Rechten. Es wurden zwar Anstrengungen unternommen, um die Richtigkeit der Informationen zum Zeitpunkt ihrer Bereitstellung sicherzustellen, es wird jedoch keine Gewähr für die Richtigkeit und Vollständigkeit dieser Informationen gegeben. Adobe ist nicht verpflichtet, diese Informationen zu aktualisieren, wenn sich die Gesetze oder die Produkte von Adobe ändern. Außerdem darf dieses Dokument ohne schriftliche Zustimmung von Adobe nicht an andere Personen als die vorgesehene Empfängerin oder den Empfänger verteilt werden.*
+*Diese Materialien dienen nur zu Informationszwecken. Die Bereitstellung dieser Informationen berechtigt den Empfänger nicht zu vertraglichen oder sonstigen Rechten. Es wurden zwar Anstrengungen unternommen, um die Richtigkeit der Informationen zum Zeitpunkt ihrer Bereitstellung sicherzustellen, es wird jedoch keine Gewähr für die Richtigkeit und Vollständigkeit dieser Informationen gegeben. Adobe ist nicht verpflichtet, diese Informationen zu aktualisieren, wenn sich die Gesetze oder die Produkte von Adobe ändern. Außerdem darf dieses Dokument ohne schriftliche Zustimmung von Adobe nicht an eine andere Partei als die vorgesehene Empfängerin oder den Empfänger verteilt werden.*
 
 ## Systemanforderungen
 
@@ -85,7 +85,7 @@ Die folgende Tabelle zeigt die Kompatibilität zwischen Adobe Commerce-Versionen
 | 2.4.8-p5 | 1.3.0 | Unterstützung für 2.4.8-p5 erfordert einen [Kompatibilitäts-Patch](https://experienceleague.adobe.com/de/docs/experience-cloud-kcs/kbarticles/ka-30555) |
 | 2.4.7-p4 und höher -p Versionen | 1.2.0 | Unterstützung für 2.4.7-P4 erfordert einen [Kompatibilitäts-Patch](https://experienceleague.adobe.com/de/docs/experience-cloud-kcs/kbarticles/ka-27147) |
 | 2.4.6-p9 - 2.4.6-p10 | 1.2.0 | |
-| 2.4.6-p8 | 1.1.0 | Die Unterstützung für [Datendienste](#adobe-commerce-services) wurde mit Version 1.1.0 eingeführt |
+| 2.4.6-p8 | 1.1.0 | Die Unterstützung für [Daten-Services](#adobe-commerce-services) wurde in 1.1.0 eingeführt |
 | 2.4.6-p3 - 2.4.6-p7 | 1.0.0 | |
 
 >[!IMPORTANT]
@@ -106,7 +106,7 @@ Die folgende Tabelle zeigt die Kompatibilität zwischen Adobe Commerce-Versionen
 
 >[!ENDSHADEBOX]
 
-Installieren Sie die neueste Version der HIPAA-fähigen Service-Erweiterung (`magento/hipaa-ee`) von Adobe auf einer Instanz, auf der eine unterstützte Adobe Commerce-Version ausgeführt wird (siehe [Systemanforderungen](#system-requirements)). Die Erweiterung wird als Composer-Metapaket aus dem Repository [repo.magento.com](https://repo.magento.com) bereitgestellt. Das Metapaket enthält die Sammlung von Modulen, die die HIPAA-Funktionen für eine Adobe Commerce-Instanz aktivieren.
+Installieren Sie die neueste Version der Adobe-Erweiterung „HIPAA-fähige Services“ (`magento/hipaa-ee`) auf einer Instanz, auf der eine unterstützte Adobe Commerce-Version ausgeführt wird (siehe [Systemanforderungen](#system-requirements)). Die Erweiterung wird als Composer-Metapaket aus dem Repository [repo.magento.com](https://repo.magento.com) bereitgestellt. Das Metapaket enthält die Sammlung von Modulen, die die HIPAA-Funktionen für eine Adobe Commerce-Instanz aktivieren.
 
 >[!NOTE]
 >
@@ -124,7 +124,7 @@ Installieren Sie die neueste Version der HIPAA-fähigen Service-Erweiterung (`ma
    magento-cloud environment:checkout <environment-id>
    ```
 
-1. Fügen Sie das Metapaket-`magento/hipaa-ee` mithilfe der Composer-CLI zur Composer-Konfiguration hinzu.
+1. Fügen Sie das Metapaket `magento/hipaa-ee` mit der Composer-CLI zur Composer-Konfiguration hinzu.
 
    ```shell
    composer require "magento/hipaa-ee" --no-update
@@ -144,11 +144,11 @@ Installieren Sie die neueste Version der HIPAA-fähigen Service-Erweiterung (`ma
    git push origin <branch-name>
    ```
 
-   Durch das Pushen der Aktualisierungen wird der [Commerce-Cloud-Bereitstellungsprozess](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/develop/deploy/process) zum Anwenden der Änderungen initiiert. Überprüfen Sie den Bereitstellungsstatus im [Bereitstellungsprotokoll](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/develop/test/log-locations).
+   Durch das Pushen der Aktualisierungen wird der [Commerce-Cloud-Bereitstellungsprozess](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/develop/deploy/process) eingeleitet, um die Änderungen anzuwenden. Überprüfen Sie den Bereitstellungsstatus im [Bereitstellungsprotokoll](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/develop/test/log-locations).
 
 ### Installation überprüfen
 
-Nachdem die Aktualisierungen bereitgestellt wurden, stellen Sie sicher, dass die `Hipaa*`-Erweiterung installiert ist
+Nachdem die Aktualisierungen bereitgestellt wurden, überprüfen Sie, ob die Erweiterung `Hipaa*` installiert ist
 
 1. Verwenden Sie SSH, um sich bei der Remote-Cloud-Umgebung anzumelden.
 
@@ -181,11 +181,11 @@ Nachdem die Aktualisierungen bereitgestellt wurden, stellen Sie sicher, dass die
    <truncated for brevity>
    ```
 
-   Alle Module mit dem Präfix `Magento_Hipaa` müssen im Abschnitt Aktivierte Module aufgeführt werden.
+   Alle Module mit dem Präfix `Magento_Hipaa` müssen sich im Abschnitt „Aktivierte Module“ befinden.
 
 ## Funktionsverbesserungen für HIPAA-Bereitschaft
 
-Die `magento/hipaa-ee`-Erweiterung führt einige Änderungen und Verbesserungen am Commerce-Basisprodukt ein. Die folgenden Abschnitte enthalten Details zu diesen Änderungen und dazu, wie sie das Basisprodukt ändern.
+Die Erweiterung `magento/hipaa-ee` führt einige Änderungen und Verbesserungen am Commerce-Basisprodukt ein. Die folgenden Abschnitte enthalten Details zu diesen Änderungen und dazu, wie sie das Basisprodukt ändern.
 
 ### Aktionsprotokolle
 
@@ -195,23 +195,23 @@ Aktionsprotokolle erfassen auch Ereignisse, wenn Adobe-Services auf Ihre Speiche
 
 #### Bericht zu Aktionslogs
 
-Das _Aktionslogs_ Berichtsraster (**[!UICONTROL System]** > Aktionsprotokolle > Bericht) wurde geändert, um Kundenaktionen aufzunehmen, die über die Admin-Benutzeroberfläche und -API ausgeführt werden.
+Das Berichtsraster _Aktionsprotokolle_ (**[!UICONTROL System]** > Aktionsprotokolle > Bericht) wurde geändert, um Kundenaktionen zu berücksichtigen, die über die Admin-Benutzeroberfläche und -API ausgeführt werden.
 
 1. Es wurden zwei Spalten hinzugefügt:
    - ***Source***: Zeigt an, wo die Aktion ausgeführt wurde.
      Werte: `Admin UI` | `Customer UI` | `REST API` | `SOAP API` | `GraphQL API`
-   - ***Client-***: Zeigt den Client-Typ an.
+   - ***Clienttyp***: Zeigt den Clienttyp an.
      Werte: Kunde | Admin | Integration
 
-2. Die Spalte ***Benutzername*** wurde in &quot;***&quot;***
-   - ***Client-Kennung***: Zeigt die Anmelde-ID des Benutzers an, der die Aktion ausgeführt hat.
+2. Die Spalte ***Benutzername*** wurde in ***Client-Kennung*** umbenannt
+   - ***Client-ID***: Zeigt die Anmelde-ID des Benutzers an, der die Aktion ausgeführt hat.
      Werte:
      - eine E-Mail, wenn Client-Typ Kunde ist
      - Benutzername, wenn Client-Typ „Admin“ ist
      - ein Name, wenn Client-Typ „Integration“ ist
 
-3. Die Spalte ***Vollständiger Aktionsname*** wurde in &quot;***&quot;***
-   - ***Target***: Zeigt den Aktionsnamen an.
+3. Die Spalte ***Vollständiger Aktionsname*** wurde in ***Target*** umbenannt
+   - ***Ziel***: Zeigt den Aktionsnamen an.
      Werte:
      - Ein Endpunkt, wenn Source eine REST-API oder SOAP-API ist
      - Abfrage- oder Mutationsname einer GraphQL-API
@@ -227,22 +227,22 @@ Die HIPAA-Funktion zur Einschränkung von Suchergebnissen für Kunden in Adobe C
 
 #### Wichtigste Funktionen
 
-- **Sucheinschränkungen**: Benutzende ohne die erforderlichen Rollen können nicht nach Kundendatensätzen suchen oder diese anzeigen.
-- **Obligatorische Suche nach Zugriff**: Im Gegensatz zum standardmäßigen Adobe Commerce-Verhalten sind Kundeninformationen nicht ohne Suchen sichtbar. Dadurch wird sichergestellt, dass Benutzende spezifische Details zu einem Kunden kennen müssen, um seine Informationen zu finden.
-- **Eingeschränkte Suchergebnisse**: Suchergebnisse, die den Kriterien entsprechen, sind auf 10 Datensätze beschränkt, sodass nur eine überschaubare Anzahl von Datensätzen gleichzeitig angezeigt wird.
+- **Sucheinschränkungen**: Benutzende ohne die erforderlichen Rollen können keine Kundendatensätze suchen oder anzeigen.
+- **Obligatorische Suche nach Zugriff**: Im Gegensatz zum standardmäßigen Adobe Commerce-Verhalten können Kundeninformationen nicht angezeigt werden, ohne eine Suche durchzuführen. Dadurch wird sichergestellt, dass Benutzende spezifische Details zu einem Kunden kennen müssen, um seine Informationen zu finden.
+- **Eingeschränkte Suchergebnisse**: Suchergebnisse, die den Kriterien entsprechen, sind auf 10 Datensätze beschränkt, sodass jeweils nur eine überschaubare Anzahl von Datensätzen angezeigt wird.
 - **Mindestanzahl von Filtern**: Benutzer müssen mindestens drei Filter anwenden (z. B. E-Mail, Nachname und Status), um eine Suche durchzuführen und sicherzustellen, dass die Suchen spezifisch und zielgerichtet sind.
 - **Filterbenachrichtigungen**: Wenn Sucheinschränkungen aktiviert sind, werden Benutzende benachrichtigt, Filter anzuwenden, um ihre Suchergebnisse zu verfeinern.
 
 #### Konfiguration
 
-Die Konfiguration zur Begrenzung der Anzahl der Kunden in den Suchergebnissen befindet sich im Admin-Bereich unter **[!UICONTROL Stores]** > **[!UICONTROL Configuration]** > **[!UICONTROL Advanced]** > **[!UICONTROL Admin]** > **[!UICONTROL Admin Grids]**. Diese Konfiguration ist standardmäßig aktiviert, wenn die `hipaa-ee`-Erweiterung installiert ist.
+Die Konfiguration zur Begrenzung der Anzahl der Kunden in den Suchergebnissen befindet sich im Admin-Bedienfeld unter **[!UICONTROL Stores]** > **[!UICONTROL Configuration]** > **[!UICONTROL Advanced]** > **[!UICONTROL Admin]** > **[!UICONTROL Admin Grids]**. Diese Konfiguration ist standardmäßig aktiviert, wenn die Erweiterung `hipaa-ee` installiert ist.
 
-- **Begrenzung der Anzahl der Kunden im Raster**: Mit dieser Einstellung können Sie die Begrenzung der Anzahl der Kunden, die in den Rastersuchergebnissen angezeigt werden, aktivieren oder deaktivieren.
+- **Anzahl der Kunden im Raster begrenzen**: Mit dieser Einstellung können Sie die Begrenzung der Anzahl der in den Rastersuchergebnissen angezeigten Kunden aktivieren oder deaktivieren.
 - **Suchergebnis-Limit für Kundenraster**: Diese Einstellung gibt die maximale Anzahl von Kundendatensätzen an, die in den Rastersuchergebnissen angezeigt werden können.
 
 #### Betroffene Funktionsbereiche
 
-Die Suchergebniseinschränkungsfunktion gilt für Kundenraster auf der Seite Admin-Bestellung erstellen (**[!UICONTROL Sales]** > **[!UICONTROL Orders]** > **[!UICONTROL Create New Order]**) und der Seite Kunden (**[!UICONTROL Customers]** > **[!UICONTROL All Customers]**).
+Die Suchergebniseinschränkungsfunktion gilt für Kundenraster auf der Admin-Seite „Auftrag erstellen“ (**[!UICONTROL Sales]** > **[!UICONTROL Orders]** > **[!UICONTROL Create New Order]**) und auf der Kundenseite (**[!UICONTROL Customers]** > **[!UICONTROL All Customers]**).
 
 - Filter werden standardmäßig geöffnet.
 - Benutzer müssen mindestens drei Filter anwenden, um eine Suche durchzuführen.
@@ -263,7 +263,7 @@ Die Verbesserungen der Import- und Exportfunktionen konzentrieren sich auf die V
 
 >[!NOTE]
 >
->Diese ***Verbesserungen ändern nicht die Kernlogik zum Importieren und Exportieren*** sondern erweitern die Funktionalität, um eine umfassendere Protokollierung und eine verbesserte Datenzuordnung zu ermöglichen. Die grundlegende Funktionalität von Import und Export bleibt unverändert. Benutzer können die vorhandenen Funktionen und Workflows weiterhin unterbrechungsfrei verwenden.
+>Diese ***Verbesserungen ändern nicht die Kernlogik zum Importieren und Exportieren***. Sie erweitern vielmehr die Funktionalität, um eine umfassendere Protokollierung und eine verbesserte Datenzuordnung zu bieten. Die grundlegende Funktionalität von Import und Export bleibt unverändert. Benutzer können die vorhandenen Funktionen und Workflows weiterhin unterbrechungsfrei verwenden.
 
 #### Protokollierung administrativer Aktionen
 
@@ -285,20 +285,20 @@ Um Admin-Benutzern die Möglichkeit zu geben, informativere Raster anzuzeigen, b
 
 #### Export ([!UICONTROL System] > _[!UICONTROL Data Transfer]_> [!UICONTROL Export])
 
-- **[!UICONTROL ID]** Spalte hinzugefügt.
-- **[!UICONTROL Requested At]** Spalte hinzugefügt (_Datum und Uhrzeit der Exportanfrage_).
-- Eine **[!UICONTROL User]** Spalte wurde hinzugefügt _Benutzername eines Administrators, der die Anfrage durchgeführt hat_).
-- **[!UICONTROL Action]** Spalte entfernt.
-- Der **[!UICONTROL Download]** Link wurde in eine **[!UICONTROL File name]** Spalte verschoben _z. B. das Raster Importverlauf_.
-- Die Aktion zum Löschen einer exportierten Datei wurde deaktiviert _zur Verbesserung des Trackings_.
+- Spalte **[!UICONTROL ID]** hinzugefügt.
+- Spalte **[!UICONTROL Requested At]** hinzugefügt (_Datum und Uhrzeit der Exportanfrage_).
+- Spalte **[!UICONTROL User]** hinzugefügt (_Benutzername eines Administrators, der die Anfrage ausgeführt hat_).
+- Eine Spalte **[!UICONTROL Action]** wurde entfernt.
+- Der Link **[!UICONTROL Download]** wurde in eine Spalte **[!UICONTROL File name]** verschoben (_, wie das Raster „Importverlauf“_).
+- Die Aktion zum Löschen einer exportierten Datei (_) wurde deaktiviert, um das Tracking zu verbessern._
 - Sortierung für alle Spalten außer **[!UICONTROL File name]** aktiviert.
 - Filterung für alle Spalten aktiviert.
 
 #### Geplante Importe und Exporte ([!UICONTROL System] > _[!UICONTROL Data Transfer]_> [!UICONTROL Scheduled Import/Export])
 
-- **[!UICONTROL ID]** Spalte hinzugefügt.
-- Eine **[!UICONTROL Scheduled At]** Spalte wurde hinzugefügt (_Datum und Uhrzeit der Planung des Imports oder Exports_).
-- Eine **[!UICONTROL User]** Spalte wurde hinzugefügt (der _Benutzername eines Admin-Benutzers, der den Import oder Export geplant hat_).
+- Spalte **[!UICONTROL ID]** hinzugefügt.
+- Eine Spalte **[!UICONTROL Scheduled At]** wurde hinzugefügt (Datum und Uhrzeit _des geplanten Imports oder Exports_).
+- Eine Spalte **[!UICONTROL User]** wurde hinzugefügt (der _Benutzername eines Admin-Benutzers, der den Import oder Export geplant hat_).
 
 ## HIPAA-fähige Services und Tools
 
@@ -317,18 +317,18 @@ In der folgenden Tabelle sind die Adobe Commerce-Services aufgeführt, die für 
 | Service | produktionsfremd | Produktion |
 |-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------|------------|
 | [Adobe Developer App Builder](https://developer.adobe.com/app-builder/docs/intro_and_overview/) | Ja | Ja |
-| [API Mesh für Adobe Developer App Builder](https://developer.adobe.com/graphql-mesh-gateway/) | Ja | Ja |
+| [API-Mesh für Adobe Developer App Builder](https://developer.adobe.com/graphql-mesh-gateway/) | Ja | Ja |
 | [SaaS-Datenexport](https://experienceleague.adobe.com/de/docs/commerce/saas-data-export/overview) | Ja | Ja |
 | [Live-Suche](https://experienceleague.adobe.com/de/docs/commerce/live-search/overview) | Nein | Nein |
 | [Produktempfehlungen](https://experienceleague.adobe.com/de/docs/commerce/product-recommendations/overview) | Nein | Nein |
-| [Zahlungsdienste](https://experienceleague.adobe.com/de/docs/commerce/payment-services/guide-overview) | Nein | Nein |
-| [Back-Office-Ereignisse der Datenverbindung](https://experienceleague.adobe.com/de/docs/commerce/data-connection/event-forwarding/events-backoffice) | Ja | Ja |
-| [Datenverbindungs-Storefront-Ereignisse](https://experienceleague.adobe.com/de/docs/commerce/data-connection/event-forwarding/events#storefront-events) | Nein | Nein |
+| [Zahlungs-Services](https://experienceleague.adobe.com/de/docs/commerce/payment-services/guide-overview) | Nein | Nein |
+| [Backoffice-Ereignisse der Datenverbindung](https://experienceleague.adobe.com/de/docs/commerce/data-connection/event-forwarding/events-backoffice) | Ja | Ja |
+| [Storefront-Ereignisse für die Datenverbindung](https://experienceleague.adobe.com/de/docs/commerce/data-connection/event-forwarding/events#storefront-events) | Nein | Nein |
 | [Audience Activation](/help/customers/audience-activation.md) | Nein | Nein |
 
 ### Tools
 
-Mit dem [Security Scan Tool](../../systems/security-scan.md) für Adobe Commerce können Sie Ihren Store überwachen, um sicherzustellen, dass alle erforderlichen Sicherheitskontrollen aktiviert sind und betriebsbereit sind. Zusätzlich zu den standardmäßigen Sicherheitsprüfungen hat Adobe das Tool erweitert, um HIPAA-spezifische Prüfungen für Kundinnen und Kunden anzuzeigen, die das HIPAA-Angebot für Adobe Commerce verwenden. Die HIPAA-Prüfungen im Security Scan Tool sollen sicherstellen, dass:
+Mit dem [Sicherheits-Scan-Tool](../../systems/security-scan.md) für Adobe Commerce können Sie Ihren Store überwachen, um sicherzustellen, dass alle erforderlichen Sicherheitskontrollen aktiviert und betriebsbereit sind. Zusätzlich zu den standardmäßigen Sicherheitsprüfungen hat Adobe das Tool erweitert, um HIPAA-spezifische Prüfungen für Kundinnen und Kunden anzuzeigen, die das HIPAA-Angebot für Adobe Commerce verwenden. Die HIPAA-Prüfungen im Security Scan Tool sollen sicherstellen, dass:
 
 - Auditing-Module sind nicht deaktiviert
 - Die Zwei-Faktor-Authentifizierung (2FA) ist nicht deaktiviert
@@ -336,7 +336,7 @@ Mit dem [Security Scan Tool](../../systems/security-scan.md) für Adobe Commerce
 - Alle installierten Erweiterungen entsprechen einer vordefinierten Zulassungsliste
 - Es sind keine nicht unterstützten Adobe-Services installiert
 
-Sie können [das Tool konfigurieren](../../systems/security-scan.md#run-a-security-scan) um Ihnen E-Mail-Benachrichtigungen mit Details aus geplanten Scans zu senden oder [Berichte manuell anzuzeigen](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/launch/overview).
+Sie können [das Tool konfigurieren](../../systems/security-scan.md#run-a-security-scan), um Ihnen E-Mail-Benachrichtigungen mit Details aus geplanten Scans zu senden oder [Berichte manuell anzuzeigen](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/launch/overview).
 
 ## Deaktivierte Funktionen
 
@@ -344,12 +344,12 @@ Um HIPAA-Anforderungen zu erfüllen, sind einige von Adobe Commerce unterstützt
 
 Die folgenden Funktionen sind im Modul HIPAA-Bereitschaft standardmäßig deaktiviert. Händler können diese Funktionen auf eigenes Risiko aktivieren.
 
-- **[Transaktions-E-](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/project/sendgrid)**: SendGrid ist standardmäßig deaktiviert, da der Service nicht HIPAA-fähig ist. Adobe Commerce bietet eine Integrationsoption, die Sie mit Ihrem eigenen [AWS Simple Email Service](https://docs.aws.amazon.com/ses/)-Konto verwenden können. Weitere Konfigurationsdetails erhalten Sie von Ihrem Customer Technical Account Manager oder dem Adobe Commerce Support.
+- **[Transaktions-E-Mail](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/project/sendgrid)** - SendGrid ist standardmäßig deaktiviert, da der Service nicht HIPAA-fähig ist. Adobe Commerce bietet eine Integrationsoption, die Sie mit Ihrem eigenen [AWS Simple Email Service](https://docs.aws.amazon.com/ses/)-Konto verwenden können. Weitere Konfigurationsdetails erhalten Sie von Ihrem Customer Technical Account Manager oder dem Adobe Commerce Support.
 
-- **[Gast-Checkout](../../stores-purchase/checkout-guest.md)** - Diese Funktion stellt ein potenzielles Risiko für verschiedene Aspekte von HIPAA dar, einschließlich Protokollierung, Zugriffskontrolle, PHI-Hygiene und Herkunft und möglicherweise mehr.
+- **[Gast-Checkout](../../stores-purchase/checkout-guest.md)**: Diese Funktion stellt ein potenzielles Risiko für verschiedene Aspekte von HIPAA dar, einschließlich Protokollierung, Zugriffskontrolle, PHI-Hygiene und Herkunft und möglicherweise mehr.
 
-- **[Newsletter-Funktion](../../merchandising-promotions/newsletters.md)** - Diese Funktion ist deaktiviert, um die Verwendung von PHI in einem Marketing-Kontext zu verhindern.
+- **[Newsletter-Funktion](../../merchandising-promotions/newsletters.md)**: Diese Funktion ist deaktiviert, um zu verhindern, dass PHI in einem Marketing-Kontext verwendet wird.
 
-- **[Einstellung des erweiterten Reporting-](../../getting-started/business-intelligence.md)**: Diese Konfigurationseinstellung ist deaktiviert, um zu verhindern, dass PHI für die Analyse und das Reporting verwendet wird.
+- **[Service-Einstellung für erweiterte Berichte](../../getting-started/business-intelligence.md)**: Diese Konfigurationseinstellung ist deaktiviert, um zu verhindern, dass PHI für Analysen und Berichte verwendet wird.
 
-- **[Kataloganreicherung](../../catalog/catalog-enrichment.md)** - Diese Funktion ist deaktiviert, da sie auf nicht HIPAA-fähige KI-Services ([!DNL Commerce Catalog Agent] und [!DNL Adobe LLM Optimizer]) angewiesen ist, die Storefront- und Katalogsignale außerhalb der HIPAA-fähigen Grenze analysieren. Die Aktivierung dieser Funktion könnte PHI für Systeme verfügbar machen, die nicht von den HIPAA-fähigen Services von Adobe abgedeckt werden.
+- **[Katalog- und PDP-Anreicherung](../../ai-product-discovery/guide-overview.md)**: Diese Funktion ist deaktiviert, da sie auf nicht HIPAA-fähigen KI-Services ([!DNL Commerce Catalog Agent] und [!DNL Adobe Brand Visibility]) beruht, die Storefront- und Katalogsignale außerhalb der HIPAA-fähigen Grenze analysieren. Die Aktivierung dieser Funktion könnte PHI für Systeme verfügbar machen, die nicht von den HIPAA-fähigen Services von Adobe abgedeckt werden.
