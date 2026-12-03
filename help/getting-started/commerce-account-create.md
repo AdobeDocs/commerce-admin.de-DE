@@ -1,7 +1,7 @@
 ---
 title: Commerce-Konto erstellen und aufrufen
 description: Erfahren Sie, wie Sie ein [!DNL Commerce]-Konto erstellen, sich mit einer Adobe ID anmelden, Ihre MAGE-ID verknüpfen, Ihr Kennwort zurücksetzen und den Kontozugriff für vertrauenswürdige Benutzer freigeben.
-badgePaas: label="Nur PaaS" type="Informative" url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Gilt nur für Adobe Commerce in Cloud-Projekten (von Adobe verwaltete PaaS-Infrastruktur) und lokale Projekte."
+badgePaas: label="Nur PaaS" type="Informative" url="https://experienceleague.adobe.com/de/docs/commerce/user-guides/product-solutions" tooltip="Gilt nur für Adobe Commerce in Cloud-Projekten (von Adobe verwaltete PaaS-Infrastruktur) und lokale Projekte."
 exl-id: 45f938c8-9bd9-4bd3-ac12-cce722a61e03
 feature: User Account
 TQID: 'https://experienceleague.adobe.com/yLnMGRFDtzHhx0bEg5QhKJWc2cr-psvuq9RMEhbHX0s'
@@ -56,7 +56,7 @@ Dieses Thema hilft Ihnen bei Folgendem:
 - Sehen Sie, wie sich [Kontoeigentum und Lizenzen](#account-ownership-and-licenses) auf Ihre Zugriffs- und Support-Berechtigungen auswirken, einschließlich der Suche nach Ihrer [!DNL Commerce]-Organisation.
 - Freigeben des Zugriffs auf Ihr Konto.
 
-Um [Ihren ersten Support-Fall einzureichen](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case) oder Ihre Adobe Commerce-Beziehung außerhalb einer bestimmten Storefront zu verwalten, erstellen Sie zunächst Ihr [!DNL Commerce]-Konto oder greifen Sie darauf zu.
+Um [Ihren ersten Support-Fall einzureichen](https://experienceleague.adobe.com/de/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case) oder Ihre Adobe Commerce-Beziehung außerhalb einer bestimmten Storefront zu verwalten, erstellen Sie zunächst Ihr [!DNL Commerce]-Konto oder greifen Sie darauf zu.
 
 Greifen Sie auf der Anmeldeseite [[!DNL Commerce] Konto](https://account.magento.com/customer/account/login) auf Ihr [!DNL Commerce]-Konto zu. Welche Informationen und Services Ihnen zur Verfügung stehen, hängt von der Kontoinhaberschaft, den Berechtigungen und den Berechtigungen Ihres Unternehmens ab.
 
@@ -107,7 +107,7 @@ Jeder kann ein kostenloses [!DNL Commerce]-Konto erstellen. Die von Ihnen verwen
 
 >[!NOTE]
 >
->Nachdem Sie Ihr Konto erstellt haben, empfiehlt Adobe, die [zweistufige Verifizierung für Ihr Adobe ID](https://helpx.adobe.com/account/individual/sign-in-and-security/security-and-recovery/set-up-two-step-verification.html) einzurichten.
+>Nachdem Sie Ihr Konto erstellt haben, empfiehlt Adobe, die [zweistufige Verifizierung für Ihr Adobe ID](https://helpx.adobe.com/de/account/individual/sign-in-and-security/security-and-recovery/set-up-two-step-verification.html) einzurichten.
 
 ## Bei Ihrem [!DNL Commerce]-Konto anmelden {#sign-in-to-your-commerce-account}
 
@@ -159,7 +159,7 @@ Die folgende Tabelle zeigt, was Sie in jeder Situation mit Ihrer Adobe ID- und M
 | Hat Adobe ID, aber noch keine MAGE-ID | Verwendet nur andere Adobe-Produkte oder hat sich noch nie über die Anmeldeseite des [!DNL Commerce]-Kontos angemeldet. | Beim [Adobe Commerce-Konto](https://account.magento.com/customer/account/login) mit einer Adobe ID anmelden. | Bei der ersten erfolgreichen Anmeldung werden das Konto [!DNL Commerce] und die BILD-ID erstellt | Die Bild-ID wird automatisch erstellt und verknüpft |
 | Alter [!DNL Commerce]-Kunde mit alter BILD-ID | Hat eine historische MAGE-ID, aber keine Adobe ID | Erstellen Sie eine Adobe ID unter <https://account.adobe.com> mit derselben E-Mail wie die vorhandene BILD-ID | Anmelden auf der Anmeldeseite des [[!DNL Commerce] Kontos](https://account.magento.com/customer/account/login) mit **[!UICONTROL Sign in with Adobe ID]** | Die bestehende MAGE ID ist mit der neuen Adobe ID verknüpft. |
 | Kontoübertragung an einen neuen Eigentümer oder eine neue E-Mail-Adresse | Der richtige Pfad hängt davon ab, ob der aktuelle und der neue Eigentümer bereits über Adobe-IDs und MAGE-IDs verfügen | Identifizieren Sie Ihren Übertragungstyp unter [Adobe Commerce-Konto übertragen](commerce-account-transfer.md). Einige Übertragungspfade verwenden eine temporäre E-Mail-Adresse. | Nachdem die Adobe ID-E-Mail-Änderungen abgeschlossen sind, sendet der neue Eigentümer eine Support-Anfrage, damit der Support die Kontoaufzeichnungen aktualisieren kann. | Der neue Besitzer hat das Konto [!DNL Commerce]. Die Verantwortung für Cloud-Projekte ändert sich nicht. |
-| Verwendet nur die Anmeldung bei Cloud-Projekten (accounts.magento.cloud) | Kann auf das Cloud-Projekt zugreifen, jedoch nicht auf das klassische Konto [!DNL Commerce]. | Adobe ID weiterhin für das Cloud-Projekt verwenden | Wenn Marketplace/Lizenzen erforderlich sind, melden Sie sich auch auf der Anmeldeseite [[!DNL Commerce] Konto](https://account.magento.com/customer/account/login) mit derselben Adobe ID an. | Ein klassisches [!DNL Commerce]-Konto und eine BILD-ID werden erstellt und mit der Adobe ID verknüpft. Der Zugriff auf Cloud-Projekte bleibt separat. Informationen zum Verbinden Ihrer accounts.magento.cloud- und Magento.com-Anmeldungen finden Sie unter [Verknüpfen von Magento.com und accounts.magento.cloud-Kontoanmeldungen](https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/faq/linking-magento-com-and-accounts-magento-cloud-account-logins). |
+| Verwendet nur die Anmeldung bei Cloud-Projekten (accounts.magento.cloud) | Kann auf das Cloud-Projekt zugreifen, jedoch nicht auf das klassische Konto [!DNL Commerce]. | Adobe ID weiterhin für das Cloud-Projekt verwenden | Wenn Marketplace/Lizenzen erforderlich sind, melden Sie sich auch auf der Anmeldeseite [[!DNL Commerce] Konto](https://account.magento.com/customer/account/login) mit derselben Adobe ID an. | Ein klassisches [!DNL Commerce]-Konto und eine BILD-ID werden erstellt und mit der Adobe ID verknüpft. Der Zugriff auf Cloud-Projekte bleibt separat. Informationen zum Verbinden Ihrer accounts.magento.cloud- und Magento.com-Anmeldungen finden Sie unter [Verknüpfen von Magento.com und accounts.magento.cloud-Kontoanmeldungen](https://experienceleague.adobe.com/de/docs/commerce-knowledge-base/kb/faq/linking-magento-com-and-accounts-magento-cloud-account-logins). |
 
 Wenn Sie [!DNL Commerce] Berechtigungen erwarten, aber keine MAGE-ID sehen, melden Sie sich beim [[!DNL Commerce] Konto](https://account.magento.com/customer/account/login) bei der Adobe ID an, die die mit diesen Berechtigungen verknüpfte E-Mail-Adresse verwendet. Wenn die MAGE-ID oder die Berechtigungen weiterhin nicht angezeigt werden, wenden Sie sich an den Support oder den Kontoinhaber.
 
@@ -174,7 +174,7 @@ Eine [!DNL Commerce]-Organisation ist die Entität im Adobe Experience League-Su
 - Wenn Sie nicht der Kontoinhaber sind, [erstellen Sie zuerst Ihr [!DNL Commerce] Konto](#create-a-commerce-account) und bitten Sie dann den Kontoinhaber, Ihnen [gemeinsamen Zugriff](#providing-shared-access-to-your-commerce-account) zu gewähren, wodurch Sie eingeschränkten Zugriff auf das Konto erhalten.
 - Wenn sich der Kontoinhaber seit August 2022 nicht mehr angemeldet hat, muss er eine Adobe ID mit derselben E-Mail-Adresse wie seine MAGE-ID erstellen. Bevor sie freigegebenen Zugriff gewähren können, müssen sie die Adobe ID mit der MAGE-ID verknüpfen. Siehe [Anmelden bei Ihrem [!DNL Commerce] Konto](#sign-in-to-your-commerce-account).
 - Wenn der Kontoinhaber das Unternehmen verlassen hat, keinen Zugriff mehr auf das Konto hat oder Sie das Konto an eine andere E-Mail-Adresse übertragen müssen, verwenden Sie den [Prozess zur Kontoübertragung](commerce-account-transfer.md), um den Besitz an einen neuen Kontakt oder eine neue E-Mail-Adresse zu übertragen.
-- Wenn Sie beim Senden eines [Support-Falls](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case) Ihre [!DNL Commerce]-Organisation nicht finden können, überprüfen Sie Folgendes:
+- Wenn Sie beim Senden eines [Support-Falls](https://experienceleague.adobe.com/de/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case) Ihre [!DNL Commerce]-Organisation nicht finden können, überprüfen Sie Folgendes:
   - Bestätigen Sie, dass Sie die richtige Organisation ausgewählt haben.
   - Vergewissern Sie sich, dass Ihr Konto über die erforderliche Support-Berechtigung verfügt.
   - Wenn beide Werte korrekt sind, wenden Sie sich an den Support oder den Kontoinhaber, um die Verbindung zwischen Ihrem -Konto und der Organisation zu untersuchen.
@@ -202,4 +202,4 @@ Detaillierte Anweisungen finden Sie unter [Freigeben eines [!DNL Commerce] Konto
 >- [Konto freigeben [!DNL Commerce] 2—Eingeschränkten Zugriff für vertrauenswürdige Benutzer gewähren](commerce-account-share.md)
 >- [Adobe Commerce-Konto übertragen](commerce-account-transfer.md): Verschieben Sie den Besitz an einen neuen Kontakt oder eine neue E-Mail-Adresse.
 >- [Konto schützen [!DNL Commerce] 2—Zwei-Faktor-Authentifizierung aktivieren](commerce-account-secure.md)
->- [Benutzerhandbuch für den Experience League-Support für Adobe Commerce](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide)—Senden und Verwalten von Support-Fällen
+>- [Benutzerhandbuch für den Experience League-Support für Adobe Commerce](https://experienceleague.adobe.com/de/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide)—Senden und Verwalten von Support-Fällen
