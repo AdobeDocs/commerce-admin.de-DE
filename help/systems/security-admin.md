@@ -74,7 +74,7 @@ Technische Informationen finden Sie unter [Sicherheitsübersicht](https://develo
 
 1. Navigieren Sie in der Seitenleiste _Admin_ zu **[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**.
 
-1. Wählen Sie im linken Bedienfeld unter _[!UICONTROL Advanced]_**[!UICONTROL Admin]**aus.
+1. Wählen Sie im linken Bedienfeld unter _[!UICONTROL Advanced]_&#x200B;**[!UICONTROL Admin]**&#x200B;aus.
 
 1. Erweitern Sie ![Erweiterungsauswahl](../assets/icon-display-expand.png) den Abschnitt **[!UICONTROL Security]**.
 
