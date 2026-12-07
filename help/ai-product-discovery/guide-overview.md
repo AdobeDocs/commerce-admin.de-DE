@@ -1,15 +1,15 @@
 ---
 title: KI-Produkterkennung
-description: Erfahren Sie, wie [!DNL Adobe Commerce] Kataloganreicherung und PDP-Anreicherung Lücken in strukturierten Produktdaten und kundenorientierten Kopien für die KI-Produkterkennung beheben.
+description: Erfahren Sie, wie die [!DNL Adobe Commerce] Kataloganreicherung und PDP-Anreicherung Lücken in strukturierten Produktdaten und kundenorientierten Kopien für die KI-Produkterkennung beheben.
 role: Admin, User, Leader
-source-git-commit: f2cf82dad7ec3c86a3b9a0a5635556ac2e77dd05
+source-git-commit: 1289923f2ce126f0b4dd018715258b3afbf9cb1c
 workflow-type: tm+mt
-source-wordcount: '863'
+source-wordcount: '893'
 ht-degree: 0%
 ---
 # KI-Produkterkennung
 
-Mithilfe der Produktsuche können Kunden Produkte finden und bewerten, die ihren Anforderungen entsprechen. In KI-Tools für Gespräche wie [!DNL ChatGPT] und [!DNL Gemini] können Käufer beschreiben, was sie in ihrer Alltagssprache wollen, und KI-generierte Antworten verwenden, um Produkte zu erkunden und zu vergleichen. Die Nützlichkeit dieser Antworten hängt zum Teil davon ab, ob KI-Agenten auf relevante Produktdaten zugreifen und diese interpretieren können.
+Mithilfe der Produktsuche können Kunden Produkte finden und bewerten, die ihren Anforderungen entsprechen. In KI-Tools für Gespräche wie [!DNL ChatGPT] und [!DNL Gemini] können Käufer beschreiben, was sie in der Alltagssprache möchten, und KI-generierte Antworten verwenden, um Produkte zu erkunden und zu vergleichen. Die Nützlichkeit dieser Antworten hängt zum Teil davon ab, ob KI-Agenten auf relevante Produktdaten zugreifen und diese interpretieren können.
 
 ## Für wen ist dieses Handbuch? {#who-this-guide-is-for}
 
@@ -19,6 +19,10 @@ Mithilfe der Produktsuche können Kunden Produkte finden und bewerten, die ihren
 
 ## Warum die Produkterkennung wichtig ist
 
+Sehen Sie sich das folgende Video an, um zu erfahren, warum die Produkterkennung wichtig ist und wie Sie mit Adobe Commerce verbessern können, wie KI-Agenten auf Produkte zugreifen, diese verstehen und mit den Absichten der Käufer abgleichen.
+
+>[!VIDEO](https://video.tv.adobe.com/v/3492287)
+
 Käufer beschreiben oft einen Bedarf, eine Verwendung oder eine Präferenz, anstatt nach einem genauen Produktnamen oder technischen Attribut zu suchen. Um diese Anfragen mit relevanten Produkten abzugleichen, benötigen KI-Agenten Produktinformationen, die für Kunden strukturiert und sinnvoll sind.
 
 Wenn Produktaufzeichnungen unvollständig, inkonsistent oder nur auf technische Spezifikationen ausgerichtet sind, können Support-Mitarbeiter Schwierigkeiten haben, zu verstehen, welche Produkte zur Absicht eines Käufers passen. Käufer können relevante Produkte verpassen, und Händler müssen möglicherweise Zeit damit verbringen, Kataloginhalte manuell zu korrigieren und anzureichern.
@@ -27,7 +31,7 @@ Darüber hinaus eröffnen markenlose Kundenabfragen neue Möglichkeiten zur Prod
 
 Es gibt jedoch einige Herausforderungen bei der Produkterkennung auf KI-Oberflächen, z. B. Lücken in Ihrem Katalog, die die KI-gestützte Produkterkennung einschränken können.
 
-[!DNL Adobe Commerce] löst diese Kataloglückenprobleme, indem es zwei komplementäre Anreicherungs-Workflows bereitstellt: Anreicherung von Produktdetailseiten und Kataloganreicherung. Diese beiden Anreicherungen verbessern, wie KI-Agenten auf Produkte zugreifen, sie verstehen und mit der Absicht der Käufer abstimmen. Sie sind im Menü _Admin_ > **KI-Produkterkennung** verfügbar.
+[!DNL Adobe Commerce] löst diese Kataloglückenprobleme, indem es zwei komplementäre Anreicherungs-Workflows bereitstellt: Anreicherung der Produktdetailseite und Kataloganreicherung. Diese beiden Anreicherungen verbessern, wie KI-Agenten auf Produkte zugreifen, sie verstehen und mit der Absicht der Käufer abstimmen. Auf sie kann über das Menü _Admin_ > **KI-Produkterkennung** zugegriffen werden.
 
 ## Produktfakten sind schwer zugänglich und schwer zu interpretieren
 
@@ -39,7 +43,7 @@ Selbst wenn diese Informationen zugänglich sind, sind sie möglicherweise nicht
 
 Die PDP-Anreicherung erstellt eine strukturierte Daten-Payload mit relevanten Produktinformationen, einschließlich Attributen, Varianten, Optionen, Feature Bullets, Kategorienbeziehungen, Preisen und Verfügbarkeit. Dadurch erhalten KI-Agenten ein vollständigeres und strukturierteres Verständnis der Funktionen, Möglichkeiten und verfügbaren Konfigurationen eines Produkts.
 
-Mit [&#x200B; Technologie von „Optimize at Edge](#prerequisites) werden die angereicherten Produktinformationen den KI-Crawler direkt zugänglich gemacht, ohne dass Änderungen an der für Menschen sichtbaren Storefront erforderlich sind. Händler können die Art und Weise verbessern, wie Produktinformationen KI-Agenten präsentiert werden, ohne das Layout von Storefronts zu ändern, neue Komponenten mit Käufersicht einzuführen oder benutzerdefinierte Storefronts zu entwickeln.
+Mit der Technologie [Optimieren bei Edge](#prerequisites) können die angereicherten Produktinformationen direkt für KI-Crawlers zugänglich gemacht werden, ohne dass Änderungen an der für Menschen sichtbaren Storefront erforderlich sind. Händler können die Art und Weise verbessern, wie Produktinformationen KI-Agenten präsentiert werden, ohne das Layout von Storefronts zu ändern, neue Komponenten mit Käufersicht einzuführen oder benutzerdefinierte Storefronts zu entwickeln.
 
 Siehe [Anreicherung der Produktdetailseite](pdp-enrichment.md).
 
@@ -63,4 +67,4 @@ Siehe [Kataloganreicherung](catalog-enrichment.md).
 
 Mit Brand Governance-Regeln können Sie die Anforderungen für Produktkopien definieren, die für die Kataloganreicherung gelten, einschließlich Länge, Phrasen, Ton und Groß-/Kleinschreibung. Diese Regeln gelten nur für die Kataloganreicherung, nicht für die PDP-Anreicherung.
 
-Siehe [Erstellen von Regeln für Kataloganreicherungen](brand-governance.md).
+Siehe [Erstellen von Regeln für die Kataloganreicherung von Marken](brand-governance.md).
