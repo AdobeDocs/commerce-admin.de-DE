@@ -21,7 +21,7 @@ Mithilfe der Produktsuche können Kunden Produkte finden und bewerten, die ihren
 
 Sehen Sie sich das folgende Video an, um zu erfahren, warum die Produkterkennung wichtig ist und wie Sie mit Adobe Commerce verbessern können, wie KI-Agenten auf Produkte zugreifen, diese verstehen und mit den Absichten der Käufer abgleichen.
 
->[!VIDEO](https://video.tv.adobe.com/v/3492287)
+>[!VIDEO](https://video.tv.adobe.com/v/3492330?captions=ger)
 
 Käufer beschreiben oft einen Bedarf, eine Verwendung oder eine Präferenz, anstatt nach einem genauen Produktnamen oder technischen Attribut zu suchen. Um diese Anfragen mit relevanten Produkten abzugleichen, benötigen KI-Agenten Produktinformationen, die für Kunden strukturiert und sinnvoll sind.
 
