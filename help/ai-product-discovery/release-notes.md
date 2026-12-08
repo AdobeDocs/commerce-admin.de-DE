@@ -25,7 +25,7 @@ In Version 2.1.4 wird die Anmeldung mit einer Adobe ID behoben, wenn der Adminis
 
 ### Fehlerbehebungen und Verbesserungen {#fixes-2-1-4}
 
-![Problem behoben ](../assets/fix.svg)**Adobe ID-Anmeldung bei einer benutzerdefinierten Admin-URL**. Sie können sich jetzt mit Ihrer Adobe ID anmelden, wenn die Admin-URL einen anderen Host oder Port verwendet als die Basis-URL des Stores. Zuvor ist die Anmeldung mit dem Fehler `This page must be opened by the catalog-enrichment component.` fehlgeschlagen. Es sind keine Konfigurationsänderungen erforderlich.
+![Problem behoben &#x200B;](../assets/fix.svg)**Adobe ID-Anmeldung bei einer benutzerdefinierten Admin-URL**. Sie können sich jetzt mit Ihrer Adobe ID anmelden, wenn die Admin-URL einen anderen Host oder Port verwendet als die Basis-URL des Stores. Zuvor ist die Anmeldung mit dem Fehler `This page must be opened by the catalog-enrichment component.` fehlgeschlagen. Es sind keine Konfigurationsänderungen erforderlich.
 
 >[!IMPORTANT]
 >
