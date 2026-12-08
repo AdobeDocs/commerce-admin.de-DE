@@ -53,7 +53,7 @@ Führen Sie die folgenden Schritte aus, um eine Regel hinzuzufügen, die Bedingu
 
 1. Klicken Sie auf **[!UICONTROL Add New Rule]** und führen Sie folgende Schritte aus:
 
-   - Füllen Sie unter _[!UICONTROL Rule Information]_die Felder **[!UICONTROL Rule Name]**und **[!UICONTROL Description]**aus.
+   - Füllen Sie unter _[!UICONTROL Rule Information]_&#x200B;die Felder **[!UICONTROL Rule Name]**&#x200B;und **[!UICONTROL Description]**&#x200B;aus.
 
    - Wenn die Regel nicht sofort in Kraft treten soll, setzen Sie **[!UICONTROL Active]** auf `No`.
 
@@ -114,7 +114,7 @@ Führen Sie die folgenden Schritte aus, um eine Regel hinzuzufügen, die Bedingu
 
 In diesem Schritt werden die Bedingungen beschrieben, die für eine Bestellung erfüllt sein müssen, um sich für die Promotion zu qualifizieren. Bedingungen wirken sich auf folgende Weise auf die Regeln für den Warenkorbpreis aus:
 
-- Die Preisregel für den Warenkorb wird auf **_jedes_** Produkt im Warenkorb angewendet, wenn die Bedingungen auf der Registerkarte _[!UICONTROL Conditions]_erfüllt sind. Um die Anzahl der von der Warenkorbpreisregel betroffenen Produkte zu begrenzen, fügen Sie Bedingungen auf der Registerkarte_[!UICONTROL Actions]_ hinzu, um die Anzahl der Produkte zu begrenzen, die von der Warenkorbpreisregel betroffen sind.
+- Die Preisregel für den Warenkorb wird auf **_jedes_** Produkt im Warenkorb angewendet, wenn die Bedingungen auf der Registerkarte _[!UICONTROL Conditions]_&#x200B;erfüllt sind. Um die Anzahl der von der Warenkorbpreisregel betroffenen Produkte zu begrenzen, fügen Sie Bedingungen auf der Registerkarte&#x200B;_[!UICONTROL Actions]_ hinzu, um die Anzahl der Produkte zu begrenzen, die von der Warenkorbpreisregel betroffen sind.
 
 - Wenn mindestens ein bedingtes Produktattribut einen leeren Wert aufweist, wird die Warenkorbpreisregel nicht auf das Produkt angewendet.
 
@@ -199,7 +199,7 @@ In diesem Schritt werden die Bedingungen beschrieben, die für eine Bestellung e
 
 ### Hinzufügen eines Produktattributs zu Warenkorb-Preisregeln
 
-1. Wechseln Sie zu **[!UICONTROL Stores]** > _[!UICONTROL Attributes]_>**[!UICONTROL Product]**und öffnen Sie das Produktattribut.
+1. Wechseln Sie zu **[!UICONTROL Stores]** > _[!UICONTROL Attributes]_>**[!UICONTROL Product]**&#x200B;und öffnen Sie das Produktattribut.
 
 1. Wählen Sie im linken Bedienfeld **[!UICONTROL Storefront Properties]** aus.
 
@@ -258,7 +258,7 @@ Die Preisregelaktionen für den Warenkorb beschreiben, wie Preise aktualisiert w
 
 1. Scrollen Sie nach unten zu **[!UICONTROL Actions]** und erweitern Sie den ![Erweiterungsselektor](../assets/icon-display-expand.png) im Abschnitt.
 
-   ![Warenkorb-Preisregel - Aktionen ](./assets/price-rule-cart-actions.png){width="600" zoomable="yes"}
+   ![Warenkorb-Preisregel - Aktionen &#x200B;](./assets/price-rule-cart-actions.png){width="600" zoomable="yes"}
 
 1. **[!UICONTROL Apply]** auf eine der folgenden Rabattoptionen setzen:
 
@@ -377,7 +377,7 @@ In diesem Video erfahren Sie mehr über das Erstellen von Regeln für den Warenk
 | [!UICONTROL Active] | (Erforderlich) Bestimmt, ob die Regel im Store aktiv ist. Optionen: `Yes` / `No` |
 | [!UICONTROL Websites] | (Erforderlich) Gibt die Websites an, auf denen die Regel verwendet werden kann. |
 | [!UICONTROL Customer Groups] | (Erforderlich) Identifiziert die Kundengruppen, für die die Regel gilt. |
-| [!UICONTROL Coupon] | (Erforderlich) Zeigt an, ob der Regel ein Coupon zugeordnet ist. Optionen: <br/>**[!UICONTROL No Coupon]**- Der Regel ist kein Coupon zugeordnet.<br/>**[!UICONTROL Specific Coupon]** - Der Regel ist ein bestimmter Coupon zugeordnet. <br/>**[!UICONTROL Coupon Code]**- Geben Sie bei Aufforderung den Gutscheincode ein, den der Kunde eingeben muss, um die Promotion nutzen zu können.<br/>**[!UICONTROL Use Auto Generation]** - Select aktiviert das Kontrollkästchen, um automatisch mehrere Gutscheincodes zu generieren, die mit der Promotion verwendet werden können. <br/>**[!UICONTROL Auto]**- Zeigt den Abschnitt _[!UICONTROL Manage Coupon Codes]_an, um das Format der zu generierenden Couponcodes zu definieren. |
+| [!UICONTROL Coupon] | (Erforderlich) Zeigt an, ob der Regel ein Coupon zugeordnet ist. Optionen: <br/>**[!UICONTROL No Coupon]**- Der Regel ist kein Coupon zugeordnet.<br/>**[!UICONTROL Specific Coupon]** - Der Regel ist ein bestimmter Coupon zugeordnet. <br/>**[!UICONTROL Coupon Code]**- Geben Sie bei Aufforderung den Gutscheincode ein, den der Kunde eingeben muss, um die Promotion nutzen zu können.<br/>**[!UICONTROL Use Auto Generation]** - Select aktiviert das Kontrollkästchen, um automatisch mehrere Gutscheincodes zu generieren, die mit der Promotion verwendet werden können. <br/>**[!UICONTROL Auto]**- Zeigt den Abschnitt _[!UICONTROL Manage Coupon Codes]_&#x200B;an, um das Format der zu generierenden Couponcodes zu definieren. |
 | [!UICONTROL Uses per Coupon] | Bestimmt, wie oft der Gutscheincode verwendet werden kann. Wenn es keine Beschränkung gibt, lassen Sie das Feld leer. |
 | [!UICONTROL Uses per Customer] | Bestimmt, wie oft die Warenkorb-Preisregel von demselben registrierten Kunden verwendet werden kann, der zu einer ausgewählten Kundengruppe gehört. Gilt nicht für Gasteinkäufer, die Mitglieder der Kundengruppe NOT LOGGED IN sind, oder für Kunden, die einkaufen, ohne sich bei ihren Konten anzumelden. Für keine Beschränkung lassen Sie das Feld leer. |
 | [!UICONTROL Use individual coupon expiration dates] | (Nur Adobe Commerce as a Cloud Service) Verfügbar, wenn **[!UICONTROL Coupon]** auf `Specific Coupon` gesetzt und **[!UICONTROL Use Auto Generation]** deaktiviert ist. Wenn er auf `Yes` gesetzt ist, funktioniert jeder benutzerdefinierte Couponcode ab seinem eigenen Ablaufdatum oder am **[!UICONTROL To]**-Datum der Regel, je nachdem, was zuerst eintritt. Bei Festlegung auf `No` (Standard) werden die Couponablaufdaten gespeichert, aber nicht erzwungen. Siehe [Benutzerdefinierte Gutscheincodes](price-rules-cart-coupon.md#method-3-custom-coupon-codes). |
@@ -421,7 +421,7 @@ Gibt die Bedingungen an, die erfüllt sein müssen, bevor die Warenkorbpreisrege
 
 | Feld | Beschreibung |
 |--- |--- |
-| [!UICONTROL Apply] | Bestimmt die Art der Berechnung, die auf den Kauf angewendet wird. Optionen: <br/>**[!UICONTROL Percent of product price discount]**- Rabattartikel, indem ein Prozentsatz vom ursprünglichen Preis abgezogen wird. Beispiel: Geben Sie `10` in _[!UICONTROL Discount Amount]_für einen aktualisierten Preis ein, der 10 % niedriger ist als der ursprüngliche Preis.<br/>**[!UICONTROL Fixed amount discount]**- Rabattartikel, indem ein fester Betrag vom ursprünglichen Preis jedes qualifizierten Artikels im Warenkorb abgezogen wird. Beispiel: Geben Sie `10` in_[!UICONTROL Discount Amount]_ für einen aktualisierten Preis ein, der 10 $ unter dem ursprünglichen Preis liegt. <br/>**[!UICONTROL Fixed amount discount for whole cart]**- Rabatt auf den gesamten Warenkorb, indem ein fester Betrag von der Zwischensumme des Warenkorbs abgezogen wird. Beispiel: Geben Sie `10` in _[!UICONTROL Discount Amount]_ein, um $10 von der Zwischensumme des Warenkorbs abzuziehen. Standardmäßig gilt der Rabatt nur für die Zwischensumme des Warenkorbs. Um den Rabatt auf die Zwischensumme anzuwenden und separat zu versenden, siehe_Auf Versandbetrag anwenden _.<br/>**[!UICONTROL Buy X Get Y Free (discount amount is Y)]**- Definiert eine Menge, die der Kunde erwerben muss, um eine Menge kostenlos zu erhalten. (Das_[!UICONTROL Discount Amount]_ ist Y.) <br/>**[!UICONTROL Free Gift]**- Fügt ein kostenloses Geschenkprodukt zum Warenkorb hinzu, wenn die Regelbedingungen erfüllt sind. Select Das kostenlose Produkt und die Menge, die dem Warenkorb hinzugefügt werden soll. ![Adobe Commerce](../assets/adobe-logo.svg) (nur Adobe Commerce). Diese Funktion wird in Luma-Storefronts nicht unterstützt. Es ist über [GraphQL](https://developer.adobe.com/commerce/webapi/graphql/schema/cart/mutations/select-free-gift/) zugänglich und in Edge Delivery Services (EDS)-Storefronts verfügbar. |
+| [!UICONTROL Apply] | Bestimmt die Art der Berechnung, die auf den Kauf angewendet wird. Optionen: <br/>**[!UICONTROL Percent of product price discount]**- Rabattartikel, indem ein Prozentsatz vom ursprünglichen Preis abgezogen wird. Beispiel: Geben Sie `10` in _[!UICONTROL Discount Amount]_&#x200B;für einen aktualisierten Preis ein, der 10 % niedriger ist als der ursprüngliche Preis.<br/>**[!UICONTROL Fixed amount discount]**- Rabattartikel, indem ein fester Betrag vom ursprünglichen Preis jedes qualifizierten Artikels im Warenkorb abgezogen wird. Beispiel: Geben Sie `10` in&#x200B;_[!UICONTROL Discount Amount]_ für einen aktualisierten Preis ein, der 10 $ unter dem ursprünglichen Preis liegt. <br/>**[!UICONTROL Fixed amount discount for whole cart]**- Rabatt auf den gesamten Warenkorb, indem ein fester Betrag von der Zwischensumme des Warenkorbs abgezogen wird. Beispiel: Geben Sie `10` in _[!UICONTROL Discount Amount]_&#x200B;ein, um $10 von der Zwischensumme des Warenkorbs abzuziehen. Standardmäßig gilt der Rabatt nur für die Zwischensumme des Warenkorbs. Um den Rabatt auf die Zwischensumme anzuwenden und separat zu versenden, siehe_Auf Versandbetrag anwenden _.<br/>**[!UICONTROL Buy X Get Y Free (discount amount is Y)]**- Definiert eine Menge, die der Kunde erwerben muss, um eine Menge kostenlos zu erhalten. (Das&#x200B;_[!UICONTROL Discount Amount]_ ist Y.) <br/>**[!UICONTROL Free Gift]**- Fügt ein kostenloses Geschenkprodukt zum Warenkorb hinzu, wenn die Regelbedingungen erfüllt sind. Select Das kostenlose Produkt und die Menge, die dem Warenkorb hinzugefügt werden soll. ![Adobe Commerce](../assets/adobe-logo.svg) (nur Adobe Commerce). Diese Funktion wird in Luma-Storefronts nicht unterstützt. Es ist über [GraphQL](https://developer.adobe.com/commerce/webapi/graphql/schema/cart/mutations/select-free-gift/) zugänglich und in Edge Delivery Services (EDS)-Storefronts verfügbar. |
 | [!UICONTROL Discount Amount] | (Erforderlich) Der Rabattbetrag, der angeboten wird. |
 | [!UICONTROL Maximum Qty Discount is Applied To] | Legt die maximale Anzahl von Produkten fest, auf die der Rabatt im selben Kauf angewendet werden kann. |
 | [!UICONTROL Discount Qty Step (Buy X)] | Legt die Anzahl der Produkte fest, die durch `X` in einer `Buy X Get Y Free`-Promotion repräsentiert werden. Definiert außerdem, wie viele Produkte in Stapeln zum Warenkorb hinzugefügt werden müssen, um `Fixed amount discount`- und `Percent of product price discount`-Promotions anzuwenden. |
