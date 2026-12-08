@@ -1,6 +1,6 @@
 ---
 title: '[!UICONTROL Advanced] > [!UICONTROL Admin]'
-description: Überprüfen Sie die Konfigurationseinstellungen auf der Seite [!UICONTROL Advanced] > [!UICONTROL Admin] des Commerce Admin.
+description: Überprüfen Sie die Konfigurationseinstellungen auf der Seite [!UICONTROL Advanced] > [!UICONTROL Admin] des Commerce-Administrators.
 exl-id: 546b8d01-9611-4415-ab2b-29be560316f5
 role: Admin
 feature: Configuration, Admin Workspace
@@ -79,7 +79,7 @@ Weitere Informationen zum Ändern dieser Einstellungen finden Sie unter [Kennwor
 
 ![Startseite](./assets/admin-startup-page.png)<!-- zoom -->
 
-Weitere Informationen zum Ändern dieser Einstellungen finden Sie unter [Ändern der Startseite](../../getting-started/admin-dashboard.md#change-the-startup-page) im _Erste Schritte_.
+Weitere Informationen zum Ändern dieser Einstellungen finden Sie unter [Ändern der Startseite](../../getting-started/admin-dashboard.md#change-the-startup-page) im _Erste Schritte-Handbuch_.
 
 | Feld | [Umfang](../../getting-started/websites-stores-views.md#scope-settings) | Beschreibung |
 |---------------------------|------------------------------------------------------------------------|------------------------------------------------------------------|
@@ -87,7 +87,7 @@ Weitere Informationen zum Ändern dieser Einstellungen finden Sie unter [Ändern
 
 {style="table-layout:auto"}
 
-### [!UICONTROL Startup Page]
+### [!UICONTROL Startup Page] Optionen
 
 | Bereich |                                                                                                                                                                                                                                                                                                                                                                           | Option |
 |---------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -151,7 +151,7 @@ The [!UICONTROL Unified Experience] option is available in Adobe Commerce deploy
 
 ![Admin-Basis-URL](./assets/admin-admin-base-url.png)<!-- zoom -->
 
-Weitere Informationen zum Festlegen dieser Optionen finden Sie unter [Konfigurieren der Basis](../../stores-purchase/store-urls.md#configure-the-base-url)URL im _Handbuch für Stores und Kauferlebnisse_.
+Weitere Informationen zum Festlegen dieser Optionen finden Sie unter [Konfigurieren der Basis-URL](../../stores-purchase/store-urls.md#configure-the-base-url) im Handbuch zu _Stores und Kauferlebnissen_.
 
 | Feld | [Umfang](../../getting-started/websites-stores-views.md#scope-settings) | Beschreibung |
 |------------------------------------|------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -166,12 +166,12 @@ Weitere Informationen zum Festlegen dieser Optionen finden Sie unter [Konfigurie
 
 ![Sicherheit](./assets/admin-security.png)<!-- zoom -->
 
-Weitere Informationen zum Festlegen dieser Optionen finden Sie unter [Konfigurieren der Admin](../../systems/security-admin.md) im _Handbuch für Admin-Systeme_.
+Weitere Informationen zum Festlegen dieser Optionen finden Sie unter [Konfigurieren der Admin-Sicherheit](../../systems/security-admin.md) im _Handbuch zu Admin-Systemen_.
 
 | Feld | [Umfang](../../getting-started/websites-stores-views.md#scope-settings) | Beschreibung |
 |--------------------------------------------------------|------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [!UICONTROL Admin Account Sharing] | Shop-Ansicht | Bestimmt, ob ein Administrator-Benutzer von verschiedenen Geräten gleichzeitig beim selben Konto angemeldet werden kann. Optionen: <br/>**`Yes`**- Ermöglicht mehrere aktive Sitzungen vom selben Administratorkonto aus.<br/>**`No`** - Erlaubt nur eine aktive Sitzung pro Admin-Konto. |
-| [!UICONTROL Password Reset Protection Type] | Shop-Ansicht | Bestimmt die Methode, die zum Verwalten von Anfragen zum Zurücksetzen von Passwörtern verwendet wird. Optionen: <br/>**`By IP and Email`**- Das Kennwort kann online zurückgesetzt werden, nachdem eine Antwort von der Benachrichtigung an die mit dem Admin-Konto verknüpfte E-Mail-Adresse gesendet wurde.<br/>**`By IP`** - Das Passwort kann online ohne zusätzliche Bestätigung zurückgesetzt werden. <br/>**`By Email`**- Das Kennwort kann nur zurückgesetzt werden, indem per E-Mail auf die Benachrichtigung geantwortet wird, die an die mit dem Admin-Konto verknüpfte E-Mail-Adresse gesendet wird.<br/>**`None`** - Das Kennwort kann nur vom Store-Administrator zurückgesetzt werden. |
+| [!UICONTROL Admin Account Sharing] | Shop-Ansicht | Bestimmt, ob ein Administrator-Benutzer von verschiedenen Geräten gleichzeitig beim selben Konto angemeldet werden kann. Optionen: <br/>**`Yes`**- Ermöglicht mehrere aktive Sitzungen vom selben Administratorkonto aus.<br/>**`No`** - Erlaubt nur eine aktive Sitzung pro Administratorkonto. |
+| [!UICONTROL Password Reset Protection Type] | Shop-Ansicht | Bestimmt die Methode, die zum Verwalten von Anfragen zum Zurücksetzen von Passwörtern verwendet wird. Optionen: <br/>**`By IP and Email`**- Das Kennwort kann online zurückgesetzt werden, nachdem eine Antwort von der Benachrichtigung an die mit dem Admin-Konto verknüpfte E-Mail-Adresse gesendet wurde.<br/>**`By IP`** - Das Kennwort kann ohne zusätzliche Bestätigung online zurückgesetzt werden. <br/>**`By Email`**- Das Kennwort kann nur zurückgesetzt werden, indem per E-Mail auf die Benachrichtigung geantwortet wird, die an die mit dem Admin-Konto verknüpfte E-Mail-Adresse gesendet wird.<br/>**`None`** - Das Kennwort kann nur vom Store-Administrator zurückgesetzt werden. |
 | [!UICONTROL Recovery Link Expiration Period (hours)] | Global | Bestimmt, wie viele Stunden ein Link zur Passwortwiederherstellung gültig bleibt. |
 | [!UICONTROL Max Number of Password Reset Requests] | Shop-Ansicht | Bestimmt die maximale Anzahl von Passwortanfragen, die pro Stunde gesendet werden können. |
 | [!UICONTROL Min Time Between Password Reset Requests] | Shop-Ansicht | Bestimmt die Mindestanzahl von Minuten zwischen den Anforderungen zum Zurücksetzen des Kennworts. |
@@ -182,7 +182,7 @@ Weitere Informationen zum Festlegen dieser Optionen finden Sie unter [Konfigurie
 | [!UICONTROL Lockout Time (minutes)] | Global | Bestimmt die Anzahl der Minuten, die ein Admin-Konto gesperrt ist, bevor der Benutzer erneut versuchen kann, sich anzumelden. Standardwert: `30` |
 | [!UICONTROL Minimum Admin Password Length] | Global | Bestimmt die Mindestanzahl von Zeichen, die für Admin-Passwörter erforderlich sind. Der Standardwert ist 7, und der minimal zulässige Wert ist 7. Diese Einstellung wirkt sich auf Änderungen des Administratorkennworts, die Erstellung neuer Admin-Benutzer über die Admin-Benutzeroberfläche und die CLI sowie auf Vorgänge zum Zurücksetzen des Kennworts über den Administrator aus. |
 | [!UICONTROL Password Lifetime (days)] | Global | Bestimmt die Anzahl der Tage bis zum Ablauf eines Administratorkennworts. Wenn das Feld leer ist, wird keine Lebensdauer festgelegt. Standardwert: `90` |
-| [!UICONTROL Password Change] | Global | Legt fest, ob Admin-Benutzer ihre Kennwörter ändern müssen. Optionen: <br/>**`Forced`**- Erfordert, dass Admin-Benutzer ihr Passwort ändern, nachdem das Konto eingerichtet wurde.<br/>**`Recommended`** - empfiehlt, dass Admin-Benutzer ihr Passwort ändern, nachdem das Konto eingerichtet wurde. |
+| [!UICONTROL Password Change] | Global | Legt fest, ob Admin-Benutzer ihre Kennwörter ändern müssen. Optionen: <br/>**`Forced`**- Erfordert, dass Admin-Benutzer ihr Passwort ändern, nachdem das Konto eingerichtet wurde.<br/>**`Recommended`** - empfiehlt Admin-Benutzern, ihre Kennwörter zu ändern, nachdem das Konto eingerichtet wurde. |
 
 {style="table-layout:auto"}
 
@@ -190,7 +190,7 @@ Weitere Informationen zum Festlegen dieser Optionen finden Sie unter [Konfigurie
 
 ![Dashboard](./assets/admin-dashboard.png)<!-- zoom -->
 
-Weitere Informationen zum Festlegen dieser Optionen finden Sie unter [Admin-](../../getting-started/admin-dashboard.md)) im _Erste Schritte_.
+Weitere Informationen zum Festlegen dieser Optionen finden Sie unter [Admin-Dashboard](../../getting-started/admin-dashboard.md) im _Erste Schritte-Handbuch_.
 
 | Feld | [Umfang](../../getting-started/websites-stores-views.md#scope-settings) | Beschreibung |
 |----------------------------|------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
@@ -202,7 +202,7 @@ Weitere Informationen zum Festlegen dieser Optionen finden Sie unter [Admin-](..
 
 ![Admin-Raster](./assets/admin-admin-grids.png)<!-- zoom -->
 
-Weitere Informationen zum Festlegen dieser Optionen finden Sie unter [Begrenzen der &#x200B;](../../catalog/products-list.md#limit-product-display)) im _Handbuch zur Katalogverwaltung_.
+Weitere Informationen zum Festlegen dieser Optionen finden Sie unter [Produktanzeige begrenzen](../../catalog/products-list.md#limit-product-display) im _Handbuch zur Katalogverwaltung_.
 
 >[!NOTE]
 >
@@ -210,21 +210,21 @@ Weitere Informationen zum Festlegen dieser Optionen finden Sie unter [Begrenzen 
 
 | Feld | [Umfang](../../getting-started/websites-stores-views.md#scope-settings) | Beschreibung |
 |-----------------------------------------------|------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------|
-| [!UICONTROL Limit Number of Products in Grid] | Global | Bestimmt, ob die Anzahl der im Raster angezeigten Produkte auf den _[!UICONTROL Records Limit]_&#x200B;Wert beschränkt ist. Optionen: `Yes` / `No` |
+| [!UICONTROL Limit Number of Products in Grid] | Global | Bestimmt, ob die Anzahl der im Raster angezeigten Produkte auf den Wert _[!UICONTROL Records Limit]_&#x200B;beschränkt ist. Optionen: `Yes` / `No` |
 | [!UICONTROL Records Limit] | Global | Legt die maximale Anzahl von Produkten im Produktraster fest. Der standardmäßige Mindestwert ist `20000`. |
 
 ## [!UICONTROL CAPTCHA]
 
 ![CAPTCHA](./assets/admin-captcha.png)<!-- zoom -->
 
-Weitere Informationen zum Festlegen dieser Optionen finden Sie unter [CAPTCHA](../../systems/security-captcha.md) im _Admin-_.
+Weitere Informationen zum Festlegen dieser Optionen finden Sie unter [CAPTCHA](../../systems/security-captcha.md) im _Handbuch zu Admin-Systemen_.
 
 | Feld | [Umfang](../../getting-started/websites-stores-views.md#scope-settings) | Beschreibung |
 |-------------------------------------------------------|------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | [!UICONTROL Enable CAPTCHA in Admin] | Global | Aktiviert CAPTCHA für die Administratoranmeldung. Optionen: `Yes` / `No` |
-| [!UICONTROL Font] | Global | Bestimmt die Schriftart, die für die Anzeige von CAPTCHA verwendet wird. Um Ihre eigene Schriftart hinzuzufügen, legen Sie die Schriftartdatei im selben Verzeichnis wie die Commerce-Instanz ab und fügen Sie die Deklaration zur Datei config.xml unter `app/code/Magento/Captcha/etc` Standardschriftart hinzu:` LinLibertine` |
+| [!UICONTROL Font] | Global | Bestimmt die Schriftart, die für die Anzeige von CAPTCHA verwendet wird. Um Ihre eigene Schriftart hinzuzufügen, legen Sie die Schriftartdatei im selben Verzeichnis wie Ihre Commerce-Instanz ab und fügen Sie die Deklaration zur Datei config.xml unter `app/code/Magento/Captcha/etc` Standardschriftart:` LinLibertine` hinzu |
 | [!UICONTROL Forms] | Global | Bestimmt die Formulare, in denen CAPTCHA verwendet wird. Optionen: `Admin Login` / `Admin Forgot Password` |
-| [!UICONTROL Displaying Mode] | Global | Bestimmt, wann das CAPTCHA angezeigt wird. Optionen: <br/>**`Always`**- CAPTCHA ist immer für die Anmeldung erforderlich.<br/>**`After number of attempts to login`** - Zeigt das [!UICONTROL Number of Unsuccessful Attempts to Login] an. Geben Sie die Anzahl der zulässigen Anmeldeversuche ein. Der Wert 0 (Null) entspricht der Einstellung des Anzeigemodus auf „Immer“. Diese Option gilt nicht für die Formulare „Kennwort vergessen“ und „Benutzer erstellen“. Wenn CAPTCHA aktiviert ist und angezeigt werden soll, ist es immer im Formular enthalten.<br />**Hinweis**: Um die Anzahl erfolgloser Anmeldeversuche zu verfolgen, wird jeder Anmeldeversuch unter einer E-Mail-Adresse und von einer IP-Adresse gezählt. Die maximale Anzahl von Anmeldeversuchen, die von derselben IP-Adresse aus zulässig sind, beträgt 1.000. Diese Einschränkung gilt nur, wenn CAPTCHA aktiviert ist. |
+| [!UICONTROL Displaying Mode] | Global | Bestimmt, wann das CAPTCHA angezeigt wird. Optionen: <br/>**`Always`**- Für die Anmeldung ist immer ein CAPTCHA erforderlich.<br/>**`After number of attempts to login`** - Zeigt das Feld [!UICONTROL Number of Unsuccessful Attempts to Login] an. Geben Sie die Anzahl der zulässigen Anmeldeversuche ein. Der Wert 0 (Null) entspricht der Einstellung des Anzeigemodus auf „Immer“. Diese Option gilt nicht für die Formulare „Kennwort vergessen“ und „Benutzer erstellen“. Wenn CAPTCHA aktiviert ist und angezeigt werden soll, ist es immer im Formular enthalten.<br />**Hinweis**: Um die Anzahl erfolgloser Anmeldeversuche zu verfolgen, wird jeder Anmeldeversuch unter einer E-Mail-Adresse und von einer IP-Adresse gezählt. Die maximale Anzahl von Anmeldeversuchen, die von derselben IP-Adresse aus zulässig sind, beträgt 1.000. Diese Einschränkung gilt nur, wenn CAPTCHA aktiviert ist. |
 | [!UICONTROL Number of Unsuccessful Attempts to Login] | Global | Bestimmt, wie oft eine Person versuchen kann, sich anzumelden, bevor das Konto gesperrt wird. Um die Anzahl erfolgloser Anmeldeversuche zu verfolgen, verfolgt das System die Versuche von einer einzelnen E-Mail-Adresse aus einer einzelnen IP-Adresse. Die maximal zulässige Anzahl von Versuchen von derselben IP-Adresse ist 1.000. Diese Einschränkung gilt nur, wenn CAPTCHA aktiviert ist. |
 | [!UICONTROL CAPTCHA Timeout (minutes)] | Global | Bestimmt die Lebensdauer des aktuellen CAPTCHA. Wenn das CAPTCHA abläuft, muss der Benutzer die Seite neu laden. |
 | [!UICONTROL Number of Symbols] | Global | Bestimmt die Anzahl der im CAPTCHA verwendeten Symbole. Der maximal zulässige Wert ist `8`. Sie können auch einen Bereich angeben, z. B. `5-8`. |
@@ -239,11 +239,11 @@ Weitere Informationen zum Festlegen dieser Optionen finden Sie unter [CAPTCHA](.
 
 ![Admin-Aktionsprotokollierung](./assets/admin-actions-logging.png)<!-- zoom -->
 
-Weitere Informationen zum Festlegen dieser Optionen finden Sie unter [Aktionsprotokollarchiv](../../systems/action-log-archive.md) im _Admin-_.
+Weitere Informationen zum Festlegen dieser Optionen finden Sie im [Aktionsprotokollarchiv](../../systems/action-log-archive.md) im _Admin-Systemhandbuch_.
 
 | Feld | [Umfang](../../getting-started/websites-stores-views.md#scope-settings) | Beschreibung |
 |-----------------------------|------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [!UICONTROL Enable Actions] | Global | Aktiviert die Aktionsprotokollierung für jede der ausgewählten Aktionen: <br/>`Admin My Account` <br/>`Admin Permission Roles` <br/>`Admin Permission Users` <br/>`Admin Sign In` <br/>`CMS Hierarchy` <br/>`Cache Management` <br/>`Catalog Ratings` <br/>`CMS Blocks` <br/>`CMS Pages` <br/>`Cart Price Rules` <br/>`Catalog Attributes` <br/>`Catalog Categories` <br/>`Catalog Events` <br/>`Catalog Price Rules` <br/>`Catalog Product Tax Classes` <br/>`Catalog Product Templates` <br/>`Catalog Products` <br/>`Catalog Reviews` <br/>`Catalog Search` <br/>`Checkout Terms and Conditions` <br/>`Companies` <br/>`Company Credit` <br/>`Custom Variables` <br/>`Customer Groups` <br/>`Customer Invitations` <br/>`Customer Tax Classes` <br/>`Customers` <br/>`Design Configuration` <br/>`Gift Card Accounts` <br/>`Gift Registry Entity` <br/>`Gift Registry Type` <br/>`Index Management` <br/>`Login as a Customer` <br/>`Manage Currency Rates` <br/>`Manage Customer Address Attributes` <br/>`Manage Customer Attributes` <br/>`Manage Design` <br/>`Manage Dynamic Blocks` <br/>`Manage Segments` <br/>`Manage Store Views` <br/>`Manage Stores` <br/>`Manage Websites` <br/>`Negotiable Quotes` <br/>`Newsletter Queue` <br/>`Newsletter Subscribers` <br/>`Newsletter Templates` <br/>`PayPal Settlement Reports` <br/>`Reports` <br/> `Reward Points Rates` <br/>`Rule-Based Product Relations` <br/>`Sales Archive` <br/>`Sales Credit Memos` <br/>`Sales Invoices` <br/>`Sales Order Status` <br/>`Sales Orders` <br/>`Sales Shipments` <br/>`Shared Catalog` <br/>`Shopping Cart Management` <br/>`Store Credit` <br/>`System Backups` <br/>`System Configuration` <br/>`Tax Rates` <br/>`Tax Rules` <br/>`Transactional Emails` <br/>`URL Rewrites` <br/>`Widget` <br/>`XML Sitemap` |
+| [!UICONTROL Enable Actions] | Global | Aktiviert die Aktionsprotokollierung für jede der ausgewählten Aktionen: <br/>`Admin My Account` <br/>`Admin Permission Roles` <br/>`Admin Permission Users` <br/>`Admin Sign In` <br/>`CMS Blocks` <br/>`CMS Hierarchy` <br/>`CMS Pages` <br/>`Cache Management` <br/>`Cart Price Rules` <br/>`Catalog Categories` <br/>`Catalog Events` <br/>`Catalog Price Rules` <br/>`Catalog Product Tax Classes` <br/>`Catalog Product Templates` <br/>`Catalog Products` <br/>`Catalog Ratings` <br/>`Catalog Reviews` <br/>`Catalog Search` <br/>`Checkout Terms and Conditions` <br/>`Companies` <br/>`Company Credit` <br/>`Custom Variables` <br/>`Customer Groups` <br/>`Customer Invitations` <br/>`Customer Tax Classes` <br/>`Customers` <br/>`Design Configuration` <br/>`Gift Card Accounts` <br/>`Gift Registry Entity` <br/>`Gift Registry Type` <br/>`Index Management` <br/>`Login as a Customer` <br/>`Manage Currency Rates` <br/>`Manage Customer Address Attributes` <br/>`Manage Customer Attributes` <br/>`Manage Design` <br/>`Manage Dynamic Blocks` <br/>`Manage Segments` <br/>`Manage Store Views` <br/>`Manage Stores` <br/>`Manage Websites` <br/>`Negotiable Quotes` <br/>`Newsletter Queue` <br/>`Newsletter Subscribers` <br/>`Newsletter Templates` <br/>`PayPal Settlement Reports` <br/>`Reports` <br/><br/>`Catalog Attributes` `Reward Points Rates` <br/>`Rule-Based Product Relations` <br/>`Sales Archive` <br/>`Sales Credit Memos` <br/>`Sales Invoices` <br/>`Sales Order Status` <br/>`Sales Orders` <br/>`Sales Shipments` <br/>`Shared Catalog` <br/>`Shopping Cart Management` <br/>`Store Credit` <br/>`System Backups` <br/>`System Configuration` <br/>`Tax Rates` <br/>`Tax Rules` <br/>`Transactional Emails` <br/>`URL Rewrites` <br/>`Widget` <br/>`XML Sitemap` |
 
 {style="table-layout:auto"}
 
@@ -251,10 +251,10 @@ Weitere Informationen zum Festlegen dieser Optionen finden Sie unter [Aktionspro
 
 ![Admin-Nutzung](./assets/admin-usage.png)<!-- zoom -->
 
-Weitere Informationen zum Festlegen dieser Optionen finden Sie unter [Nutzungsdatenerfassung](../../getting-started/admin.md#usage-data-collection) im _Erste Schritte_.
+Weitere Informationen zum Festlegen dieser Optionen finden Sie unter [Nutzungsdatenerfassung](../../getting-started/admin.md#usage-data-collection) im _Erste Schritte-Handbuch_.
 
 | Feld | Umfang | Beschreibung |
 |------------------------------------------|--------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [!UICONTROL Enable Admin Usage Tracking] | Global | Erteilt Adobe die Berechtigung, Admin-Nutzungsdaten zu erfassen, um das Erlebnis bei der Verwendung von _Admin_ und zugehörigen Produkten und Services zu verbessern. Durch die Datenerfassung wird auch _Produktinterne Anleitung_ ermöglicht, die interaktive Inhalte wie Hilfe, QuickInfos, Anleitungen zu schrittweisen Anleitungen, Onboarding-Informationen, Funktionsankündigungen und mehr für den _Administrator_ bereitstellt. Einzelne Admins werden in den Nutzungsdaten nicht angegeben. Optionen: <br />**`Yes`**- Ermöglicht die Datenerfassung und aktiviert _Produktinterne Anleitung_.<br />**`No`** - Ermöglicht keine Datenerfassung und aktiviert _Produktinterne Anleitung_. |
+| [!UICONTROL Enable Admin Usage Tracking] | Global | Erteilt Adobe die Berechtigung, Admin-Nutzungsdaten zu erfassen, um das Erlebnis bei der Verwendung von _Admin_ und zugehörigen Produkten und Services zu verbessern. Durch die Zulassung der Datenerfassung wird auch die _Produktinterne Anleitung_ aktiviert, die dazu dient, den _Administratoren_ interaktive Inhalte wie Hilfe, QuickInfos, Anleitungen zu Anleitungen, Onboarding-Informationen, Funktionsankündigungen und mehr zur Verfügung zu stellen. Einzelne Admins werden in den Nutzungsdaten nicht angegeben. Optionen:<br />**`Yes`**- Ermöglicht die Datenerfassung und aktiviert _Produktinterne Anleitungen_.<br />**`No`** - Die Datenerfassung ist nicht zulässig und die _Produktinterne Anleitung_ ist nicht aktiviert. |
 
 {style="table-layout:auto"}
