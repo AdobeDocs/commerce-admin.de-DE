@@ -81,7 +81,7 @@ Als zusätzliche Sicherheitsstufe können Sie der Seite „Admin-Anmeldung“ un
    - Legen Sie **[!UICONTROL Displaying Modes]** auf einen der folgenden Werte fest:
 
      - `Always` - CAPTCHA ist immer erforderlich, um sich beim Administrator anzumelden.
-     - `After number of attempts to login` - Diese Option gilt nur für das Admin-Anmeldeformular. Wenn ausgewählt, wird das Feld _[!UICONTROL Number of Unsuccessful Attempts to Login]_angezeigt. Geben Sie die Anzahl der Anmeldeversuche ein, die Sie zulassen möchten. Ein Wert von 0 (Null) ähnelt der Einstellung des Anzeigemodus auf `Always`.
+     - `After number of attempts to login` - Diese Option gilt nur für das Admin-Anmeldeformular. Wenn ausgewählt, wird das Feld _[!UICONTROL Number of Unsuccessful Attempts to Login]_&#x200B;angezeigt. Geben Sie die Anzahl der Anmeldeversuche ein, die Sie zulassen möchten. Ein Wert von 0 (Null) ähnelt der Einstellung des Anzeigemodus auf `Always`.
 
      Um die Anzahl erfolgloser Anmeldeversuche zu verfolgen, wird jeder Anmeldeversuch unter einer E-Mail-Adresse und von einer IP-Adresse gezählt. Die maximale Anzahl von Anmeldeversuchen, die von derselben IP-Adresse aus zulässig sind, beträgt 1.000. Diese Einschränkung gilt nur, wenn CAPTCHA aktiviert ist.
 
