@@ -2,9 +2,9 @@
 title: Versionshinweise zur KI-Produktsuche
 description: Lesen Sie die Versionshinweise zur KI-Produkterkennung für Funktionen zur Katalog- und PDP-Anreicherung, Fehlerbehebungen, Upgrade-Anleitungen, unterstützte Commerce-Versionen und bekannte Probleme.
 feature: Release Notes
-source-git-commit: 0d281690677982d818b19b7402da6e0857eb0a5c
+source-git-commit: 35b6eb0dd9e986bb61c5399873d7e0582f177b67
 workflow-type: tm+mt
-source-wordcount: '763'
+source-wordcount: '890'
 ht-degree: 0%
 ---
 # Versionshinweise zur KI-Produkterkennung
@@ -14,6 +14,22 @@ In diesen Versionshinweisen werden Aktualisierungen der Kataloganreicherung und 
 ![Neue](../assets/new.svg) neue Funktionen
 ![Problem behoben](../assets/fix.svg) Fehlerbehebungen und Verbesserungen
 ![Bekanntes Problem](../assets/bug.svg) Bekannte Probleme
+
+## Version 2.1.4 {#release-2-1-4}
+
+*8. Dezember 2026*
+
+[!BADGE Unterstützt]{type=Informative tooltip="Unterstützt"} [!DNL Adobe Commerce] 2.4.9, 2.4.8 und 2.4.7 in PHP 8.3 bis 8.5.
+
+In Version 2.1.4 wird die Anmeldung mit einer Adobe ID behoben, wenn der Administrator von einem anderen Host oder Port als der Store-Basis-URL bedient wird.
+
+### Fehlerbehebungen und Verbesserungen {#fixes-2-1-4}
+
+![Problem behoben ](../assets/fix.svg)**Adobe ID-Anmeldung bei einer benutzerdefinierten Admin-URL**. Sie können sich jetzt mit Ihrer Adobe ID anmelden, wenn die Admin-URL einen anderen Host oder Port verwendet als die Basis-URL des Stores. Zuvor ist die Anmeldung mit dem Fehler `This page must be opened by the catalog-enrichment component.` fehlgeschlagen. Es sind keine Konfigurationsänderungen erforderlich.
+
+>[!IMPORTANT]
+>
+>Wenn Ihr Design die `app.phtml`-Vorlage der Kataloganreicherungserweiterung überschreibt, aktualisieren Sie Ihr Design, um die Anfrage an `CommerceServicesConfig::getCommerceBaseUrl()` zu übergeben, wie es die Erweiterungsvorlage tut. Ohne diese Änderung kann die Seite zur Kataloganreicherung nach dem Upgrade nicht geladen werden.
 
 ## Version 2.1.3 {#release-2-1-3}
 
