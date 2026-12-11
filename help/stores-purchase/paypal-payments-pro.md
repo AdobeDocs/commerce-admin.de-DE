@@ -137,7 +137,7 @@ Bevor Sie PayPal Payments Pro in Commerce einrichten, müssen Sie Ihr Händlerko
 
    - Um einen weiteren Benutzer zum Konto hinzuzufügen, klicken Sie auf **[!UICONTROL Add User]**. Der Link befindet sich direkt über dem Titel Benutzer verwalten .
 
-   - Füllen Sie die erforderlichen Felder in den folgenden Abschnitten des Formulars _[!UICONTROL Add User]_aus:
+   - Füllen Sie die erforderlichen Felder in den folgenden Abschnitten des Formulars _[!UICONTROL Add User]_&#x200B;aus:
 
      - [!UICONTROL Admin Confirmation]
      - [!UICONTROL User Information]
@@ -166,7 +166,7 @@ Bevor Sie PayPal Payments Pro in Commerce einrichten, müssen Sie Ihr Händlerko
 
 1. Wenn Ihre Commerce-Installation über mehrere Websites, Stores oder Ansichten verfügt, legen Sie **[!UICONTROL Store View]** auf die Store-Ansicht fest, in der Sie diese Konfiguration anwenden möchten.
 
-1. Wählen Sie im Abschnitt _[!UICONTROL Merchant Location]_die **[!UICONTROL Merchant Country]**aus, in der sich Ihr Unternehmen befindet.
+1. Wählen Sie im Abschnitt _[!UICONTROL Merchant Location]_&#x200B;die **[!UICONTROL Merchant Country]**&#x200B;aus, in der sich Ihr Unternehmen befindet.
 
    Diese Einstellung bestimmt die Auswahl der PayPal-Lösungen, die in der Konfiguration angezeigt werden.
 
@@ -373,7 +373,7 @@ Legen Sie **[!UICONTROL Enable PayPal PayLater Experience]** auf einen der folge
 1. Legen Sie **[!UICONTROL Payment Applicable From]** auf einen der folgenden Werte fest:
 
    - `All Allowed Countries` - Kunden aus allen [Ländern](../getting-started/store-details.md#country-options), die in Ihrer Store-Konfiguration angegeben sind, können diese Zahlungsmethode verwenden.
-   - `Specific Countries` - Nach Auswahl dieser Option wird die Liste _[!UICONTROL Payment from Specific Countries]_angezeigt. Halten Sie die Strg-Taste (PC) oder die Befehlstaste (Mac) gedrückt und wählen Sie jedes Land in der Liste aus, in dem Kunden in Ihrem Geschäft Einkäufe tätigen können.
+   - `Specific Countries` - Nach Auswahl dieser Option wird die Liste _[!UICONTROL Payment from Specific Countries]_&#x200B;angezeigt. Halten Sie die Strg-Taste (PC) oder die Befehlstaste (Mac) gedrückt und wählen Sie jedes Land in der Liste aus, in dem Kunden in Ihrem Geschäft Einkäufe tätigen können.
 
 1. Um die Kommunikation mit dem Zahlungssystem in die Protokolldatei zu schreiben, setzen Sie **[!UICONTROL Debug Mode]** auf `Yes`.
 
@@ -502,7 +502,7 @@ Verwenden Sie _[!UICONTROL Frontend Experience Settings]_, um festzulegen, welch
    - `Authorization` - Genehmigt den Kauf und hält die Mittel fest. Der Betrag wird erst abgehoben, wenn er _vom Händler erfasst_ wurde.
    - `Sale` - Der Kaufbetrag wird autorisiert und sofort vom Konto des Kunden zurückgezogen.
 
-1. Um die Schaltfläche _[!UICONTROL Check out with PayPal]_auf der Produktseite anzuzeigen, setzen Sie **[!UICONTROL Display on Product Details Page]**auf `Yes`.
+1. Um die Schaltfläche _[!UICONTROL Check out with PayPal]_&#x200B;auf der Produktseite anzuzeigen, setzen Sie **[!UICONTROL Display on Product Details Page]**&#x200B;auf `Yes`.
 
 ### Schritt 7: Vervollständigen Sie die erweiterten Einstellungen für PayPal Express Checkout
 
@@ -515,7 +515,7 @@ Verwenden Sie _[!UICONTROL Frontend Experience Settings]_, um festzulegen, welch
 1. Legen Sie **[!UICONTROL Payment Applicable From]** auf einen der folgenden Werte fest:
 
    - `All Allowed Countries` - Kunden aus allen [Ländern](../getting-started/store-details.md#country-options), die in Ihrer Store-Konfiguration angegeben sind, können diese Zahlungsmethode verwenden.
-   - `Specific Countries` - Nach Auswahl dieser Option wird die Liste _[!UICONTROL Payment from Specific Countries]_angezeigt. Zur Auswahl mehrerer Länder halten Sie die Strg-Taste (PC) bzw. die Befehlstaste (Mac) gedrückt und klicken auf die einzelnen Elemente.
+   - `Specific Countries` - Nach Auswahl dieser Option wird die Liste _[!UICONTROL Payment from Specific Countries]_&#x200B;angezeigt. Zur Auswahl mehrerer Länder halten Sie die Strg-Taste (PC) bzw. die Befehlstaste (Mac) gedrückt und klicken auf die einzelnen Elemente.
 
 1. Um die Kommunikation mit dem Zahlungssystem in die Protokolldatei zu schreiben, setzen Sie **[!UICONTROL Debug Mode]** auf `Yes`.
 
