@@ -72,7 +72,7 @@ Führen Sie zwei Schritte aus, um das Security Scan Tool für Ihre Adobe Commerc
    1. Lesen Sie **[!UICONTROL Terms and Conditions]**.
    1. Zum Fortsetzen auf **[!UICONTROL Agree]** klicken.
 
-3. Klicken Sie auf der Seite _[!UICONTROL Monitored Websites]_auf **[!UICONTROL +Add Site]**.
+3. Klicken Sie auf der Seite _[!UICONTROL Monitored Websites]_&#x200B;auf **[!UICONTROL +Add Site]**.
 
    Wenn Sie mehrere Websites mit unterschiedlichen Domains haben, konfigurieren Sie für jede Domain einen separaten Scan.
 
@@ -103,7 +103,7 @@ Führen Sie zwei Schritte aus, um das Security Scan Tool für Ihre Adobe Commerc
 
    1. Klicken Sie abschließend auf **[!UICONTROL Save Configuration]**.
 
-1. Kehren Sie zur Seite _[!UICONTROL Security Scan]_in Ihrem Commerce-Konto zurück und klicken Sie auf **[!UICONTROL Verify Confirmation Code]**, um die Eigentümerschaft über die Domain herzustellen.
+1. Kehren Sie zur Seite _[!UICONTROL Security Scan]_&#x200B;in Ihrem Commerce-Konto zurück und klicken Sie auf **[!UICONTROL Verify Confirmation Code]**, um die Eigentümerschaft über die Domain herzustellen.
 
 >[!TAB PWA-Storefront]
 
@@ -145,7 +145,7 @@ Führen Sie zwei Schritte aus, um das Security Scan Tool für Ihre Adobe Commerc
 
       Nach Abschluss des Build-Prozesses werden die Änderungen in Ihrer PWA-Storefront bereitgestellt.
 
-1. Kehren Sie zur Seite _[!UICONTROL Security Scan]_in Ihrem Commerce-Konto zurück und klicken Sie auf **[!UICONTROL Verify Confirmation Code]**, um die Eigentümerschaft über die Domain herzustellen.
+1. Kehren Sie zur Seite _[!UICONTROL Security Scan]_&#x200B;in Ihrem Commerce-Konto zurück und klicken Sie auf **[!UICONTROL Verify Confirmation Code]**, um die Eigentümerschaft über die Domain herzustellen.
 
 >[!TAB AEM-Storefront]
 
@@ -178,7 +178,7 @@ Führen Sie zwei Schritte aus, um das Security Scan Tool für Ihre Adobe Commerc
 
    Nach Abschluss des Build-Prozesses werden die Änderungen an Ihrer AEM-Storefront bereitgestellt.
 
-1. Kehren Sie zur Seite _[!UICONTROL Security Scan]_in Ihrem Commerce-Konto zurück und klicken Sie auf **[!UICONTROL Verify Confirmation Code]**, um die Eigentümerschaft über die Domain herzustellen.
+1. Kehren Sie zur Seite _[!UICONTROL Security Scan]_&#x200B;in Ihrem Commerce-Konto zurück und klicken Sie auf **[!UICONTROL Verify Confirmation Code]**, um die Eigentümerschaft über die Domain herzustellen.
 
 >[!ENDTABS]
 
@@ -241,7 +241,7 @@ Häufige Szenarien, in denen Sie einen Scan-Fehler als falsch positiv markieren 
 
 Gehen Sie wie folgt vor, um Scanfehler zu verwalten, die als falsch positiv identifiziert wurden:
 
-1. Klicken Sie auf der Seite _[!UICONTROL Monitored Websites]_auf **[!UICONTROL View Report]**für die Site, die Sie verwalten möchten.
+1. Klicken Sie auf der Seite _[!UICONTROL Monitored Websites]_&#x200B;auf **[!UICONTROL View Report]**&#x200B;für die Site, die Sie verwalten möchten.
 
 1. Suchen Sie in der Berichtsansicht den fehlgeschlagenen Scan, den Sie als falsch positiv markieren möchten.
 
@@ -251,7 +251,7 @@ Gehen Sie wie folgt vor, um Scanfehler zu verwalten, die als falsch positiv iden
 
 1. Klicken Sie auf **[!UICONTROL Apply Changes]**, um Ihre Auswahl zu speichern.
 
-Der ignorierte Überprüfungsfehler wechselt in den Abschnitt _[!UICONTROL Ignored Results]_und wird aus Ihrer Risikobewertung ausgeschlossen.
+Der ignorierte Überprüfungsfehler wechselt in den Abschnitt _[!UICONTROL Ignored Results]_&#x200B;und wird aus Ihrer Risikobewertung ausgeschlossen.
 
 ### Suchfehler nicht mehr ignorieren
 
@@ -265,7 +265,7 @@ Führen Sie die folgenden Schritte aus, um einen zuvor ignorierten Überprüfung
 
 1. Klicken Sie auf **[!UICONTROL Apply Changes]**, um Ihre Auswahl zu speichern.
 
-Der Scan-Fehler wechselt zurück zum Abschnitt _[!UICONTROL Failed Scans]_und ist in Ihrer Risikobewertung enthalten.
+Der Scan-Fehler wechselt zurück zum Abschnitt _[!UICONTROL Failed Scans]_&#x200B;und ist in Ihrer Risikobewertung enthalten.
 
 ### Ignorierte Scanfehler anzeigen
 
