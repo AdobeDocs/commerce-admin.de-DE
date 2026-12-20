@@ -29,41 +29,41 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: 25248751a94355dc814e4e554641f8157fcaa6b4
 workflow-type: tm+mt
 source-wordcount: '676'
 ht-degree: 3%
 ---
 # Konfigurieren von E-Mail-Optionen für Unternehmen
 
-Der [Vertriebsmitarbeiter](account-company-manage.md) der als primärer Kontakt für eine Firma zugewiesen ist, ist standardmäßig als Absender vieler automatisierter E-Mail-Nachrichten konfiguriert, die an die Firma gesendet werden.
+Der [Vertriebsmitarbeiter](account-company-manage.md), der als primärer Kontakt für eine Firma zugewiesen ist, ist standardmäßig als Absender vieler automatisierter E-Mail-Nachrichten konfiguriert, die an die Firma gesendet werden.
 
-1. Navigieren Sie in _Admin_-Seitenleiste zu **[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**.
+1. Navigieren Sie in der Seitenleiste _Admin_ zu **[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**.
 
 1. Erweitern Sie im linken Bereich **[!UICONTROL Customers]** und wählen Sie **[!UICONTROL Company Configuration]**.
 
-1. Legen Sie bei Bedarf **[!UICONTROL Store View]** auf die Store-Ansicht fest, um den [Umfang](../getting-started/websites-stores-views.md#scope-settings) der Konfiguration zu definieren.
+1. Legen Sie bei Bedarf **[!UICONTROL Store View]** auf die Store-Ansicht fest, um den [Bereich](../getting-started/websites-stores-views.md#scope-settings) der Konfiguration zu definieren.
 
-1. Füllen Sie den **[!UICONTROL Company Registration]** Abschnitt aus:
+1. Füllen Sie den Abschnitt **[!UICONTROL Company Registration]** aus:
 
    >[!NOTE]
    >
-   >Deaktivieren Sie das Kontrollkästchen **[!UICONTROL Use system value]** , damit das Feld bearbeitet werden kann.
+   >Deaktivieren Sie das Kontrollkästchen **[!UICONTROL Use system value]**, damit das Feld bearbeitet werden kann.
 
    - Legen Sie **[!UICONTROL Company Registration Email Recipient]** auf den [Store-Kontakt](../getting-started/store-details.md#store-email-addresses) fest, der benachrichtigt werden soll, wenn eine neue Anforderung zur Unternehmensregistrierung empfangen wird.
 
    - Geben Sie im Feld **[!UICONTROL Send Company Registration Email Copy To]** die E-Mail-Adresse jeder Person ein, die eine Kopie der Registrierungsbenachrichtigung erhalten soll. Trennen Sie mehrere E-Mail-Adressen durch ein Komma.
 
-   - Legen Sie **[!UICONTROL Send Email Copy Method]** auf eine der folgenden Einstellungen fest, um zu bestimmen, wie die Kopie der Benachrichtigung gesendet wird:
+   - Legen Sie **[!UICONTROL Send Email Copy Method]** auf einen der folgenden Werte fest, um zu bestimmen, wie die Kopie der Benachrichtigung gesendet wird:
 
-     - `Bcc` - Sendet eine _Blinde Höflichkeitskopie_ indem der Empfänger in die Kopfzeile derselben E-Mail eingefügt wird, die an den Kunden gesendet wird. Der BCC-Empfänger ist für den Kunden nicht sichtbar.
+     - `Bcc` - Sendet eine _Blinde Höflichkeitskopie_, indem der Empfänger in die Kopfzeile derselben E-Mail eingefügt wird, die an den Kunden gesendet wird. Der BCC-Empfänger ist für den Kunden nicht sichtbar.
      - `Separate Email` - Sendet die Kopie als separate E-Mail.
 
-   - Wenn Sie eine E-Mail-Vorlage vorbereitet haben, die anstelle der Standardvorlage verwendet werden soll, legen Sie **[!UICONTROL Default Company Registration Email]** auf den Namen der Vorlage fest. Standardmäßig wird die `Company Registration Request` verwendet.
+   - Wenn Sie eine E-Mail-Vorlage vorbereitet haben, die anstelle der Standardvorlage verwendet werden soll, legen Sie **[!UICONTROL Default Company Registration Email]** auf den Namen der Vorlage fest. Standardmäßig wird die Vorlage `Company Registration Request` verwendet.
 
-     ![Kundenkonfiguration - Unternehmensregistrierung](./assets/company-email-options-company-registration.png){width="600" zoomable="yes"}
+     Konfiguration von ![Kunden - Unternehmensregistrierung](./assets/company-email-options-company-registration.png){width="600" zoomable="yes"}
 
-1. Füllen Sie den **[!UICONTROL Customer-Related Emails]** Abschnitt aus:
+1. Füllen Sie den Abschnitt **[!UICONTROL Customer-Related Emails]** aus:
 
    Wenn Sie alternative E-Mail-Vorlagen vorbereitet haben, die anstelle der Standardvorlagen verwendet werden sollen, wählen Sie die Vorlage aus, die Sie für jede der folgenden Aktionen verwenden möchten:
 
@@ -77,38 +77,38 @@ Der [Vertriebsmitarbeiter](account-company-manage.md) der als primärer Kontakt 
 
    ![Kundenkonfiguration - Kundenbezogene E-Mails](./assets/company-email-options-customer-related-emails.png){width="600" zoomable="yes"}
 
-1. Füllen Sie den **[!UICONTROL Company Status Change]** Abschnitt aus:
+1. Füllen Sie den Abschnitt **[!UICONTROL Company Status Change]** aus:
 
-   - Legen Sie **[!UICONTROL Company Status Change for Email Recipient]** auf den [Store-Kontakt](../getting-started/store-details.md#store-email-addresses) fest, der benachrichtigt werden soll, wenn sich der Status eines Unternehmens ändert.
+   - Legen Sie **[!UICONTROL Company Status Change Email Recipient]** auf den [Speicherkontakt](../getting-started/store-details.md#store-email-addresses) fest, der benachrichtigt werden soll, wenn sich der Status eines Unternehmens ändert.
 
    - Geben Sie im Feld **[!UICONTROL Send Company Status Change Email Copy To]** die E-Mail-Adresse jeder Person ein, die eine Kopie der Statusänderungsbenachrichtigung erhalten soll. Trennen Sie mehrere E-Mail-Adressen durch ein Komma.
 
-   - Legen Sie **[!UICONTROL Send Email Copy Method]** auf eine der folgenden Einstellungen fest, um zu bestimmen, wie die Kopie der Benachrichtigung gesendet wird:
+   - Legen Sie **[!UICONTROL Send Email Copy Method]** auf einen der folgenden Werte fest, um zu bestimmen, wie die Kopie der Benachrichtigung gesendet wird:
 
-     - `Bcc` - Sendet eine _Blinde Höflichkeitskopie_ indem der Empfänger in die Kopfzeile derselben E-Mail eingefügt wird, die an den Kunden gesendet wird. Der BCC-Empfänger ist für den Kunden nicht sichtbar.
+     - `Bcc` - Sendet eine _Blinde Höflichkeitskopie_, indem der Empfänger in die Kopfzeile derselben E-Mail eingefügt wird, die an den Kunden gesendet wird. Der BCC-Empfänger ist für den Kunden nicht sichtbar.
      - `Separate Email` - Sendet die Kopie als separate E-Mail.
 
-   - Wenn Sie über eine vorbereitete E-Mail-Vorlage verfügen, die anstelle der Standardvorlage verwendet werden soll, wenn sich der Unternehmensstatus von `Pending Approval` in `Active` ändert, legen Sie **[!UICONTROL Default 'Company Status Change to Active 1' Email]** auf diese Vorlage fest. Standardmäßig wird die `Company Status Active 1` verwendet.
+   - Wenn Sie über eine vorbereitete E-Mail-Vorlage verfügen, die anstelle der Standardvorlage verwendet werden soll, wenn sich der Unternehmensstatus von `Pending Approval` in `Active` ändert, legen Sie **[!UICONTROL Default 'Company Status Change to Active 1' Email]** auf diese Vorlage fest. Standardmäßig wird die Vorlage `Company Status Active 1` verwendet.
 
-   - Wenn Sie über eine vorbereitete E-Mail-Vorlage verfügen, die anstelle der Standardvorlage verwendet werden soll, wenn sich der Unternehmensstatus von `Rejected` oder `Blocked` in `Active` ändert, legen Sie **[!UICONTROL Default 'Company Status Change to Active 2' Email]** auf diese Vorlage fest. Standardmäßig wird die `Company Status Active 2` verwendet.
+   - Wenn Sie über eine vorbereitete E-Mail-Vorlage verfügen, die anstelle der Standardvorlage verwendet werden soll, wenn sich der Unternehmensstatus von `Rejected` oder `Blocked` in `Active` ändert, legen Sie **[!UICONTROL Default 'Company Status Change to Active 2' Email]** auf diese Vorlage fest. Standardmäßig wird die Vorlage `Company Status Active 2` verwendet.
 
-   - Wenn Sie über eine vorbereitete E-Mail-Vorlage verfügen, die anstelle der Standardvorlage verwendet werden soll, wenn sich der Unternehmensstatus in `Rejected` ändert, legen Sie **[!UICONTROL Default 'Company Status Change to Rejected' Email]** auf diese Vorlage fest. Standardmäßig wird die `Company Status Rejected` verwendet.
+   - Wenn Sie über eine vorbereitete E-Mail-Vorlage verfügen, die anstelle der Standardvorlage verwendet werden soll, wenn sich der Unternehmensstatus in `Rejected` ändert, legen Sie **[!UICONTROL Default 'Company Status Change to Rejected' Email]** auf diese Vorlage fest. Standardmäßig wird die Vorlage `Company Status Rejected` verwendet.
 
-   - Wenn Sie über eine vorbereitete E-Mail-Vorlage verfügen, die anstelle der Standardvorlage verwendet werden soll, wenn sich der Unternehmensstatus in `Blocked` ändert, legen Sie **[!UICONTROL Default 'Company Status Change to Blocked' Email]** auf diese Vorlage fest. Standardmäßig wird die `Company Status Blocked` verwendet.
+   - Wenn Sie über eine vorbereitete E-Mail-Vorlage verfügen, die anstelle der Standardvorlage verwendet werden soll, wenn sich der Unternehmensstatus in `Blocked` ändert, legen Sie **[!UICONTROL Default 'Company Status Change to Blocked' Email]** auf diese Vorlage fest. Standardmäßig wird die Vorlage `Company Status Blocked` verwendet.
 
-   - Wenn Sie über eine vorbereitete E-Mail-Vorlage verfügen, die anstelle der Standardvorlage verwendet werden soll, wenn sich der Unternehmensstatus in `Pending Approval` ändert, legen Sie **[!UICONTROL Default 'Company Status Change to Pending Approval' Email]** auf diese Vorlage fest. Standardmäßig wird die `Company Status Pending Approval` verwendet.
+   - Wenn Sie über eine vorbereitete E-Mail-Vorlage verfügen, die anstelle der Standardvorlage verwendet werden soll, wenn sich der Unternehmensstatus in `Pending Approval` ändert, legen Sie **[!UICONTROL Default 'Company Status Change to Pending Approval' Email]** auf diese Vorlage fest. Standardmäßig wird die Vorlage `Company Status Pending Approval` verwendet.
 
-     ![Konfiguration des Kunden - Änderung des Unternehmensstatus](./assets/company-email-options-company-status-change.png){width="600" zoomable="yes"}
+     Konfiguration von ![Kunden - Änderung des Unternehmensstatus](./assets/company-email-options-company-status-change.png){width="600" zoomable="yes"}
 
-1. Füllen Sie den **[!UICONTROL Company Credit Emails]** Abschnitt aus:
+1. Füllen Sie den Abschnitt **[!UICONTROL Company Credit Emails]** aus:
 
-   - Legen Sie **[!UICONTROL Company Credit Change Email Sender]** auf den [Store-](../getting-started/store-details.md#store-email-addresses) fest, der benachrichtigt werden soll, wenn das einem Unternehmen zugewiesene Kreditlimit geändert wird. Standardmäßig wird die Benachrichtigung an den _Vertriebsmitarbeiter_ gesendet.
+   - Legen Sie **[!UICONTROL Company Credit Change Email Sender]** auf den [Speicherkontakt](../getting-started/store-details.md#store-email-addresses) fest, der benachrichtigt werden soll, wenn das einem Unternehmen zugewiesene Kreditlimit geändert wird. Standardmäßig wird die Benachrichtigung an den _Vertriebsmitarbeiter_ gesendet.
 
-   - Geben Sie in das Feld **[!UICONTROL Send Company Credit Change Email Copy To]** die E-Mail-Adresse jeder Person ein, die eine Kopie der Gutschriftsänderungsbenachrichtigung erhalten soll. Trennen Sie mehrere E-Mail-Adressen durch ein Komma.
+   - Geben Sie im Feld **[!UICONTROL Send Company Credit Change Email Copy To]** die E-Mail-Adresse jeder Person ein, die eine Kopie der Benachrichtigung über die Kreditänderung erhalten soll. Trennen Sie mehrere E-Mail-Adressen durch ein Komma.
 
-   - Legen Sie **[!UICONTROL Send Email Copy Method]** auf eine der folgenden Einstellungen fest, um zu bestimmen, wie die Kopie der Benachrichtigung gesendet wird:
+   - Legen Sie **[!UICONTROL Send Email Copy Method]** auf einen der folgenden Werte fest, um zu bestimmen, wie die Kopie der Benachrichtigung gesendet wird:
 
-     - `Bcc` - Sendet eine _Blinde Höflichkeitskopie_ indem der Empfänger in die Kopfzeile derselben E-Mail eingefügt wird, die an den Kunden gesendet wird. Der BCC-Empfänger ist für den Kunden nicht sichtbar.
+     - `Bcc` - Sendet eine _Blinde Höflichkeitskopie_, indem der Empfänger in die Kopfzeile derselben E-Mail eingefügt wird, die an den Kunden gesendet wird. Der BCC-Empfänger ist für den Kunden nicht sichtbar.
      - `Separate Email` - Sendet die Kopie als separate E-Mail.
 
    - Wenn Sie E-Mail-Vorlagen vorbereitet haben, die anstelle der Standardvorlagen verwendet werden sollen, wählen Sie die Vorlage für jede der folgenden Benachrichtigungen aus, die an den Unternehmensadministrator gesendet werden.
@@ -119,6 +119,6 @@ Der [Vertriebsmitarbeiter](account-company-manage.md) der als primärer Kontakt 
      - **[!UICONTROL Refunded Email Template]**
      - **[!UICONTROL Reverted Email Template]**
 
-   ![Kundenkonfiguration - E-Mails zu Firmenkrediten](./assets/company-email-options-company-credit.png){width="600" zoomable="yes"}
+   Konfiguration von ![Kunden - E-Mails mit Firmenkrediten](./assets/company-email-options-company-credit.png){width="600" zoomable="yes"}
 
 1. Klicken Sie abschließend auf **[!UICONTROL Save Config]**.
