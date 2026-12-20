@@ -34,9 +34,9 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: 99c63c81b0c8211bb765e4da970f71fc31df7713
 workflow-type: tm+mt
-source-wordcount: '1203'
+source-wordcount: '1263'
 ht-degree: 0%
 ---
 # Sicherheitsüberprüfung
@@ -50,9 +50,9 @@ ht-degree: 0%
 - Zugriff auf historische Sicherheitsberichte, die den Fortschritt Ihrer Sites verfolgen und überwachen.
 - Greifen Sie mit allen empfohlenen Aktionen auf den Scanbericht zu, der erfolgreiche und fehlgeschlagene Prüfungen anzeigt.
 
-Das Security Scan Tool ist kostenlos im Dashboard Ihres [Commerce/Magento-Kontos](../getting-started/commerce-account-create.md) verfügbar. Technische Informationen finden Sie unter [Einrichten des Sicherheits-Scan-Tools](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/launch/overview#set-up-the-security-scan-tool) im _Handbuch zu Commerce in Cloud-Infrastrukturen_.
+Das Security Scan Tool ist kostenlos im Dashboard Ihres [Commerce/Magento-Kontos](../getting-started/commerce-account-create.md) verfügbar. Technische Informationen finden Sie unter [Einrichten des Tools für die Sicherheitsprüfung](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/launch/overview#set-up-the-security-scan-tool) im Handbuch zu _Commerce in Cloud-Infrastrukturen_.
 
-![Sicherheits-Scan-Tool](./assets/magento-security-scan.png){width="600" zoomable="yes"}
+![Tool für die Sicherheitsprüfung](./assets/magento-security-scan.png){width="600" zoomable="yes"}
 
 ## Workflow
 
@@ -63,16 +63,16 @@ Führen Sie zwei Schritte aus, um das Security Scan Tool für Ihre Adobe Commerc
 
 ### Schritt 1: Richten Sie Ihre Site für die Sicherheitsüberprüfung ein.
 
-1. Melden Sie sich auf der Commerce-Startseite bei Ihrem [Commerce-/Magento-Konto an](../getting-started/commerce-account-create.md).
+1. Melden Sie sich auf der Commerce-Startseite bei Ihrem [Commerce/Magento-Konto](../getting-started/commerce-account-create.md) an.
 
 2. Lesen und akzeptieren Sie die Bedingungen für die Verwendung des Security Scan Tools.
 
    1. Wählen Sie im linken Bedienfeld **[!UICONTROL Security Scan]** aus.
    1. Klicken Sie auf **[!UICONTROL Go to Security Scan]**.
-   1. Lies die **[!UICONTROL Terms and Conditions]**.
-   1. Zum Fortfahren auf **[!UICONTROL Agree]** klicken.
+   1. Lesen Sie **[!UICONTROL Terms and Conditions]**.
+   1. Zum Fortsetzen auf **[!UICONTROL Agree]** klicken.
 
-3. Klicken Sie auf der _[!UICONTROL Monitored Websites]_&#x200B;Seite auf **[!UICONTROL +Add Site]**.
+3. Klicken Sie auf der Seite _[!UICONTROL Monitored Websites]_auf **[!UICONTROL +Add Site]**.
 
    Wenn Sie mehrere Websites mit unterschiedlichen Domains haben, konfigurieren Sie für jede Domain einen separaten Scan.
 
@@ -86,32 +86,32 @@ Führen Sie zwei Schritte aus, um das Security Scan Tool für Ihre Adobe Commerc
 
 >[!TAB Commerce-Storefront]
 
-1. Geben Sie den **[!UICONTROL Site URL]** und die **[!UICONTROL Site Name]** ein.
+1. Geben Sie **[!UICONTROL Site URL]** und **[!UICONTROL Site Name]** ein.
 1. Klicken Sie auf **[!UICONTROL Generate Confirmation Code]**.
-1. Klicken Sie **Kopieren**, um Ihren Bestätigungs-Code in die Zwischenablage zu kopieren.
+1. Klicken Sie auf **Kopieren**, um Ihren Bestätigungs-Code in die Zwischenablage zu kopieren.
 
    ![Bestätigungs-Code generieren](./assets/scan-site1.png){width="400" zoomable="yes"}
 
 1. Melden Sie sich beim Administrator Ihres Stores als Benutzer mit vollständigen Administratorrechten an und führen Sie die folgenden Schritte aus:
 
-   1. Navigieren Sie in _Admin_-Seitenleiste zu **[!UICONTROL Content]** > _[!UICONTROL Design]_>**[!UICONTROL Configuration]**.
+   1. Navigieren Sie in der Seitenleiste _Admin_ zu **[!UICONTROL Content]** > _[!UICONTROL Design]_>**[!UICONTROL Configuration]**.
    1. Suchen Sie Ihre Site in der Liste und klicken Sie auf **[!UICONTROL Edit]**.
-   1. Erweitern Sie ![Erweiterungsauswahl](../assets/icon-display-expand.png) den Abschnitt **[!UICONTROL HTML Head]** .
+   1. Erweitern Sie ![Erweiterungsauswahl](../assets/icon-display-expand.png) den Abschnitt **[!UICONTROL HTML Head]**.
    1. Scrollen Sie nach unten zu **[!UICONTROL Scripts and Style Sheets]** und klicken Sie in das Textfeld am Ende eines vorhandenen Codes. Fügen Sie den Bestätigungscode in das Textfeld ein.
 
       ![Skripte und Stylesheets](./assets/scan-paste-code.png){width="600" zoomable="yes"}
 
    1. Klicken Sie abschließend auf **[!UICONTROL Save Configuration]**.
 
-1. Kehren Sie zur Seite _[!UICONTROL Security Scan]_&#x200B;in Ihrem Commerce-Konto zurück und klicken Sie auf **[!UICONTROL Verify Confirmation Code]**, um die Eigentümerschaft an der Domain herzustellen.
+1. Kehren Sie zur Seite _[!UICONTROL Security Scan]_in Ihrem Commerce-Konto zurück und klicken Sie auf **[!UICONTROL Verify Confirmation Code]**, um die Eigentümerschaft über die Domain herzustellen.
 
 >[!TAB PWA-Storefront]
 
-1. Geben Sie den **[!UICONTROL Site URL]** und die **[!UICONTROL Site Name]** ein.
+1. Geben Sie **[!UICONTROL Site URL]** und **[!UICONTROL Site Name]** ein.
 
-1. Wählen Sie **[!UICONTROL Confirmation Code]** die Option `META Tag` aus und klicken Sie dann auf **[!UICONTROL Generate Code]**.
+1. Wählen Sie für **[!UICONTROL Confirmation Code]** die Option `META Tag` und klicken Sie dann auf **[!UICONTROL Generate Code]**.
 
-1. Klicken Sie auf **[!UICONTROL Copy]** , um den generierten Bestätigungs-Code META Tag in die Zwischenablage zu kopieren.
+1. Klicken Sie auf **[!UICONTROL Copy]**, um den generierten Bestätigungs-Code META Tag in die Zwischenablage zu kopieren.
 
    ![Bestätigungs-Code generieren](./assets/scan-site2.png){width="400" zoomable="yes"}
 
@@ -129,7 +129,7 @@ Führen Sie zwei Schritte aus, um das Security Scan Tool für Ihre Adobe Commerc
       yarn build
       ```
 
-   1. *Erstellen Sie* Cloud-Projekt einen `pwa` Ordner und kopieren Sie den Inhalt in den `dist` Ordner Ihres Storefront-Projekts.
+   1. *Erstellen Sie in Ihrem Cloud-Projekt* einen Ordner `pwa` und kopieren Sie den Inhalt in den Ordner `dist` Ihres Storefront-Projekts.
 
       ```sh
       mkdir pwa && cp -r <path to your storefront project>/dist/* pwa
@@ -145,26 +145,26 @@ Führen Sie zwei Schritte aus, um das Security Scan Tool für Ihre Adobe Commerc
 
       Nach Abschluss des Build-Prozesses werden die Änderungen in Ihrer PWA-Storefront bereitgestellt.
 
-1. Kehren Sie zur Seite _[!UICONTROL Security Scan]_&#x200B;in Ihrem Commerce-Konto zurück und klicken Sie auf **[!UICONTROL Verify Confirmation Code]**, um die Eigentümerschaft an der Domain herzustellen.
+1. Kehren Sie zur Seite _[!UICONTROL Security Scan]_in Ihrem Commerce-Konto zurück und klicken Sie auf **[!UICONTROL Verify Confirmation Code]**, um die Eigentümerschaft über die Domain herzustellen.
 
 >[!TAB AEM-Storefront]
 
-1. Geben Sie den **[!UICONTROL Site URL]** und die **[!UICONTROL Site Name]** ein.
+1. Geben Sie **[!UICONTROL Site URL]** und **[!UICONTROL Site Name]** ein.
 
-1. Wählen Sie **[!UICONTROL Confirmation Code]** die Option `HTML Content` oder `META Tag` aus und klicken Sie dann auf **[!UICONTROL Generate Code]**.
+1. Wählen Sie für **[!UICONTROL Confirmation Code]** die Option `HTML Content` oder `META Tag` und klicken Sie dann auf **[!UICONTROL Generate Code]**.
 
-1. Klicken Sie auf **[!UICONTROL Copy]** , um den generierten Bestätigungscode in die Zwischenablage zu kopieren.
+1. Klicken Sie auf **[!UICONTROL Copy]**, um den generierten Bestätigungs-Code in die Zwischenablage zu kopieren.
 
    ![Bestätigungs-Code generieren](./assets/scan-site3.png){width="400" zoomable="yes"}
 
 1. Gehen Sie zum Projektverzeichnis der AEM-Storefront und gehen Sie folgendermaßen vor:
 
    1. Wechseln Sie im Projektverzeichnis der AEM-Storefront zu `head.html`.
-   1. Fügen Sie den kopierten Bestätigungs-Code (den generierten HTML-Inhalt oder das META-Tag) zu `head.html` Datei hinzu und speichern Sie die Änderungen.
+   1. Fügen Sie den kopierten Bestätigungs-Code (den generierten HTML-Inhalt oder das META-Tag) zur Datei `head.html` hinzu und speichern Sie die Änderungen.
 
    >[!NOTE]
    >
-   >Die Überprüfung des Site-Eigentümers funktioniert nur, wenn die Bestätigung direkt zur `head.html` im AEM-Storefront-Projektverzeichnis hinzugefügt wird. Sie kann nicht über Tools zur Bearbeitung von Web-Seiten wie die Dokumentbearbeitung oder den universellen Editor hinzugefügt werden.
+   >Die Überprüfung des Site-Eigentümers funktioniert nur, wenn die Bestätigung direkt zur Datei `head.html` im AEM-Storefront-Projektverzeichnis hinzugefügt wird. Sie kann nicht über Tools zur Bearbeitung von Web-Seiten wie die Dokumentbearbeitung oder den universellen Editor hinzugefügt werden.
 
    ![Bestätigungs-Code kopieren](./assets/code-aem.png){width="600" zoomable="yes"}
 
@@ -178,33 +178,37 @@ Führen Sie zwei Schritte aus, um das Security Scan Tool für Ihre Adobe Commerc
 
    Nach Abschluss des Build-Prozesses werden die Änderungen an Ihrer AEM-Storefront bereitgestellt.
 
-1. Kehren Sie zur Seite _[!UICONTROL Security Scan]_&#x200B;in Ihrem Commerce-Konto zurück und klicken Sie auf **[!UICONTROL Verify Confirmation Code]**, um die Eigentümerschaft an der Domain herzustellen.
+1. Kehren Sie zur Seite _[!UICONTROL Security Scan]_in Ihrem Commerce-Konto zurück und klicken Sie auf **[!UICONTROL Verify Confirmation Code]**, um die Eigentümerschaft über die Domain herzustellen.
 
 >[!ENDTABS]
 
 ### Schritt 2: Automatische Sicherheitsprüfungen konfigurieren
 
-1. Nachdem Sie die Eigentümerschaft der Site erfolgreich überprüft haben, konfigurieren Sie die **[!UICONTROL Set Automatic Security Scan]** für einen der folgenden Typen:
+1. Nachdem Sie die Eigentümerschaft der Site erfolgreich überprüft haben, konfigurieren Sie die **[!UICONTROL Set Automatic Security Scan]** Optionen für einen der folgenden Typen:
 
-   **Wöchentlicher Scan (empfohlen)**:
+   **Wöchentlich scannen (empfohlen)**:
 
-   Wählen Sie **[!UICONTROL Week Day]**, **[!UICONTROL Time]** und **[!UICONTROL Time Zone]** aus, dass der Scan jede Woche durchgeführt werden soll.
+   Wählen Sie die **[!UICONTROL Week Day]**, **[!UICONTROL Time]** und **[!UICONTROL Time Zone]** aus, die jede Woche überprüft werden sollen.
 
    Standardmäßig ist der Scan so geplant, dass er jede Woche um Mitternacht Samstag (UTC) beginnt und bis zum frühen Sonntag fortgesetzt wird.
 
-   ![Wöchentlicher Scan](./assets/scan-weekly.png){width="500" zoomable="yes"}
+   ![Wöchentlich scannen](./assets/scan-weekly.png){width="500" zoomable="yes"}
 
-   **Tägliche Suche**:
+   **Täglich überprüfen**:
 
-   Wählen Sie die **[!UICONTROL Time]** aus und **[!UICONTROL Time Zone]** Sie, dass der Scan jeden Tag stattfinden soll.
+   Wählen Sie die **[!UICONTROL Time]** und **[!UICONTROL Time Zone]** aus, die die Überprüfung jeden Tag durchführen soll.
 
    Standardmäßig ist der Beginn der Suche für jeden Tag um Mitternacht (UTC) geplant.
 
-   ![Tägliche Suche](./assets/scan-daily.png){width="500" zoomable="yes"}
+   ![Täglich überprüfen](./assets/scan-daily.png){width="500" zoomable="yes"}
 
 1. Geben Sie die **[!UICONTROL Email Address]** ein, in der Sie Benachrichtigungen über abgeschlossene Suchvorgänge und Sicherheits-Updates erhalten möchten.
 
-   ![E-Mail-](./assets/scan-notification-email.png){width="400" zoomable="yes"}
+>
+>
+>Nur das Konto, das die Suche einer Site eingerichtet hat, kann ihre Berichte im Dashboard der [Sicherheitsprüfung](https://account.magento.com/scanner/websites/grid/) anzeigen. Andere Benutzer können ihre eigenen Scans einrichten, um Berichte online anzuzeigen. Um Suchberichte per E-Mail freizugeben, geben Sie bei der Konfiguration der automatischen Suche die Empfänger im Feld **[!UICONTROL Receive report notifications and security updates at]** an.
+
+    ![E-Mail-Adresse](./assets/scan-notification-email.png){width=„400“ zoomable=„yes“}
 
 1. Klicken Sie abschließend auf **[!UICONTROL Submit]**.
 
@@ -237,17 +241,17 @@ Häufige Szenarien, in denen Sie einen Scan-Fehler als falsch positiv markieren 
 
 Gehen Sie wie folgt vor, um Scanfehler zu verwalten, die als falsch positiv identifiziert wurden:
 
-1. Klicken Sie auf der Seite _[!UICONTROL Monitored Websites]_&#x200B;auf **[!UICONTROL View Report]**&#x200B;für die Site, die Sie verwalten möchten.
+1. Klicken Sie auf der Seite _[!UICONTROL Monitored Websites]_auf **[!UICONTROL View Report]**für die Site, die Sie verwalten möchten.
 
 1. Suchen Sie in der Berichtsansicht den fehlgeschlagenen Scan, den Sie als falsch positiv markieren möchten.
 
-1. Klicken Sie auf **[!UICONTROL Ignore]**, um den jeweiligen Scan-Fehler anzuzeigen.
+1. Klicken Sie auf **[!UICONTROL Ignore]**, um den jeweiligen Überprüfungsfehler anzuzeigen.
 
-   ![Suchfehler ignorieren](assets/security-scan-ignore-failure.png){width="600" zoomable="yes"}
+   ![Überprüfungsfehler ignorieren](assets/security-scan-ignore-failure.png){width="600" zoomable="yes"}
 
-1. Klicken Sie auf **[!UICONTROL Apply Changes]** , um Ihre Auswahl zu speichern.
+1. Klicken Sie auf **[!UICONTROL Apply Changes]**, um Ihre Auswahl zu speichern.
 
-Der ignorierte Überprüfungsfehler wird in den Abschnitt &quot;_[!UICONTROL Ignored Results]_&quot; verschoben und von der Risikobewertung ausgeschlossen.
+Der ignorierte Überprüfungsfehler wechselt in den Abschnitt _[!UICONTROL Ignored Results]_und wird aus Ihrer Risikobewertung ausgeschlossen.
 
 ### Suchfehler nicht mehr ignorieren
 
@@ -257,14 +261,14 @@ Führen Sie die folgenden Schritte aus, um einen zuvor ignorierten Überprüfung
 
 1. Klicken Sie auf **[!UICONTROL Stop Ignoring]** für den Suchfehler, den Sie wiederherstellen möchten.
 
-   ![Suchfehler ignorieren](assets/security-scan-stop-ignoring-failure.png){width="600" zoomable="yes"}
+   ![Überprüfungsfehler ignorieren](assets/security-scan-stop-ignoring-failure.png){width="600" zoomable="yes"}
 
-1. Klicken Sie auf **[!UICONTROL Apply Changes]** , um Ihre Auswahl zu speichern.
+1. Klicken Sie auf **[!UICONTROL Apply Changes]**, um Ihre Auswahl zu speichern.
 
-Der Scan-Fehler wird wieder in den Abschnitt _[!UICONTROL Failed Scans]_&#x200B;verschoben und ist in Ihrer Risikobewertung enthalten.
+Der Scan-Fehler wechselt zurück zum Abschnitt _[!UICONTROL Failed Scans]_und ist in Ihrer Risikobewertung enthalten.
 
 ### Ignorierte Scanfehler anzeigen
 
 Ignorierte Ergebnisse werden in einem separaten Abschnitt des Berichts angezeigt. Die Risikobewertung wird automatisch aktualisiert, um nur aktive Scan-Fehler widerzuspiegeln. Sie können mehrere Überprüfungsfehler gleichzeitig verwalten, indem Sie mehrere Elemente auswählen, bevor Sie Änderungen anwenden.
 
-![Ignorierte Suchfehler anzeigen](assets/security-scan-view-ignored-failures.png){width="600" zoomable="yes"}
+![Ignorierte Überprüfungsfehler anzeigen](assets/security-scan-view-ignored-failures.png){width="600" zoomable="yes"}
