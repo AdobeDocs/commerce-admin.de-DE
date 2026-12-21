@@ -29,16 +29,22 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 55f9389c51fd4e1f9aa2475ad999c79f5f7f00df
+source-git-commit: 3fc2ca341785d1b5c03897794c49501b73338c85
 workflow-type: tm+mt
-source-wordcount: '1677'
+source-wordcount: '1836'
 ht-degree: 0%
 ---
 # Übertragen eines Adobe Commerce-Kontos
 
-Wenn sich die geschäftlichen Zuständigkeiten ändern, müssen Sie möglicherweise Ihr Adobe Commerce-Konto an einen neuen Eigentümer oder an eine andere E-Mail-Adresse übertragen. Diese Übertragung erfordert eine Änderung der mit dem Konto verknüpften E-Mail-Adresse des primären Benutzers.
+Wenn sich die geschäftlichen Zuständigkeiten ändern, müssen Sie Ihr Adobe Commerce-Konto möglicherweise an einen neuen Eigentümer oder an eine andere E-Mail-Adresse übertragen. Diese Übertragung erfordert eine Änderung der mit dem Konto verknüpften E-Mail-Adresse des primären Benutzers.
 
-Die folgenden Informationen beschreiben den Prozess zur Übertragung eines Adobe Commerce-Accounts (MAGEID). Sie umfasst keine Änderungen an Adobe Commerce in Bezug auf die Eigentümerschaft an Cloud-Infrastrukturprojekten oder die [!DNL New Relic]. Weitere Informationen zum Zugriff auf Cloud-Projekte finden Sie unter [Verwalten des Benutzerzugriffs](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/project/user-access) im Handbuch _Commerce in Cloud-Infrastruktur_.
+>[!NOTE]
+>
+>Gehen Sie wie folgt vor, um innerhalb derselben Organisation Standardlizenzen von einem Benutzer an einen anderen zu übertragen.
+>
+>Wenn Ihre Übertragung mit einem neuen Vertrag oder einer organisatorischen Änderung verbunden ist, z. B. einer Umstrukturierung, einer Fusion oder einer Übernahme, lesen Sie [Lizenzübertragung aufgrund einer Umstrukturierung](https://experienceleague.adobe.com/de/docs/experience-cloud-kcs/kbarticles/ka-25234) oder [Supportanfrage einreichen](https://experienceleague.adobe.com/de/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case). Fügen Sie Ihre Vertragsdetails hinzu, damit der Adobe Commerce-Support Ihre Kontostruktur bewerten kann.
+
+Die folgenden Informationen beschreiben den Prozess zur Übertragung eines Adobe Commerce-Accounts (MAGEID). Sie umfasst keine Änderungen an der Eigentümerschaft von Adobe Commerce in Cloud-Infrastrukturprojekten oder der Eigentümerschaft von [!DNL New Relic]. Weitere Informationen zum Zugriff auf Cloud-Projekte finden Sie unter [Benutzerzugriff verwalten](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/project/user-access) im Handbuch zu _Commerce in Cloud-Infrastruktur_.
 
 >[!IMPORTANT]
 >
@@ -46,7 +52,7 @@ Die folgenden Informationen beschreiben den Prozess zur Übertragung eines Adobe
 >
 >Überprüfen Sie die Marketplace-Erweiterungen, bevor Sie mit einer Kontoübertragung beginnen. Erweiterungen und Zugriffsschlüssel sind mit BILD-IDs verknüpft. Wenn die Übertragung beginnt, geht der Zugriff auf Erweiterungen verloren, die unter Shared Access erworben wurden. Beim standardmäßigen Kontoübertragungsprozess werden Erweiterungskäufe nicht auf ein anderes Konto übertragen. Möglicherweise müssen Sie eine Rückerstattung anfordern und die Erweiterungen unter dem vorgesehenen Konto zurückkaufen. Wenn Ihre Übertragung Teil einer Lizenzumstrukturierung ist, wenden Sie sich an den Adobe Commerce-Support, um zu bestätigen, ob ein separater Übertragungsprozess angewendet wird.
 >
->Bevor Sie die Kontoübertragung anfordern, stellen Sie sicher, dass der neue Eigentümer die Bestell-IDs für die Käufe von [&#x200B; [!DNL Commerce Marketplace] Konto](https://commercemarketplace.adobe.com/sales/order/history/) abruft und eine Rückerstattung vom [[!DNL Commerce Marketplace] Team](https://experienceleague.adobe.com/de/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case) anfordert. Erweiterungskäufe können nicht auf ein anderes Konto übertragen werden.
+>Bevor Sie eine Kontoübertragung anfordern, stellen Sie sicher, dass der neue Besitzer die Bestell-IDs für die Käufe von [seinem [!DNL Commerce Marketplace] Konto](https://commercemarketplace.adobe.com/sales/order/history/) abruft und eine Rückerstattung vom [[!DNL Commerce Marketplace] Team](https://experienceleague.adobe.com/de/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case) anfordert. Erweiterungskäufe können nicht auf ein anderes Konto übertragen werden.
 >
 >Planen Sie außerdem, neue Zugriffsschlüssel für die empfangende MAGE-ID zu generieren und die Composer-Anmeldeinformationen zu aktualisieren, die von Ihren -Bereitstellungen verwendet werden. Führen Sie die entsprechende Erweiterung und die wichtigsten Schritte aus, bevor Sie mit der Kontoübertragung beginnen.
 
@@ -66,7 +72,7 @@ In den folgenden Szenarien werden die verfügbaren Übertragungsoptionen anhand 
 
 >[!NOTE]
 >
->Da Adobe Commerce weiterhin mit anderen Adobe-Lösungen integriert wird, ist für ein Adobe Commerce-Konto (MAGEID) jetzt eine Verknüpfung mit einer Adobe ID erforderlich. Der Adobe ID verwendet dieselbe E-Mail-Adresse, die mit Ihrem [Adobe Commerce-Konto verbunden &#x200B;](/help/getting-started/commerce-account-create.md#create-a-commerce-account).
+>Da Adobe Commerce weiterhin mit anderen Adobe-Lösungen integriert wird, ist für ein Adobe Commerce-Konto (MAGEID) jetzt eine Verknüpfung mit einer Adobe ID erforderlich. Der Adobe ID verwendet dieselbe E-Mail-Adresse, die mit Ihrem [Adobe Commerce-Konto](/help/getting-started/commerce-account-create.md#create-a-commerce-account) verbunden ist.
 
 ## Überprüfen einer Adobe ID-E-Mail-Änderung
 
@@ -85,12 +91,12 @@ Mehrere Übertragungspfade verwenden denselben Verifizierungs-Workflow auf [acco
 >Überprüfen Sie die [Übertragungstypen](#identify-your-transfer-type) und bestätigen Sie, dass dieser Pfad Ihrer Situation entspricht:
 >
 >- Der aktuelle Besitzer ist immer noch bei der Firma.
->- Der aktuelle Besitzer hat entweder keine Adobe ID oder eine Adobe ID, die nicht mit seinem [Adobe Commerce-Konto (MAGEID) verbunden ist](/help/getting-started/commerce-account-create.md#create-a-commerce-account).
+>- Der aktuelle Besitzer hat entweder keine Adobe ID oder eine Adobe ID, die nicht mit seinem [Adobe Commerce-Konto (MAGEID)](/help/getting-started/commerce-account-create.md#create-a-commerce-account) verbunden ist.
 >- Der neue Besitzer hat keine Adobe ID und kein Adobe Commerce-Konto.
 
 Verwenden Sie diesen Pfad, wenn der aktuelle Besitzer über eine MAGEID verfügt, die noch nicht mit einer Adobe ID verknüpft ist. Der aktuelle Eigentümer erstellt und verknüpft zunächst eine Adobe ID und ändert dann diese Adobe ID-E-Mail-Adresse in die E-Mail-Adresse des neuen Eigentümers.
 
-1. Navigieren Sie zur Anmeldeseite des Adobe Commerce-Kontos &lbrace;0[&#128279;](https://account.magento.com/customer/account/login/).
+1. Zur Anmeldeseite des [Adobe Commerce-Kontos](https://account.magento.com/customer/account/login/) wechseln.
 
 1. Klicken Sie auf **[!UICONTROL Sign in with Adobe ID]**.
 
@@ -108,11 +114,11 @@ Verwenden Sie diesen Pfad, wenn der aktuelle Besitzer über eine MAGEID verfügt
 
 1. Geben Sie die E-Mail-Adresse des neuen Besitzers ein.
 
-   Wenn die neue E-Mail-Adresse bereits mit einem anderen Konto im System verknüpft ist, kann sie nicht direkt für die Übertragung verwendet werden. Folgen Sie stattdessen dem Pfad des [Adobe ID](#adobe-id-account-switch)Kontowechsels und verwenden Sie eine [temporäre E-Mail-Adresse](#change-to-a-temporary-account).
+   Wenn die neue E-Mail-Adresse bereits mit einem anderen Konto im System verknüpft ist, kann sie nicht direkt für die Übertragung verwendet werden. Folgen Sie stattdessen dem Pfad [Adobe ID-Kontowechsel](#adobe-id-account-switch) und verwenden Sie eine [temporäre E-Mail-Adresse](#change-to-a-temporary-account).
 
 1. Führen Sie die [E-Mail-Verifizierungsschritte](#verify-an-adobe-id-email-change) aus.
 
-Nachdem der neue Eigentümer die E-Mail-Adresse überprüft hat, fahren Sie mit [Letzte Schritte](#final-steps) fort, damit der Adobe Commerce-Support Kontodatensätze wie das [[!DNL Commerce Marketplace]](https://commercemarketplace.adobe.com/) aktualisieren kann.
+Nachdem der neue Eigentümer die E-Mail-Adresse überprüft hat, fahren Sie mit den [letzten Schritten](#final-steps) fort, damit der Adobe Commerce-Support Account-Datensätze wie das [[!DNL Commerce Marketplace]](https://commercemarketplace.adobe.com/)-Profil aktualisieren kann.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3447668/?captions=ger&learn=on){transcript=true}
 
@@ -123,22 +129,22 @@ Nachdem der neue Eigentümer die E-Mail-Adresse überprüft hat, fahren Sie mit 
 >Überprüfen Sie die [Übertragungstypen](#identify-your-transfer-type) und bestätigen Sie, dass dieser Pfad Ihrer Situation entspricht:
 >
 >- Der aktuelle Besitzer ist immer noch bei der Firma.
->- Der aktuelle Besitzer hat eine Adobe ID, die mit seinem [Adobe Commerce-Konto (MAGEID) verbunden ist](/help/getting-started/commerce-account-create.md#create-a-commerce-account).
+>- Der aktuelle Besitzer hat eine Adobe ID, die mit seinem [Adobe Commerce-Konto (MAGEID)](/help/getting-started/commerce-account-create.md#create-a-commerce-account) verbunden ist.
 >- Der neue Besitzer hat einen Adobe ID, der nicht mit einem Adobe Commerce-Konto verbunden ist.
 
 Bevor Sie beginnen, beachten Sie, dass dieser Übertragungstyp dazu führt, dass der aktuelle Kontoinhaber den Zugriff auf andere Adobe-Produkte verliert, die mit dieser Adobe ID verknüpft sind.
 
-1. Navigieren Sie zu [account.adobe.com](https://account.adobe.com/) und melden Sie sich bei Adobe an.
+1. Navigieren Sie zu [account.adobe.com](https://account.adobe.com/) und füllen Sie die Adobe-Anmeldung aus.
 
 1. Klicken Sie unter Ihrem Kontonamen und Avatar auf **[!UICONTROL Change Email]**.
 
 1. Geben Sie im Dialogfeld die E-Mail-Adresse des neuen Besitzers ein.
 
-   Wenn die neue E-Mail-Adresse bereits mit einem anderen Konto im System verknüpft ist, kann sie nicht direkt für die Übertragung verwendet werden. Folgen Sie stattdessen dem Pfad des [Adobe ID](#adobe-id-account-switch)Kontowechsels und verwenden Sie eine [temporäre E-Mail-Adresse](#change-to-a-temporary-account).
+   Wenn die neue E-Mail-Adresse bereits mit einem anderen Konto im System verknüpft ist, kann sie nicht direkt für die Übertragung verwendet werden. Folgen Sie stattdessen dem Pfad [Adobe ID-Kontowechsel](#adobe-id-account-switch) und verwenden Sie eine [temporäre E-Mail-Adresse](#change-to-a-temporary-account).
 
 1. Führen Sie die [E-Mail-Verifizierungsschritte](#verify-an-adobe-id-email-change) aus.
 
-Nachdem der neue Eigentümer die E-Mail-Adresse überprüft hat, fahren Sie mit [Letzte Schritte](#final-steps) fort, damit der Adobe Commerce-Support Kontodatensätze wie das [[!DNL Commerce Marketplace]](https://commercemarketplace.adobe.com/) aktualisieren kann.
+Nachdem der neue Eigentümer die E-Mail-Adresse überprüft hat, fahren Sie mit den [letzten Schritten](#final-steps) fort, damit der Adobe Commerce-Support Account-Datensätze wie das [[!DNL Commerce Marketplace]](https://commercemarketplace.adobe.com/)-Profil aktualisieren kann.
 
 ## Adobe ID-Kontowechsel
 
@@ -147,7 +153,7 @@ Nachdem der neue Eigentümer die E-Mail-Adresse überprüft hat, fahren Sie mit 
 >Überprüfen Sie die [Übertragungstypen](#identify-your-transfer-type) und bestätigen Sie, dass dieser Pfad Ihrer Situation entspricht:
 >
 >- Der aktuelle Eigentümer ist nicht mehr mit dem Unternehmen verbunden, aber E-Mails, die an die E-Mail-Adresse des aktuellen Eigentümers gesendet werden, sind weiterhin zugänglich, oder Ihr IT-Team kann diese E-Mails an einen autorisierten Kontakt weiterleiten.
->- Der aktuelle Besitzer hat eine Adobe ID, die mit seinem [Adobe Commerce-Konto (MAGEID) verbunden ist](/help/getting-started/commerce-account-create.md#create-a-commerce-account).
+>- Der aktuelle Besitzer hat eine Adobe ID, die mit seinem [Adobe Commerce-Konto (MAGEID)](/help/getting-started/commerce-account-create.md#create-a-commerce-account) verbunden ist.
 >- Der neue Eigentümer verfügt über eine Adobe ID, die mit seinem Adobe Commerce-Konto verbunden ist.
 
 Dieser Übertragungstyp verwendet eine temporäre E-Mail-Adresse, um den Kontoeigentümer zu wechseln, wenn sowohl der aktuelle als auch der neue Eigentümer über vorhandene Adobe-IDs verfügen und Sie beide Adobe-IDs beibehalten möchten. Um die Übertragung der Verantwortung abzuschließen, müssen Sie eine temporäre E-Mail-Adresse verwenden, die nicht mit einer Adobe ID verknüpft ist.
@@ -160,7 +166,7 @@ Führen Sie diese Schritte aus, um die Adobe ID des aktuellen Besitzers mit eine
 >
 >Wenn Sie nicht auf die E-Mail-Adresse des aktuellen Besitzers zugreifen können, bitten Sie Ihr IT-Team, die E-Mail-Weiterleitung für die E-Mail-Adresse des Kontos in Ihrem E-Mail-System des Unternehmens einzurichten. Wenn die E-Mail-Weiterleitung nicht konfiguriert werden kann, stellen Sie sicher, dass der neue Kontoinhaber über eine Adobe ID verfügt, und [senden Sie dann eine Support-Anfrage](https://experienceleague.adobe.com/de/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case) mit allen erforderlichen Details, um die Kontoübertragung einzuleiten.
 
-1. Navigieren Sie zu [account.adobe.com](https://account.adobe.com/) und melden Sie sich bei Adobe an.
+1. Navigieren Sie zu [account.adobe.com](https://account.adobe.com/) und füllen Sie die Adobe-Anmeldung aus.
 
 1. Klicken Sie unter Ihrem Kontonamen und Avatar auf **[!UICONTROL Change Email]**.
 
@@ -168,13 +174,13 @@ Führen Sie diese Schritte aus, um die Adobe ID des aktuellen Besitzers mit eine
 
 1. Führen Sie die [E-Mail-Verifizierungsschritte](#verify-an-adobe-id-email-change) aus.
 
-1. Melden Sie sich beim Adobe-Konto ab.
+1. Melden Sie sich vom Adobe-Konto ab.
 
 ### Schritte für neuen Verantwortlichen
 
 Nachdem der aktuelle Inhaber die Übertragung an eine temporäre E-Mail-Adresse abgeschlossen hat, muss der neue Inhaber diese Schritte ausführen, um seine Adobe ID-E-Mail-Adresse in die ursprüngliche E-Mail-Adresse des aktuellen Inhabers zu ändern.
 
-1. Navigieren Sie zu [account.adobe.com](https://account.adobe.com/) und melden Sie sich bei Adobe an.
+1. Navigieren Sie zu [account.adobe.com](https://account.adobe.com/) und füllen Sie die Adobe-Anmeldung aus.
 
 1. Klicken Sie unter Ihrem Kontonamen und Avatar auf **[!UICONTROL Change Email]**.
 
@@ -182,7 +188,7 @@ Nachdem der aktuelle Inhaber die Übertragung an eine temporäre E-Mail-Adresse 
 
 1. Führen Sie die [E-Mail-Verifizierungsschritte](#verify-an-adobe-id-email-change) aus.
 
-1. Melden Sie sich beim Adobe-Konto ab.
+1. Melden Sie sich vom Adobe-Konto ab.
 
 ### Folgeschritte
 
@@ -196,19 +202,22 @@ Nachdem der neue Eigentümer seine Adobe ID erfolgreich mit der ursprünglichen 
 
 1. Führen Sie die [E-Mail-Verifizierungsschritte](#verify-an-adobe-id-email-change) aus.
 
-Nachdem der neue Eigentümer die E-Mail-Adresse überprüft hat, fahren Sie mit [Letzte Schritte](#final-steps) fort, damit der Adobe Commerce-Support Kontodatensätze wie das [[!DNL Commerce Marketplace]](https://commercemarketplace.adobe.com/) aktualisieren kann.
+Nachdem der neue Eigentümer die E-Mail-Adresse überprüft hat, fahren Sie mit den [letzten Schritten](#final-steps) fort, damit der Adobe Commerce-Support Account-Datensätze wie das [[!DNL Commerce Marketplace]](https://commercemarketplace.adobe.com/)-Profil aktualisieren kann.
 
-## Benötigen Sie Hilfe bei Ihrer Kontoübertragung?**
+## Benötigen Sie Hilfe bei Ihrer Kontoübertragung?
 
-Wenn keiner der oben genannten Übertragungstypen Ihrer Situation entspricht oder Sie nicht auf die E-Mail-Adresse des aktuellen Besitzers zugreifen können, reichen Sie ein Adobe Commerce Support-Ticket ein.
+Senden Sie ein Adobe Commerce-Support-Ticket, wenn einer der folgenden Punkte zutrifft:
+* Ihre Lizenzübertragung beinhaltet einen neuen Vertrag oder eine Änderung an Ihrer Organisation, z. B. eine Umstrukturierung, Reorganisation, Fusion oder Übernahme. Eine Anleitung finden Sie unter [Lizenzübertragung aufgrund von Umstrukturierung](https://experienceleague.adobe.com/de/docs/experience-cloud-kcs/kbarticles/ka-25234).
+* Keiner der oben genannten Übertragungstypen entspricht Ihrer Situation.
+* Sie können nicht auf die E-Mail-Adresse des aktuellen Besitzers zugreifen und Ihr IT-Team kann keine E-Mail-Weiterleitung einrichten.
 
-Erklären Sie in Ihrer Anfrage, welcher Übertragungstyp nicht zutrifft und ob die E-Mail-Adresse des aktuellen Besitzers zugänglich ist. Schließen Sie die MAGEIDs, Adobe-IDs und die zugehörigen E-Mail-Adressen des aktuellen und neuen Besitzers ein, falls bekannt. Der Adobe-Support kann Ihre Situation überprüfen und Sie über die nächsten Schritte informieren.
+In Ihrer [Support-Anfrage](https://experienceleague.adobe.com/de/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case) erklären Sie, warum Ihre Übertragung außerhalb der standardmäßigen Übertragungstypen liegt. Geben Sie alle Vertragsdetails an, die Sie haben, zusammen mit der MAGEID, Adobe ID und der zugehörigen E-Mail-Adresse für aktuelle und neue Eigentümer, falls bekannt.
 
 ## Letzte Schritte
 
-Führen Sie diese Schritte nach Abschluss des Prozesses [Neue Adobe ID- und E](#new-adobe-id-and-email-change)Mail-Änderung[, Nur E-Mail-Änderung](#email-change) oder [Wechsel des Adobe ID-](#adobe-id-account-switch) aus.
+Führen Sie diese Schritte nach Abschluss des Prozesses [Neue Adobe ID- und E-Mail-Änderung](#new-adobe-id-and-email-change), [Nur E-Mail-Änderung](#email-change) oder [Adobe ID-Kontowechsel](#adobe-id-account-switch) aus.
 
-1. Als neuer Eigentümer [&#x200B; Sie (eine Support-Anfrage einreichen](https://experienceleague.adobe.com/de/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case).
+1. Als neuer Eigentümer [senden Sie eine Support-Anfrage](https://experienceleague.adobe.com/de/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case).
 
    Fügen Sie die folgenden Details hinzu:
 
@@ -218,6 +227,6 @@ Führen Sie diese Schritte nach Abschluss des Prozesses [Neue Adobe ID- und E](#
 
 1. Warten Sie, bis der Adobe Commerce-Support die Aktualisierung bestätigt.
 
-   Der Support aktualisiert auch zugehörige Datensätze, wie die E-Mail-Adresse in Ihrem [[!DNL Commerce Marketplace]](https://commercemarketplace.adobe.com/).
+   Der Support aktualisiert auch zugehörige Datensätze, z. B. die E-Mail-Adresse in Ihrem [[!DNL Commerce Marketplace]](https://commercemarketplace.adobe.com/)-Profil.
 
 Nachdem der Support die Anfrage abgeschlossen hat, kann sich der neue Eigentümer mit seinem Adobe ID beim Adobe Commerce-Konto anmelden. Die MAGEID bleibt die Berechtigungskennung für das Konto.
