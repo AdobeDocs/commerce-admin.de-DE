@@ -3,7 +3,7 @@ title: Verwalten von Unternehmenskonten
 description: Erfahren Sie, wie Sie Unternehmenskonten für Ihren Adobe Commerce-Store mithilfe der Seite „Unternehmen“ und der im Raster verfügbaren Tools verwalten.
 exl-id: 9e125fc2-d20e-463e-a391-582fa0bcb68d
 feature: B2B, Companies, Configuration
-last-update: 2026-10-01
+last-update: 2026-12-19
 TQID: 'https://experienceleague.adobe.com/a4IAHlQLzc9pX6V2z8V9nLUaWToWizjdOomV7TfS7to'
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
@@ -45,24 +45,24 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 25248751a94355dc814e4e554641f8157fcaa6b4
+source-git-commit: ad142d8727c7a0f9e1aad823bb595fb857580278
 workflow-type: tm+mt
 source-wordcount: '2804'
 ht-degree: 0%
 ---
 # Verwalten von Unternehmenskonten
 
-Auf der Seite _[!UICONTROL Companies]_&#x200B;werden alle aktuellen Unternehmenskonten unabhängig vom Status aufgelistet. Alle ausstehenden Genehmigungsanfragen werden oben in der Liste angezeigt.
+Auf der Seite _[!UICONTROL Companies]_werden alle aktuellen Unternehmenskonten unabhängig vom Status aufgelistet. Alle ausstehenden Genehmigungsanfragen werden oben in der Liste angezeigt.
 
 ![Unternehmensraster](./assets/companies-grid-view.png){width="700" zoomable="yes"}
 
 Verwenden Sie das Steuerelement *[!UICONTROL Columns]*, um die im Raster angezeigten Spalten anzupassen. Passen Sie die in der Ansicht angezeigten Unternehmen mithilfe der Such- und Filterfunktionen an.
 
-- Suchen Sie mithilfe von _[!UICONTROL Search]_&#x200B;nach Unternehmen im Raster **Firmen**. Die Suche indiziert die Spalten **Firmenname**&#x200B;und **Übergeordnetes Element**.
+- Suchen Sie mithilfe von _[!UICONTROL Search]_nach Unternehmen im Raster **Firmen**. Die Suche indiziert die Spalten **Firmenname**und **Übergeordnetes Element**.
 
 - Passen Sie die Ansicht so an, dass Datensätze enthalten sind, die bestimmte Kriterien erfüllen, indem Sie [!UICONTROL Filter] verwenden. Wenn die B2B-Site beispielsweise so konfiguriert ist, dass sowohl einzelne Unternehmenskonten als auch [Unternehmenshierarchien](manage-companies.md) verwaltet werden, können Sie nach `[!UICONTROL Company Type - Company]` filtern, um nur einzelne Unternehmen anzuzeigen, oder nach `[!UICONTROL Company Type - Parent]`, um nur die übergeordnete Firma für jede Hierarchie anzuzeigen.
 
-Wenden Sie mithilfe des Steuerelements _[!UICONTROL Actions]_&#x200B;über dem Raster eine Aktion auf mehrere Unternehmensdatensätze an. Anstatt beispielsweise jede einzelne Unternehmensanfrage zu genehmigen, können Sie mehrere Anfragen auswählen, um die Konten in einer einzigen Aktion zu aktivieren. Die verfügbaren Aktionen hängen von den [Berechtigungen](../systems/permissions.md) für die Rolle ab, die Ihrem Admin-Benutzerkonto zugewiesen ist.
+Wenden Sie mithilfe des Steuerelements _[!UICONTROL Actions]_über dem Raster eine Aktion auf mehrere Unternehmensdatensätze an. Anstatt beispielsweise jede einzelne Unternehmensanfrage zu genehmigen, können Sie mehrere Anfragen auswählen, um die Konten in einer einzigen Aktion zu aktivieren. Die verfügbaren Aktionen hängen von den [Berechtigungen](../systems/permissions.md) für die Rolle ab, die Ihrem Admin-Benutzerkonto zugewiesen ist.
 
 ## Ressourcen zur Unternehmensrolle
 
@@ -248,7 +248,7 @@ Das Unternehmensprofil kann vom Unternehmensadministrator in der Storefront und 
 
 In diesem Video erfahren Sie mehr über die Verwaltung von Unternehmenskonten:
 
->[!VIDEO](https://video.tv.adobe.com/v/3411354?captions=ger&quality=12&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/344447?quality=12&learn=on)
 
 ## Unternehmensleitung
 
@@ -260,7 +260,7 @@ Weitere Informationen finden Sie unter [Unternehmenshierarchie verwalten](manage
 
 ## Konfiguration der Katalogansicht verwalten
 
-Wenn die Erweiterung [!DNL Adobe Commerce Optimizer Connector for B2B] installiert ist, werden im Abschnitt _[!UICONTROL Catalog Views]_&#x200B;eines Firmenkontos die [!DNL Adobe Commerce Optimizer] Katalogansichten aufgelistet, die aus dem freigegebenen Katalog projiziert werden, der dem Unternehmen zugewiesen ist, und Sie können die eingeschränkten Zugriffsschlüssel verwalten, die sie schützen.
+Wenn die Erweiterung [!DNL Adobe Commerce Optimizer Connector for B2B] installiert ist, werden im Abschnitt _[!UICONTROL Catalog Views]_eines Firmenkontos die [!DNL Adobe Commerce Optimizer] Katalogansichten aufgelistet, die aus dem freigegebenen Katalog projiziert werden, der dem Unternehmen zugewiesen ist, und Sie können die eingeschränkten Zugriffsschlüssel verwalten, die sie schützen.
 
 1. Navigieren Sie in der Seitenleiste _Admin_ zu **[!UICONTROL Customers]** > **[!UICONTROL Companies]**.
 
