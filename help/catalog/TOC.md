@@ -4,9 +4,9 @@ user-guide-description: Umfassende Informationen zu Katalogverwaltungsfunktionen
 breadcrumb-title: Katalogverwaltung
 role: Admin, Leader, User
 feature: Catalog Management
-source-git-commit: 0e60b2175ace55a37507a68444b5afca807cb631
+source-git-commit: 184109937d7d58d15dcd6658dce6f6a298e335d9
 workflow-type: tm+mt
-source-wordcount: '250'
+source-wordcount: '252'
 ht-degree: 1%
 ---
 
@@ -31,6 +31,7 @@ ht-degree: 1%
     + [Verwalten von Suchbegriffen](search-terms.md)
 + Kategorien {#categories}
   + [Kategorieübersicht](categories.md)
+  + [Kategorieattribute](categories-attributes.md)
   + [Stammkategorie und -hierarchie](category-root.md)
   + [Ausgeblendete Kategorien](category-hidden.md)
   + Kategorien erstellen und aktualisieren {#create}
@@ -96,4 +97,4 @@ ht-degree: 1%
     + [Attribute erstellen und löschen](attribute-product-create.md)
     + [Massenaktualisierungen](bulk-product-attribute-update.md)
     + [Attributsätze](attribute-sets.md)
-+ [Zurück zu Admin-Benutzerhandbüchern](https://experienceleague.adobe.com/de/docs/commerce-admin/user-guides/home)
++ [Zurück zu Admin-Benutzerhandbüchern](https://experienceleague.adobe.com/en/docs/commerce-admin/user-guides/home)

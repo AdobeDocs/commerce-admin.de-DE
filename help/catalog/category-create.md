@@ -34,18 +34,16 @@ topic_v2:
     internal-label: Optimization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: b9626700040bdf9de5aa9a987dec28a08243a9e1
+source-git-commit: f9328d84176d537c56109420039f13ef196f869f
 workflow-type: tm+mt
-source-wordcount: 1165
+source-wordcount: '1278'
 ht-degree: 0%
-
 ---
-
 # Kategorien erstellen
 
 Die Kategoriestruktur Ihres Katalogs ist wie ein umgekehrter Baum, wobei das Stammverzeichnis an der Spitze steht. Jeder Abschnitt der Baumstruktur kann erweitert und reduziert werden. Alle deaktivierten oder ausgeblendeten Kategorien werden ausgegraut. Die Kategorien auf der ersten Ebene (unter dem [Stamm](category-root.md)) werden normalerweise als Optionen im [Hauptmenü](navigation-top.md) angezeigt. Je nach der in der Konfiguration festgelegten maximalen Menütiefe können Sie beliebig viele zusätzliche Unterkategorien erstellen. Kategorien können per Drag-and-Drop an andere Stellen in der Baumstruktur verschoben werden. Die Kategorie-ID-Nummer wird oben auf der Seite in Klammern hinter dem Kategorienamen angezeigt.
 
-Bei einer Website mit mehreren [Stores](../stores-purchase/stores.md#add-stores) können Sie für jeden Store eine andere Stammkategorie erstellen, die den Kategoriesatz definiert, der für die &quot;[&#x200B; Navigation“ verwendet &#x200B;](navigation-top.md).
+Für eine Website mit mehreren [Stores](../stores-purchase/stores.md#add-stores) können Sie für jeden Store eine andere Stammkategorie erstellen, die den Kategoriesatz definiert, der für die [obere Navigation](navigation-top.md) verwendet wird.
 
 ![Kategoriestruktur](./assets/category-selected.png){width="700" zoomable="yes"}
 
@@ -55,7 +53,7 @@ Verwenden Sie diese Best Practices, wenn Sie Kategorien planen und erstellen.
 
 ### Kategoriestruktur
 
-Die Struktur der Kategorien im Hauptmenü kann sich auf das Kundenerlebnis und die Leistung auswirken. Als Best Practice sollten Sie eine übergeordnete Kategorie auf höchster Ebene identifizieren und vermeiden, andere Kategorien mit demselben Namen zu haben. Zum Beispiel, anstatt mehrere Kategorien für „Kinder“ in verschiedenen Abteilungen wie `Clothing/Kids`, `Shoes/Kids`, `Accessories/Kids` organisiert zu haben. Es kann effizienter sein, die übergeordnete Kategorie der obersten Ebene `Kids` zu machen und dann unten nach Bedarf Unterkategorien zu erstellen. Konsistent mit der Kategoriestruktur sein und denselben Ansatz für alle Produkttypen in Ihrem Katalog verwenden.
+Die Struktur der Kategorien im Hauptmenü kann sich auf das Kundenerlebnis und die Leistung auswirken. Es empfiehlt sich, eine übergeordnete Kategorie auf oberster Ebene zu identifizieren und zu vermeiden, dass andere Kategorien denselben Namen haben. Anstatt beispielsweise mehrere Kategorien für „Kinder“ in verschiedenen Abteilungen wie `Clothing/Kids`, `Shoes/Kids`, `Accessories/Kids` zu organisieren. Es kann effizienter sein, die übergeordnete Kategorie `Kids` der obersten Ebene zu erstellen und dann unten nach Bedarf Unterkategorien zu erstellen. Konsistent mit der Kategoriestruktur sein und denselben Ansatz für alle Produkttypen in Ihrem Katalog verwenden.
 
 ### Geschäftsregeln und Automatisierung
 
@@ -81,15 +79,15 @@ Definieren Sie auch alle zugehörigen Keywords und Attribute, z. B.:
 
 ## Schritt 1: Kategorie erstellen
 
-1. Navigieren Sie in der _Admin_-Seitenleiste zu **[!UICONTROL Catalog]** > **[!UICONTROL Categories]**.
+1. Navigieren Sie in der Seitenleiste _Admin_ zu **[!UICONTROL Catalog]** > **[!UICONTROL Categories]**.
 
-1. Legen Sie **[!UICONTROL Store View]** fest, um festzulegen, wo die neue Kategorie verfügbar sein soll.
+1. Um zu bestimmen, wo die neue Kategorie verfügbar sein soll, legen Sie **[!UICONTROL Store View]** fest.
 
 1. Wählen Sie in der Kategoriestruktur die übergeordnete Kategorie der neuen Kategorie aus.
 
    Das übergeordnete Element befindet sich eine Ebene über der neuen Kategorie.
 
-   Wenn Sie von Anfang an ohne Daten beginnen, gibt es möglicherweise nur zwei Kategorien in der Liste: _Standardkategorie_, die das Stammverzeichnis ist, und eine _Beispielkategorie_
+   Wenn Sie von Anfang an ohne Daten beginnen, enthält die Liste möglicherweise nur zwei Kategorien: _Standardkategorie_, die das Stammverzeichnis ist, und eine _Beispielkategorie_
 
 1. Klicken Sie auf **[!UICONTROL Add Subcategory]**.
 
@@ -97,9 +95,9 @@ Definieren Sie auch alle zugehörigen Keywords und Attribute, z. B.:
 
 1. Wenn die Kategorie sofort im Store verfügbar sein soll, setzen Sie **[!UICONTROL Enable Category]** auf `Yes`.
 
-1. Um die Kategorie in die &quot;[&#x200B; Navigation“ einzuschließen](navigation-top.md) legen Sie **[!UICONTROL Include in Menu]** auf `Yes` fest.
+1. Um die Kategorie in die [obere Navigation](navigation-top.md) aufzunehmen, setzen Sie **[!UICONTROL Include in Menu]** auf `Yes`.
 
-1. Geben Sie die **[!UICONTROL Category Name]** ein.
+1. Geben Sie **[!UICONTROL Category Name]** ein.
 
    ![Grundlegende Kategorieinformationen](./assets/catalog-categories-currently-active.png){width="500" zoomable="yes"}
 
@@ -107,59 +105,59 @@ Definieren Sie auch alle zugehörigen Keywords und Attribute, z. B.:
 
 ## Schritt 3: Kategorieinhalt vervollständigen
 
-1. Erweitern Sie ![Erweiterungsauswahl](../assets/icon-display-expand.png) den Abschnitt **[!UICONTROL Content]** .
+1. Erweitern Sie ![Erweiterungsauswahl](../assets/icon-display-expand.png) den Abschnitt **[!UICONTROL Content]**.
 
    ![Kategorieinhalt](./assets/category-content.png){width="600" zoomable="yes"}
 
-1. Um eine **[!UICONTROL Category Image]** oben auf der Seite anzuzeigen, können Sie entweder Ihr eigenes Bild hochladen oder ein Bild verwenden, das im [Medienspeicher“ &#x200B;](../content-design/media-storage.md).
+1. Um ein **[!UICONTROL Category Image]** oben auf der Seite anzuzeigen, können Sie entweder Ihr eigenes Bild hochladen oder ein Bild verwenden, das im [Medienspeicher](../content-design/media-storage.md) vorhanden ist.
 
-   - Um ein eigenes Bild hochzuladen, klicken Sie auf **[!UICONTROL Upload]** und wählen Sie das Bild aus, das Sie der Kategorie zuordnen möchten.
+   - Um Ihr eigenes Bild hochzuladen, klicken Sie auf **[!UICONTROL Upload]** und wählen Sie das Bild aus, das Sie für die Kategorie darstellen möchten.
 
-   - Um Bilder aus dem Medienspeicher zu verwenden, klicken Sie auf **[!UICONTROL Select from Gallery]** und wählen Sie das Bild aus, das die Kategorie darstellen soll.
+   - Um Bilder aus dem Medienspeicher zu verwenden, klicken Sie auf **[!UICONTROL Select from Gallery]** und wählen Sie das Bild aus, das Sie für die Kategorie darstellen möchten.
 
-   Innerhalb der Mediensammlung können Sie auch die [Adobe Stock-Integration](../content-design/adobe-stock.md) verwenden, um durch Klicken auf **[!UICONTROL Search Adobe Stock]** ein passendes Bild zu finden.
+   Innerhalb der Mediensammlung können Sie auch die [Adobe Stock-Integration](../content-design/adobe-stock.md) verwenden, um ein passendes Bild zu finden, indem Sie auf **[!UICONTROL Search Adobe Stock]** klicken.
 
    >[!NOTE]
    >
-   > Wenn Sie AEM Assets aktiviert haben, finden Sie [Kategorien verwalten](../content-design/aem-assets-manage.md) weitere Informationen.
+   > Wenn AEM Assets aktiviert ist, finden Sie unter [Kategorien verwalten](../content-design/aem-assets-manage.md) weitere Informationen.
 
-1. Geben Sie **[!UICONTROL Description]** den Text oder andere Inhalte ein, die auf der Kategorieeinstiegsseite angezeigt werden sollen.
+1. Geben Sie für **[!UICONTROL Description]** den Text oder andere Inhalte ein, die auf der Landingpage der Kategorie angezeigt werden sollen.
 
    Weitere Informationen finden Sie unter [Kategorieinhalt](categories-content-settings.md).
 
-1. Um einen Inhaltsbaustein in die Landingpage der Kategorie aufzunehmen, wählen Sie die **[!UICONTROL CMS Block]** aus, die angezeigt werden soll.
+1. Um einen Inhaltsbaustein in die Landingpage der Kategorie aufzunehmen, wählen Sie die **[!UICONTROL CMS Block]** aus, die Sie anzeigen möchten.
 
 1. Klicken Sie auf **[!UICONTROL Save]** und fahren Sie fort.
 
 ## Schritt 4: Anzeigeeinstellungen abschließen
 
-1. Erweitern Sie ![Erweiterungsauswahl](../assets/icon-display-expand.png) den Abschnitt **[!UICONTROL Display Setting]** .
+1. Erweitern Sie ![Erweiterungsauswahl](../assets/icon-display-expand.png) den Abschnitt **[!UICONTROL Display Setting]**.
 
    ![Anzeigeeinstellungen](./assets/category-display-settings.png){width="600" zoomable="yes"}
 
    Weitere Informationen zu diesen Optionen finden Sie unter Weitere Informationen zu diesen Optionen finden Sie unter [Anzeigeeinstellungen](categories-display-settings.md).
 
-1. Legen Sie **[!UICONTROL Display Mode]** auf eine der folgenden Einstellungen fest:
+1. Legen Sie **[!UICONTROL Display Mode]** auf einen der folgenden Werte fest:
 
    - `Products Only`
    - `Static Block Only`
    - `Static Block and Products`
 
-1. Wenn die Kategorieseite den _`Filter by Attribute`_Abschnitt der mehrschichtigen Navigation enthalten soll, setzen Sie **[!UICONTROL Anchor]**&#x200B;auf `Yes`.
+1. Wenn die Kategorieseite den Abschnitt _`Filter by Attribute`_der mehrschichtigen Navigation enthalten soll, setzen Sie **[!UICONTROL Anchor]**auf `Yes`.
 
-1. Wählen Sie für die **[!UICONTROL Available Product Listing Sort By]** Optionen einen oder mehrere der verfügbaren Werte aus, damit Kunden die Liste sortieren können. Diese Einstellung gilt nicht für das [!DNL Live Search] [Widget „Produktauflistungsseite](https://experienceleague.adobe.com/de/docs/commerce/live-search/live-search-storefront/plp-styling).
+1. Wählen Sie für die **[!UICONTROL Available Product Listing Sort By]** Optionen einen oder mehrere der verfügbaren Werte aus, damit Kunden die Liste sortieren können. Diese Einstellung gilt nicht für das Widget [!DNL Live Search] [Produktlistenseite](https://experienceleague.adobe.com/en/docs/commerce/live-search/live-search-storefront/plp-styling).
 
-   Standardmäßig sind alle verfügbaren Werte enthalten. Deaktivieren Sie das Kontrollkästchen **[!UICONTROL Use All]** , um die Auswahl zu ändern. Die Werte können beispielsweise Folgendes umfassen:
+   Standardmäßig sind alle verfügbaren Werte enthalten. Um die Auswahl zu ändern, deaktivieren Sie das Kontrollkästchen **[!UICONTROL Use All]**. Die Werte können beispielsweise Folgendes umfassen:
 
    - `Position`
    - `Product Name`
    - `Price`
 
-1. Um die standardmäßige Sortierreihenfolge für die Kategorie festzulegen, wählen Sie den **[!UICONTROL Default Product Listing Sort By]** aus. Diese Einstellung gilt nicht für das [!DNL Live Search] [Widget „Produktauflistungsseite](https://experienceleague.adobe.com/de/docs/commerce/live-search/live-search-storefront/plp-styling).
+1. Um die standardmäßige Sortierreihenfolge für die Kategorie festzulegen, wählen Sie den Wert **[!UICONTROL Default Product Listing Sort By]**. Diese Einstellung gilt nicht für das Widget [!DNL Live Search] [Produktlistenseite](https://experienceleague.adobe.com/en/docs/commerce/live-search/live-search-storefront/plp-styling).
 
-1. Gehen Sie wie folgt vor, um die Standardeinstellung für [&#x200B; Navigation (](navigation-layered.md#configure-price-navigation)) zu ändern:
+1. Gehen Sie wie folgt vor, um die Standardeinstellung für die mehrschichtige Navigation [Preisschritt](navigation-layered.md#configure-price-navigation) zu ändern:
 
-   - Deaktivieren Sie das Kontrollkästchen **[!UICONTROL Use Config Settings]** .
+   - Deaktivieren Sie das Kontrollkästchen **[!UICONTROL Use Config Settings]**.
 
    - Geben Sie den Wert ein, der als inkrementeller Preisschritt für die mehrschichtige Navigation verwendet werden soll.
 
@@ -167,13 +165,13 @@ Definieren Sie auch alle zugehörigen Keywords und Attribute, z. B.:
 
 ## Schritt 5: Vervollständigen Sie die Einstellungen für die Suchmaschinenoptimierung
 
-1. Erweitern Sie ![Erweiterungsauswahl](../assets/icon-display-expand.png) den Abschnitt **[!UICONTROL Search Engine Optimization Settings]** .
+1. Erweitern Sie ![Erweiterungsauswahl](../assets/icon-display-expand.png) den Abschnitt **[!UICONTROL Search Engine Optimization Settings]**.
 
    ![Suchmaschinenoptimierung](./assets/categories-search-engine-optimization.png){width="600" zoomable="yes"}
 
    Weitere Informationen zu diesen Optionen finden Sie unter [Suchmaschinenoptimierung](categories-search-engine-optimization.md).
 
-1. Füllen Sie die folgenden [Metadaten](../merchandising-promotions/meta-data.md) für die Kategorie aus:
+1. Die folgenden [Metadaten](../merchandising-promotions/meta-data.md) für die Kategorie ausfüllen:
 
    - [!UICONTROL Meta Title]
    - [!UICONTROL Meta Keywords]
@@ -183,7 +181,7 @@ Definieren Sie auch alle zugehörigen Keywords und Attribute, z. B.:
 
 ## Schritt 6: Wählen Sie die Produkte in der Kategorie
 
-1. Erweitern Sie ![Erweiterungsauswahl](../assets/icon-display-expand.png) den Abschnitt **[!UICONTROL Products in Category]** .
+1. Erweitern Sie ![Erweiterungsauswahl](../assets/icon-display-expand.png) den Abschnitt **[!UICONTROL Products in Category]**.
 
    ![Produkte in Kategorie](./assets/category-products-in-category.png){width="600" zoomable="yes"}
 
@@ -201,13 +199,13 @@ Definieren Sie auch alle zugehörigen Keywords und Attribute, z. B.:
 
 {{ee-feature}}
 
-1. Erweitern Sie ![Erweiterungsauswahl](../assets/icon-display-expand.png) den Abschnitt **[!UICONTROL Category Permissions]** .
+1. Erweitern Sie ![Erweiterungsauswahl](../assets/icon-display-expand.png) den Abschnitt **[!UICONTROL Category Permissions]**.
 
-1. Wählen Sie für eine Installation auf mehreren Sites den **[!UICONTROL Website]** aus, für den die Kategorieberechtigungen gelten.
+1. Wählen Sie für eine Installation mit mehreren Sites die **[!UICONTROL Website]**, für die die Kategorieberechtigungen gelten.
 
-1. Wählen Sie die **[!UICONTROL Customer Group]** aus, für die die Kategorieberechtigungen gelten.
+1. Wählen Sie die **[!UICONTROL Customer Group]**, für die die Kategorieberechtigungen gelten.
 
-   ![Adobe Commerce B2B](../assets/b2b.svg) (nur [Adobe Commerce B2B](../b2b/introduction.md)) Bei Bedarf können Sie stattdessen einen **[!UICONTROL Shared Catalog]** auswählen.
+   ![Adobe Commerce B2B](../assets/b2b.svg) ([Nur Adobe Commerce B2B](../b2b/introduction.md)) Bei Bedarf können Sie stattdessen **[!UICONTROL Shared Catalog]** auswählen.
 
 1. Legen Sie die folgenden Berechtigungen nach Bedarf fest:
 
@@ -219,30 +217,49 @@ Definieren Sie auch alle zugehörigen Keywords und Attribute, z. B.:
 
    ![Kategorieberechtigungen](./assets/category-create-permissions.png){width="600" zoomable="yes"}
 
-## Schritt 8: Vervollständigen Sie die Designeinstellungen
+## Schritt 8: Zuweisen benutzerdefinierter Attributwerte
 
-1. Erweitern Sie ![Erweiterungsauswahl](../assets/icon-display-expand.png) den Abschnitt **[!UICONTROL Design]** .
+>[!NOTE]
+>
+>Diese Funktion ist für **Adobe Commerce in der Cloud oder lokal** verfügbar, die über [[!DNL Adobe Commerce Optimizer Connector]](https://experienceleague.adobe.com/en/docs/commerce/aco-optimizer-connector/overview) in Adobe Commerce Optimizer integriert sind.
+
+Kategorieattribute sind Felder, die Kategorien in Ihrem Katalog beschreiben. Beispielsweise könnte eine Kategorie einen Untertitel oder eine Zusammenfassung haben. Die Attribute, die beim Konfigurieren einer Kategorie verfügbar sind, werden durch die Konfiguration der Store-Ansicht bestimmt.
+Weitere Informationen zum Erstellen und Verwalten dieser Attribute finden Sie unter [Kategorieattribute](categories-attributes.md).
+
+1. Erweitern Sie ![Erweiterungsauswahl](../assets/icon-display-expand.png) den Abschnitt **[!UICONTROL Custom Attributes]**.
+
+1. Geben Sie für jedes Attribut einen Wert ein oder wählen Sie ihn aus:
+
+   - Text in eine [!UICONTROL Text Field] oder [!UICONTROL Text Area] eingeben.
+   - Select `Yes` oder `No` für ein [!UICONTROL Yes/No]-Attribut.
+   - Datum für ein [!UICONTROL Date]-Attribut eingeben oder auswählen.
+
+1. Klicken Sie auf **[!UICONTROL Save]**.
+
+## Schritt 9: Fertigstellen der Designeinstellungen
+
+1. Erweitern Sie ![Erweiterungsauswahl](../assets/icon-display-expand.png) den Abschnitt **[!UICONTROL Design]**.
 
 1. Legen Sie die Designeinstellungen nach Bedarf fest:
 
-   - ([Nur Adobe Commerce B2B](../b2b/introduction.md)) Wenn Sie die Design-Einstellungen der übergeordneten Kategorie auf diese Kategorie anwenden möchten, setzen Sie **[!UICONTROL Use Parent Category Settings]** auf `Yes`.
+   - ([Nur Adobe Commerce B2B](../b2b/introduction.md)) Um die Design-Einstellungen der übergeordneten Kategorie auf diese Kategorie anzuwenden, setzen Sie **[!UICONTROL Use Parent Category Settings]** auf `Yes`.
 
    - Um das Design der Kategorieseiten zu ändern, wählen Sie die **[!UICONTROL Theme]** aus, die Sie anwenden möchten.
 
    - Um das Spalten-Layout der Kategorieseiten zu ändern, wählen Sie die **[!UICONTROL Layout]** aus, die Sie anwenden möchten.
 
-   - Um benutzerdefinierten Code einzugeben, geben Sie gültigen XML-Code in das **[!UICONTROL Layout Update XML]** ein.
+   - Um benutzerdefinierten Code einzugeben, geben Sie gültigen XML-Code in das Feld **[!UICONTROL Layout Update XML]** ein.
 
    - Um dasselbe Design für Produktseiten zu verwenden, setzen Sie **[!UICONTROL Apply Design to Products]** auf `Yes`.
 
-   ![Designeinstellungen](./assets/category-design.png){width="600" zoomable="yes"}
+   ![Entwurfseinstellungen](./assets/category-design.png){width="600" zoomable="yes"}
 
-1. ![Magento Open Source](../assets/open-source.svg) (nur Magento Open Source) Gehen Sie wie folgt vor, um die Aktualisierung des Designs für einen bestimmten Zeitraum zu planen:
+1. ![Magento Open Source](../assets/open-source.svg) (Nur Magento Open Source) Gehen Sie wie folgt vor, um die Aktualisierung des Designs für einen bestimmten Zeitraum zu planen:
 
    - Erweitern Sie den Abschnitt _[!UICONTROL Schedule Design Update]_.
 
-   - Verwenden Sie den Kalender (![Kalendersymbol](../assets/icon-calendar.png)), um die **[!UICONTROL from]** und das **[!UICONTROL to]** für die Zeitplanaktualisierung auszuwählen.
+   - Verwenden Sie den Kalender (![Kalendersymbol](../assets/icon-calendar.png)), um die Zeitplanaktualisierungsdaten **[!UICONTROL from]** und **[!UICONTROL to]** auszuwählen.
 
-   ![Geplante Design-Aktualisierung](./assets/category-scheduled-design-update.png){width="600" zoomable="yes"}
+   ![Geplantes Design-Update](./assets/category-scheduled-design-update.png){width="600" zoomable="yes"}
 
 1. Klicken Sie abschließend auf **[!UICONTROL Save]**.
