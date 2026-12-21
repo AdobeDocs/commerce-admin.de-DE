@@ -30,16 +30,14 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a3817847081e56272e3677dede02d992e760a2d4
+source-git-commit: 141c7ead6ed329ad6754227ab978abd9d6e44328
 workflow-type: tm+mt
-source-wordcount: 215
-ht-degree: 3%
-
+source-wordcount: '255'
+ht-degree: 2%
 ---
-
 # Kategorienübersicht
 
-Bevor Sie Produkte zu Ihrem Katalog hinzufügen, sollten Sie die grundlegende Kategoriestruktur Ihres Katalogs festlegen. Produkte können null oder mehr Kategorien zugewiesen werden. Normalerweise werden Kategorien im Voraus erstellt, bevor Produkte zum Katalog hinzugefügt werden. Sie können jedoch auch Kategorien _on the fly) hinzufügen_ während Sie ein Produkt erstellen. Die Kategoriestruktur des Katalogs wird im Hauptmenü - oder [Navigation oben](navigation-top.md) - des Stores angezeigt.
+Bevor Sie Produkte zu Ihrem Katalog hinzufügen, sollten Sie die grundlegende Kategoriestruktur Ihres Katalogs festlegen. Produkte können null oder mehr Kategorien zugewiesen werden. Normalerweise werden Kategorien im Voraus erstellt, bevor Produkte zum Katalog hinzugefügt werden. Sie können jedoch auch Kategorien _im laufenden Betrieb_ hinzufügen, während Sie ein Produkt erstellen. Die Kategoriestruktur des Katalogs wird im Hauptmenü - oder [der oberen Navigation](navigation-top.md) - des Stores angezeigt.
 
 ![Kategoriestruktur](./assets/category-selected.png){width="700" zoomable="yes"}
 
@@ -56,6 +54,8 @@ Bevor Sie Produkte zu Ihrem Katalog hinzufügen, sollten Sie die grundlegende Ka
 >[!NOTE]
 >
 >Eingeschränkte Admins haben keinen Zugriff auf Stammkategorien und können keine Unterkategorien erstellen, es sei denn, sie haben Zugriff auf alle Websites.
+
+Kategorieattribute bieten zusätzliche Felder, mit denen Sie Kategorien in Ihrem Katalog beschreiben können. Die beim Konfigurieren einer Kategorie verfügbaren Attribute werden im Rahmen der Store-Ansichtskonfiguration erstellt und verwaltet. Weitere Informationen finden Sie unter [Kategorieattribute](categories-attributes.md).
 
 ## Fehlerbehebung bei Ressourcen
 
