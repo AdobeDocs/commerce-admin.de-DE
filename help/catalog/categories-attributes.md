@@ -43,7 +43,7 @@ ht-degree: 0%
 
 >[!NOTE]
 >
->Diese Funktion ist für **Adobe Commerce in der Cloud oder lokal** verfügbar, die über [[!DNL Adobe Commerce Optimizer Connector]](https://experienceleague.adobe.com/en/docs/commerce/aco-optimizer-connector/overview) in Adobe Commerce Optimizer integriert sind.
+>Diese Funktion ist für **Adobe Commerce in der Cloud oder lokal** verfügbar, die über [[!DNL Adobe Commerce Optimizer Connector]](https://experienceleague.adobe.com/de/docs/commerce/aco-optimizer-connector/overview) in Adobe Commerce Optimizer integriert sind.
 
 Kategorieattribute sind zusätzliche Felder, mit denen Kategorien in Ihrem Katalog beschrieben werden. Sie können beispielsweise Felder für einen Kategorieuntertitel oder eine Zusammenfassung hinzufügen. Die Store-Konfiguration definiert, welche Attribute beim Konfigurieren einer Kategorie verfügbar sind.
 

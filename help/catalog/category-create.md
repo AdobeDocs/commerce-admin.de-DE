@@ -145,7 +145,7 @@ Definieren Sie auch alle zugehörigen Keywords und Attribute, z. B.:
 
 1. Wenn die Kategorieseite den Abschnitt _`Filter by Attribute`_der mehrschichtigen Navigation enthalten soll, setzen Sie **[!UICONTROL Anchor]**&#x200B;auf `Yes`.
 
-1. Wählen Sie für die **[!UICONTROL Available Product Listing Sort By]** Optionen einen oder mehrere der verfügbaren Werte aus, damit Kunden die Liste sortieren können. Diese Einstellung gilt nicht für das Widget [!DNL Live Search] [Produktlistenseite](https://experienceleague.adobe.com/en/docs/commerce/live-search/live-search-storefront/plp-styling).
+1. Wählen Sie für die **[!UICONTROL Available Product Listing Sort By]** Optionen einen oder mehrere der verfügbaren Werte aus, damit Kunden die Liste sortieren können. Diese Einstellung gilt nicht für das Widget [!DNL Live Search] [Produktlistenseite](https://experienceleague.adobe.com/de/docs/commerce/live-search/live-search-storefront/plp-styling).
 
    Standardmäßig sind alle verfügbaren Werte enthalten. Um die Auswahl zu ändern, deaktivieren Sie das Kontrollkästchen **[!UICONTROL Use All]**. Die Werte können beispielsweise Folgendes umfassen:
 
@@ -153,7 +153,7 @@ Definieren Sie auch alle zugehörigen Keywords und Attribute, z. B.:
    - `Product Name`
    - `Price`
 
-1. Um die standardmäßige Sortierreihenfolge für die Kategorie festzulegen, wählen Sie den Wert **[!UICONTROL Default Product Listing Sort By]**. Diese Einstellung gilt nicht für das Widget [!DNL Live Search] [Produktlistenseite](https://experienceleague.adobe.com/en/docs/commerce/live-search/live-search-storefront/plp-styling).
+1. Um die standardmäßige Sortierreihenfolge für die Kategorie festzulegen, wählen Sie den Wert **[!UICONTROL Default Product Listing Sort By]**. Diese Einstellung gilt nicht für das Widget [!DNL Live Search] [Produktlistenseite](https://experienceleague.adobe.com/de/docs/commerce/live-search/live-search-storefront/plp-styling).
 
 1. Gehen Sie wie folgt vor, um die Standardeinstellung für die mehrschichtige Navigation [Preisschritt](navigation-layered.md#configure-price-navigation) zu ändern:
 
@@ -221,7 +221,7 @@ Definieren Sie auch alle zugehörigen Keywords und Attribute, z. B.:
 
 >[!NOTE]
 >
->Diese Funktion ist für **Adobe Commerce in der Cloud oder lokal** verfügbar, die über [[!DNL Adobe Commerce Optimizer Connector]](https://experienceleague.adobe.com/en/docs/commerce/aco-optimizer-connector/overview) in Adobe Commerce Optimizer integriert sind.
+>Diese Funktion ist für **Adobe Commerce in der Cloud oder lokal** verfügbar, die über [[!DNL Adobe Commerce Optimizer Connector]](https://experienceleague.adobe.com/de/docs/commerce/aco-optimizer-connector/overview) in Adobe Commerce Optimizer integriert sind.
 
 Kategorieattribute sind Felder, die Kategorien in Ihrem Katalog beschreiben. Beispielsweise könnte eine Kategorie einen Untertitel oder eine Zusammenfassung haben. Die Attribute, die beim Konfigurieren einer Kategorie verfügbar sind, werden durch die Konfiguration der Store-Ansicht bestimmt.
 Weitere Informationen zum Erstellen und Verwalten dieser Attribute finden Sie unter [Kategorieattribute](categories-attributes.md).
