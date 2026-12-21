@@ -56,7 +56,7 @@ Sie können ein Kategorieattribut als einen der folgenden Typen definieren:
 
 ## Kategorieattribute verwalten
 
-Auf der Seite _[!UICONTROL Category Attributes]_werden die Attribute angezeigt, die für Kategorien verfügbar sind.
+Auf der Seite _[!UICONTROL Category Attributes]_&#x200B;werden die Attribute angezeigt, die für Kategorien verfügbar sind.
 
 ![Raster für Kategorieattribute](./assets/category-attributes-grid.png){width="600" zoomable="yes"}
 
