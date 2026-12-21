@@ -120,7 +120,7 @@ Verwenden Sie diesen Pfad, wenn der aktuelle Besitzer über eine MAGEID verfügt
 
 Nachdem der neue Eigentümer die E-Mail-Adresse überprüft hat, fahren Sie mit den [letzten Schritten](#final-steps) fort, damit der Adobe Commerce-Support Account-Datensätze wie das [[!DNL Commerce Marketplace]](https://commercemarketplace.adobe.com/)-Profil aktualisieren kann.
 
->[!VIDEO](https://video.tv.adobe.com/v/3435325/?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3447668/?captions=ger&learn=on){transcript=true}
 
 ## Nur E-Mail-Änderung {#email-change}
 
