@@ -52,17 +52,17 @@ ht-degree: 0%
 ---
 # Verwalten von Unternehmenskonten
 
-Auf der Seite _[!UICONTROL Companies]_werden alle aktuellen Unternehmenskonten unabhängig vom Status aufgelistet. Alle ausstehenden Genehmigungsanfragen werden oben in der Liste angezeigt.
+Auf der Seite _[!UICONTROL Companies]_&#x200B;werden alle aktuellen Unternehmenskonten unabhängig vom Status aufgelistet. Alle ausstehenden Genehmigungsanfragen werden oben in der Liste angezeigt.
 
 ![Unternehmensraster](./assets/companies-grid-view.png){width="700" zoomable="yes"}
 
 Verwenden Sie das Steuerelement *[!UICONTROL Columns]*, um die im Raster angezeigten Spalten anzupassen. Passen Sie die in der Ansicht angezeigten Unternehmen mithilfe der Such- und Filterfunktionen an.
 
-- Suchen Sie mithilfe von _[!UICONTROL Search]_nach Unternehmen im Raster **Firmen**. Die Suche indiziert die Spalten **Firmenname**und **Übergeordnetes Element**.
+- Suchen Sie mithilfe von _[!UICONTROL Search]_&#x200B;nach Unternehmen im Raster **Firmen**. Die Suche indiziert die Spalten **Firmenname**&#x200B;und **Übergeordnetes Element**.
 
 - Passen Sie die Ansicht so an, dass Datensätze enthalten sind, die bestimmte Kriterien erfüllen, indem Sie [!UICONTROL Filter] verwenden. Wenn die B2B-Site beispielsweise so konfiguriert ist, dass sowohl einzelne Unternehmenskonten als auch [Unternehmenshierarchien](manage-companies.md) verwaltet werden, können Sie nach `[!UICONTROL Company Type - Company]` filtern, um nur einzelne Unternehmen anzuzeigen, oder nach `[!UICONTROL Company Type - Parent]`, um nur die übergeordnete Firma für jede Hierarchie anzuzeigen.
 
-Wenden Sie mithilfe des Steuerelements _[!UICONTROL Actions]_über dem Raster eine Aktion auf mehrere Unternehmensdatensätze an. Anstatt beispielsweise jede einzelne Unternehmensanfrage zu genehmigen, können Sie mehrere Anfragen auswählen, um die Konten in einer einzigen Aktion zu aktivieren. Die verfügbaren Aktionen hängen von den [Berechtigungen](../systems/permissions.md) für die Rolle ab, die Ihrem Admin-Benutzerkonto zugewiesen ist.
+Wenden Sie mithilfe des Steuerelements _[!UICONTROL Actions]_&#x200B;über dem Raster eine Aktion auf mehrere Unternehmensdatensätze an. Anstatt beispielsweise jede einzelne Unternehmensanfrage zu genehmigen, können Sie mehrere Anfragen auswählen, um die Konten in einer einzigen Aktion zu aktivieren. Die verfügbaren Aktionen hängen von den [Berechtigungen](../systems/permissions.md) für die Rolle ab, die Ihrem Admin-Benutzerkonto zugewiesen ist.
 
 ## Ressourcen zur Unternehmensrolle
 
@@ -260,7 +260,7 @@ Weitere Informationen finden Sie unter [Unternehmenshierarchie verwalten](manage
 
 ## Konfiguration der Katalogansicht verwalten
 
-Wenn die Erweiterung [!DNL Adobe Commerce Optimizer Connector for B2B] installiert ist, werden im Abschnitt _[!UICONTROL Catalog Views]_eines Firmenkontos die [!DNL Adobe Commerce Optimizer] Katalogansichten aufgelistet, die aus dem freigegebenen Katalog projiziert werden, der dem Unternehmen zugewiesen ist, und Sie können die eingeschränkten Zugriffsschlüssel verwalten, die sie schützen.
+Wenn die Erweiterung [!DNL Adobe Commerce Optimizer Connector for B2B] installiert ist, werden im Abschnitt _[!UICONTROL Catalog Views]_&#x200B;eines Firmenkontos die [!DNL Adobe Commerce Optimizer] Katalogansichten aufgelistet, die aus dem freigegebenen Katalog projiziert werden, der dem Unternehmen zugewiesen ist, und Sie können die eingeschränkten Zugriffsschlüssel verwalten, die sie schützen.
 
 1. Navigieren Sie in der Seitenleiste _Admin_ zu **[!UICONTROL Customers]** > **[!UICONTROL Companies]**.
 
