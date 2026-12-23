@@ -1,6 +1,6 @@
 ---
 title: '[!UICONTROL Customers] > [!UICONTROL Wish List]'
-description: Überprüfen Sie die Konfigurationseinstellungen auf der Seite [!UICONTROL Customers] > [!UICONTROL Wish List] des Commerce Admin.
+description: Überprüfen Sie die Konfigurationseinstellungen auf der Seite [!UICONTROL Customers] > [!UICONTROL Wish List] des Commerce-Administrators.
 exl-id: 33ff428c-03e3-4698-a01e-f007b4e1688e
 feature: Configuration, Customers, Storefront
 TQID: 'https://experienceleague.adobe.com/Qtxe8KavYOeudVvJe1ojXj6ZStlNVeAtAUtZOkRox8E'
@@ -29,9 +29,9 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: 6a973605e6ddafea6237509e28d0b42b699d3355
 workflow-type: tm+mt
-source-wordcount: '249'
+source-wordcount: '270'
 ht-degree: 3%
 ---
 # [!UICONTROL Customers] > [!UICONTROL Wish List]
@@ -52,8 +52,9 @@ ht-degree: 3%
 |--- |--- |--- |
 | [!UICONTROL Enabled] | Shop-Ansicht | Aktiviert das Wunschzettelmodul für Ihren Shop. Optionen: `Yes` / `No` |
 | [!UICONTROL Show in Sidebar] | Shop-Ansicht | Gibt die Sichtbarkeit der Wunschlisten in der Seitenleiste an. <br/>Optionen: `Yes` / `No` |
-| [!UICONTROL Enable Multiple Wish Lists] | Shop-Ansicht | ![Adobe Commerce](../../assets/adobe-logo.svg) (nur Adobe Commerce) Bei der Einstellung auf `Yes` können Kundinnen und Kunden mehrere Wunschlisten erstellen und verwalten. Optionen: `Yes` / `No` |
-| [!UICONTROL Number of Multiple Wish Lists] | Shop-Ansicht | ![Adobe Commerce](../../assets/adobe-logo.svg) (nur Adobe Commerce) Wenn mehrere Wunschlisten aktiviert sind, bestimmt die maximale Anzahl von Wunschlisten, die Kundinnen und Kunden mit ihrem Konto verknüpfen können. |
+| [!UICONTROL Allow Out-of-Stock Products in Wish Lists] | Website | ![Adobe Commerce](../../assets/adobe-logo.svg) (Nur Adobe Commerce as a Cloud Service) Legt fest, ob Käufer nicht vorrätige Produkte auf Wunschlisten hinzufügen können. Diese Einstellung wirkt sich nur auf das Verhalten der Wunschliste aus. Dies ändert weder die Sichtbarkeit des Katalogs noch die Skalierbarkeit des Produkts. Optionen: `Yes` / `No` |
+| [!UICONTROL Enable Multiple Wish Lists] | Shop-Ansicht | ![Adobe Commerce](../../assets/adobe-logo.svg) (Nur Adobe Commerce) Wenn auf `Yes` eingestellt, können Kundinnen und Kunden mehrere Wunschlisten erstellen und verwalten. Optionen: `Yes` / `No` |
+| [!UICONTROL Number of Multiple Wish Lists] | Shop-Ansicht | ![Adobe Commerce](../../assets/adobe-logo.svg) (Nur Adobe Commerce) Wenn mehrere Wunschlisten aktiviert sind, bestimmt die maximale Anzahl von Wunschlisten, die Kundinnen und Kunden mit ihrem Konto verknüpfen können. |
 
 {style="table-layout:auto"}
 
@@ -74,7 +75,7 @@ ht-degree: 3%
 
 ## [!UICONTROL My Wish List Link]
 
-![Mein Wunschzettel-Link](./assets/wishlist-my-wishlist-link.png)<!-- zoom -->
+![Link auf meiner Wunschliste](./assets/wishlist-my-wishlist-link.png)<!-- zoom -->
 
 <!--[My Wish List Link](https://experienceleague.adobe.com/de/docs/commerce-admin/stores-sales/shopper-tools/wish-lists/wishlist-configuration) -->
 
